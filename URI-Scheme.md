@@ -1,1 +1,1 @@
-Here we document our URI scheme. Pedro will fill out this page.
+The URIs for all entities will have a common prefix.
