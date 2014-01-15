@@ -16,7 +16,10 @@ ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurS
 ### Semantic Types
 
 #### Object
-*PyTransform* `return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")`
+*PyTransform* 
+```
+return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")
+```
 
 *Mapping* `classLink` of `E22_Man-Made_Object1`
 
@@ -24,7 +27,10 @@ ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurS
 * Also, we should define the URI in terms of `ObjectID` rather than accession number. The reason is that not all tables have accession number.
 
 #### Location
-*PyTransform* `return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")+"/location"`
+*PyTransform* 
+```
+return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")+"/location"
+```
 
 *Mapping* `classLink` of `E53_Place1`
 
