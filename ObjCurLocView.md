@@ -1,4 +1,4 @@
-Sample Data
+### Sample Data
 
 ```
 ObjectID,ComponentID,ComponentNumber,HomeLocationID,CurLocationID,CurSite,CurRoom,CurUnitType,CurUnitNumber,CurUnitPosition,CurLevel,CurContainer,TempFlag,TempText,TempTicklerDate,TransCodeID,TransDate,Handler,PrevLocationID,PrevSite,PrevRoom,PrevUnitType,PrevUnitNumber,PrevUnitPostion,PrevLevel,PrevContainer,Description
@@ -13,11 +13,13 @@ ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurS
 1746 | 1746 | 1969.190 | -1 | 6752 | ML |  |  |  |  | 0 |  | 1 | ML2024:Hereford Post Office | 1900-01-01 00:00:00 | 1 | 1981-12-11 00:00:00 | O H | 5780 | HISTORICAL LOCATION |  |  |  |  |  |  | 
 
 
-## Mapping
+### Mapping
 
-### Object
+#### Object
 ```
 return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")
 ```
 
 `classLink` of `E22_Man-Made_Object1`
+
+We should be consistent and use Object_URI for the new column for all object URIs. Also, we should define the URI in terms of `ObjectID` rather than accession number. The reason is that not all tables have accession number.
