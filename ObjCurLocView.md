@@ -23,7 +23,7 @@ ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurS
 * We should be consistent and use Object_URI for the new column for all object URIs. 
 * Also, we should define the URI in terms of `ObjectID` rather than accession number. The reason is that not all tables have accession number.
 
-### Location
+#### Location
 *PyTransform* `return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")+"/location"`
 
 *Mapping* `classLink` of `E53_Place1`
