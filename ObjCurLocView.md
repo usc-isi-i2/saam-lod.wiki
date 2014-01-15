@@ -18,7 +18,8 @@ ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurS
 #### Object
 *PyTransform* 
 ```
-return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")
+return "http://collection.americanart.si.edu/id/object/"
+  +getValue("ComponentNumber")
 ```
 
 *Mapping* `classLink` of `E22_Man-Made_Object1`
@@ -29,7 +30,9 @@ return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumb
 #### Location
 *PyTransform* 
 ```
-return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")+"/location"
+return "http://collection.americanart.si.edu/id/object/"
+  +getValue("ComponentNumber")
+  +"/location"
 ```
 
 *Mapping* `classLink` of `E53_Place1`
