@@ -1,5 +1,5 @@
 [[Mapping-Questions-and-Answers]]
-[[ObjCurLocView]]]
+[[ObjCurLocView]]
 [[TermsWithPathView]]
 [[WebArtistBio]]
 [[WebArtistBioImages]]
