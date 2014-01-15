@@ -20,6 +20,7 @@ ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurS
 return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")
 ```
 
-`classLink` of `E22_Man-Made_Object1`
+**Mapping:** `classLink` of `E22_Man-Made_Object1`
 
-We should be consistent and use Object_URI for the new column for all object URIs. Also, we should define the URI in terms of `ObjectID` rather than accession number. The reason is that not all tables have accession number.
+* We should be consistent and use Object_URI for the new column for all object URIs. 
+* Also, we should define the URI in terms of `ObjectID` rather than accession number. The reason is that not all tables have accession number.
