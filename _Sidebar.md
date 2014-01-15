@@ -1,5 +1,7 @@
 [[Mapping-Questions-and-Answers]]
 
+[[URI Scheme]]
+
 [[ObjCurLocView]]
 
 [[TermsWithPathView]]
