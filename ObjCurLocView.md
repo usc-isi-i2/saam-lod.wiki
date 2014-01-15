@@ -12,10 +12,9 @@ ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurS
 1500 | 1500 | 1975.19.7 | 13946 | 13946 | GA | D-42 |  |  |  | 0 |  | 0 | inv. | 1900-01-01 00:00:00 | 3 | 1999-05-26 00:00:00 |  | 5780 | HISTORICAL LOCATION |  |  |  |  |  |  | 
 1746 | 1746 | 1969.190 | -1 | 6752 | ML |  |  |  |  | 0 |  | 1 | ML2024:Hereford Post Office | 1900-01-01 00:00:00 | 1 | 1981-12-11 00:00:00 | O H | 5780 | HISTORICAL LOCATION |  |  |  |  |  |  | 
 
+---
 
-### Mapping
-
-#### Object
+### Object
 **PyTransform** `return "http://collection.americanart.si.edu/id/object/"+getValue("ComponentNumber")`
 
 **Mapping** `classLink` of `E22_Man-Made_Object1`
