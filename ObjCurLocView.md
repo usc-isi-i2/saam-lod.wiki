@@ -18,7 +18,7 @@ ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurS
 #### Object
 *PyTransform* 
 ```
-return "http://collection.americanart.si.edu/id/object/"
+return "http://collection.americanart.si.edu/id/object/" \
   +getValue("ComponentNumber")
 ```
 
@@ -30,8 +30,8 @@ return "http://collection.americanart.si.edu/id/object/"
 #### Location
 *PyTransform* 
 ```
-return "http://collection.americanart.si.edu/id/object/"
-  +getValue("ComponentNumber")
+return "http://collection.americanart.si.edu/id/object/" \
+  +getValue("ComponentNumber") \
   +"/location"
 ```
 
