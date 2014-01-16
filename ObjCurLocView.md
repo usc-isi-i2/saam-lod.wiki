@@ -40,6 +40,14 @@ return "/location/"+getValue("CurLocationId")
 * Use `CurLocationId` to represent the location of the object in the museuem.
 * Should we filter out locations if the `CurSite` is something other than `GA`?
 
+### CurSite, CurRoom
+
+Sounds like we should define thesauri for the different types of locations that we are going to have such as geographical-places (cities, states, countries) and museum-galleries. 
+We need an `E55_Type` or something like it to distinguish the types of locations and be able to store the gallery and room number.
+
+We should look for examples from the British Museum or from the Yale data.
+
+
 ### Object Properties
 
 source `E22_Man-Made_Object1` property `P55_has_current_location` target `E53_Place1`
