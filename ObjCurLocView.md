@@ -20,7 +20,7 @@ Note: the CSV file for this table is messed up and the columns do not line up.
 #### Object
 *PyTransform* 
 ```
-return "/object/"+getValue("ObjectID")
+return "object/"+getValue("ObjectID")
 ```
 
 *Mapping* `classLink` of `E22_Man-Made_Object1`
@@ -31,7 +31,7 @@ return "/object/"+getValue("ObjectID")
 #### Location
 *PyTransform* 
 ```
-return "/location/"+getValue("CurLocationId")
+return "location/"+getValue("CurLocationId")
 ```
 
 *Mapping* `classLink` of `E53_Place1`
