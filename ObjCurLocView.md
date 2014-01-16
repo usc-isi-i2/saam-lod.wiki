@@ -20,7 +20,7 @@ Note: the CSV file for this table is messed up and the columns do not line up.
 #### Object
 *PyTransform* 
 ```
-return "/object/"+getValue("ComponentNumber")
+return "/object/"+getValue("ObjectID")
 ```
 
 *Mapping* `classLink` of `E22_Man-Made_Object1`
@@ -31,11 +31,14 @@ return "/object/"+getValue("ComponentNumber")
 #### Location
 *PyTransform* 
 ```
-return "/object/"+getValue("ComponentNumber")+"/location"
+return "/location/"+getValue("CurLocationId")
 ```
 
 *Mapping* `classLink` of `E53_Place1`
 
+* We model the location as `E53_Place` which seem to be the 5-digit numbers that appear in `HomeLocationID` and `CurLocationID`, so we make location URIs out of these numbers.
+* Use `CurLocationId` to represent the location of the object in the museuem.
+* Should we filter out locations if the `CurSite` is something other than `GA`?
 
 ### Object Properties
 
