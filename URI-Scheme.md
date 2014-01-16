@@ -1,10 +1,10 @@
 The URIs for all entities will have a common prefix
 
 ```
-id.americanart.si.edu/
+collection.americanart.si.edu/id/
 ```
 
-The rest of the URI for each type of data will be defined as below.
+The rest of the URI for each type of data will be defined as below. We follow the same URI scheme as the British Museum and the Yale Center for British Art.
 
 In general the name of the column containing the URI should be a column that ends with `_URI`, for example `Object_URI`. We should be as systematic as possible so for example for objects use `Object_URI` and for constituents use `Constituent_URI`.
 
