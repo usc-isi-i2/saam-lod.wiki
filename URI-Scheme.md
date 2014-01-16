@@ -6,18 +6,21 @@ id.americanart.si.edu
 
 The prefix for each type of data will be defined as follows:
 
-* Objects `E22_Man-Made_Object`
+### Objects `E22_Man-Made_Object`
 ```
 /object/{ObjectID}
 ```
+* When a table has an `ObjectID`, use column name `Object_URI` to represent the URI.
 
-* Constituents `E2XXXXX_Person`, and orgs too.
+### Constituents `E2XXXXX_Person`, and orgs too.
 ```
 /constituent/{ConsituentID}
 ```
 In previous discussions we considered the idea of defining the URIs for constituents as `/person/{ConsituentID}`. This creates the problem of distinguishing people and organizations in all tables that have constituents; in some of these tables we don't have the data to know which is which and it makes the mapping much harder.
 
-* Gallery locations `E53_Place`
+* When a table has an `ConsituentID`, use column name `Constituent_URI` to represent the URI.
+
+### Gallery locations `E53_Place`
 ```
 /location/{CurLocationID}
 ```
