@@ -30,6 +30,15 @@ We use identifiers in several contexts:
 /constituent/{ConsituentID}/appellation
 ```
 
+### `E63_Beginning_of_Existence`, `E64_End_of_Existence`
+When these apply to people:
+* `/constituent/{ConsituentID}/birth`
+* `/constituent/{ConsituentID}/death`
+
+### `E52_Time-Span`
+The time-span URI should be the URI of the parent object + date.
+For example for `E63_Beginning_of_Existence` it would be `/constituent/{ConsituentID}/birth/date`
+
 ### Gallery locations `E53_Place`
 ```
 /location/{CurLocationID}
