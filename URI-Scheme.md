@@ -1,7 +1,7 @@
 The URIs for all entities will have a common prefix
 
 ```
-id.americanart.si.edu
+id.americanart.si.edu/
 ```
 
 The rest of the URI for each type of data will be defined as below.
@@ -10,37 +10,37 @@ In general the name of the column containing the URI should be a column that end
 
 ### Objects `E22_Man-Made_Object`
 ```
-/object/{ObjectID}
+object/{ObjectID}
 ```
 
 ### Constituents `E21_Person`, and orgs too.
 ```
-/constituent/{ConsituentID}
+constituent/{ConsituentID}
 ```
-In previous discussions we considered the idea of defining the URIs for constituents as `/person/{ConsituentID}`. This creates the problem of distinguishing people and organizations in all tables that have constituents; in some of these tables we don't have the data to know which is which and it makes the mapping much harder.
+In previous discussions we considered the idea of defining the URIs for constituents as `person/{ConsituentID}`. This creates the problem of distinguishing people and organizations in all tables that have constituents; in some of these tables we don't have the data to know which is which and it makes the mapping much harder.
 
 * When a table has an `ConsitutentID`, use column name `Constituent_URI` to represent the URI.
 
 ### Identifiers `E42_Identifier`
 We use identifiers in several contexts:
-* Objects: `/object/{ObjectID}/identifier`
-* Constituents: `/constituent/{ConsituentID}/identifier`
+* Objects: `object/{ObjectID}/identifier`
+* Constituents: `constituent/{ConsituentID}/identifier`
 
 ### `E82_Actor_Appellation`
 ```
-/constituent/{ConsituentID}/appellation
+constituent/{ConsituentID}/appellation
 ```
 
 ### `E63_Beginning_of_Existence`, `E64_End_of_Existence`
 When these apply to people:
-* `/constituent/{ConsituentID}/birth`
-* `/constituent/{ConsituentID}/death`
+* `constituent/{ConsituentID}/birth`
+* `constituent/{ConsituentID}/death`
 
 ### `E52_Time-Span`
 The time-span URI should be the URI of the parent object + date.
-For example for `E63_Beginning_of_Existence` it would be `/constituent/{ConsituentID}/birth/date`
+For example for `E63_Beginning_of_Existence` it would be `constituent/{ConsituentID}/birth/date`
 
 ### Gallery locations `E53_Place`
 ```
-/location/{CurLocationID}
+location/{CurLocationID}
 ```
