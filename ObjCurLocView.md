@@ -20,8 +20,7 @@ Note: the CSV file for this table is messed up and the columns do not line up.
 #### Object
 *PyTransform* 
 ```
-return "http://collection.americanart.si.edu/id/object/" \
-  +getValue("ComponentNumber")
+return "/object/"+getValue("ComponentNumber")
 ```
 
 *Mapping* `classLink` of `E22_Man-Made_Object1`
@@ -32,9 +31,7 @@ return "http://collection.americanart.si.edu/id/object/" \
 #### Location
 *PyTransform* 
 ```
-return "http://collection.americanart.si.edu/id/object/" \
-  +getValue("ComponentNumber") \
-  +"/location"
+return "/object/"+getValue("ComponentNumber")+"/location"
 ```
 
 *Mapping* `classLink` of `E53_Place1`
