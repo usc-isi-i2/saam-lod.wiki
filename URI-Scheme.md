@@ -20,6 +20,16 @@ In previous discussions we considered the idea of defining the URIs for constitu
 
 * When a table has an `ConsitutentID`, use column name `Constituent_URI` to represent the URI.
 
+### Identifiers `E42_Identifier`
+We use identifiers in several contexts:
+* Objects: `/object/{ObjectID}/identifier`
+* Constituents: `/constituent/{ConsituentID}/identifier`
+
+### `E82_Actor_Appellation`
+```
+/constituent/{ConsituentID}/appellation
+```
+
 ### Gallery locations `E53_Place`
 ```
 /location/{CurLocationID}
