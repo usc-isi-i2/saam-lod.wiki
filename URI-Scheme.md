@@ -12,7 +12,7 @@ The prefix for each type of data will be defined as follows:
 ```
 * When a table has an `ObjectID`, use column name `Object_URI` to represent the URI.
 
-### Constituents `E2XXXXX_Person`, and orgs too.
+### Constituents `E21_Person`, and orgs too.
 ```
 /constituent/{ConsituentID}
 ```
