@@ -4,13 +4,14 @@ The URIs for all entities will have a common prefix
 id.americanart.si.edu
 ```
 
-The prefix for each type of data will be defined as follows:
+The rest of the URI for each type of data will be defined as below.
+
+In general the name of the column containing the URI should be a column that ends with `_URI`, for example `Object_URI`. We should be as systematic as possible so for example for objects use `Object_URI` and for constituents use `Constituent_URI`.
 
 ### Objects `E22_Man-Made_Object`
 ```
 /object/{ObjectID}
 ```
-* When a table has an `ObjectID`, use column name `Object_URI` to represent the URI.
 
 ### Constituents `E21_Person`, and orgs too.
 ```
