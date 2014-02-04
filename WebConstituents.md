@@ -19,7 +19,7 @@ Note: the initial table includes individuals and institutions. The column "Const
 ```
 return "person-institution/"+getValue("ConstituentID")
 ```
-#### PersonInstitutionIdentifier
+#### PersonInstitutionIdentifier_URI
 *PyTransform* 
 ```
 return "person-institution/"+getValue("ConstituentID")+"/id"
