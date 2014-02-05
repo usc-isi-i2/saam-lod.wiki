@@ -36,6 +36,7 @@ return "person-institution/"+getValue("ConstituentID")+"/id"
 return "thesauri/code/"+getValue("Code")
 ```
 *Mapping* `classLink` of `E55_Type`
+
 Note:We need to define thesauri for these different types.
 
 #### NationalityThesauri_URI
@@ -44,6 +45,7 @@ Note:We need to define thesauri for these different types.
 return "thesauri/nationality/"+getValue("Nationality")
 ```
 *Mapping* `classLink` of `E74_Group`
+
 Note:We need to define thesauri for these different nationalities.
 
 #### Appellation_URI
@@ -52,6 +54,7 @@ Note:We need to define thesauri for these different nationalities.
 return "person-institution/"+getValue("ConstituentID")+"/appellation/1"
 ```
 *Mapping* `classLink` of `E82_Actor_Appellation`
+
 Note: Some people have many appellations, which are recorded in the table "WebConAltNames".The number after the appellation needs to be increased. How to realize it in Karma?
 
 #### Birth_URI
