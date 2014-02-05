@@ -85,6 +85,28 @@ return "person-institution/"+getValue("ConstituentID")+"/death/date"
 ```
 *Mapping* `classLink` of `E52_Time-Span2`
 
+### thesauri
+#### Code_URI
+*Definition example*
+```
+   <crm:E55_Type rdf:about="http://collecion.americanart.si.edu/id/thesauri/code/Verified">
+       <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+       <skos:inScheme rdf:resource="http://collecion.americanart.si.edu/id/thesauri/code"/>
+       <skos:prefLabel>Verified</skos:prefLabel>
+    </crm:E55_Type>
+```
+
+#### NationalityThesauri_URI
+*Definition example*
+```
+   <crm:E55_Type rdf:about="http://collecion.americanart.si.edu/id/thesauri/nationality/American">
+       <rdf:type rdf:resource="http://erlangen-crm.org/current#E74_Group"/>
+       <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+       <skos:inScheme rdf:resource="http://collecion.americanart.si.edu/id/thesauri/nationality"/>
+       <skos:prefLabel>American</skos:prefLabel>
+    </crm:E55_Type> 
+```
+
 ### Object Properties
 
 source `E21_Person1` property `P100i_died_in` target `E69_Death1`
