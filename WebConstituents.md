@@ -171,6 +171,10 @@ We will change it. PE_claimed_current_or_former_member of. or probably.
         <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E74_Group"/>
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P107i_is_current_or_former_member_of"/>
     </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P107i_is_current_or_former_member_of">
+        <rdfs:subPropertyOf http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of"/>
+    </owl:ObjectProperty>
 ```
 
 #### PE_probably_has_nationality
