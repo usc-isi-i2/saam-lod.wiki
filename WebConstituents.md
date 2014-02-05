@@ -38,6 +38,7 @@ return "thesauri/code/"+getValue("Code")
 *Mapping* `classLink` of `E55_Type1`
 
 Note:We need to define thesauri for these different types.
+We need to talk with the museum experts.
 
 #### NationalityThesauri_URI
 *PyTransform* 
@@ -56,6 +57,7 @@ return "person-institution/"+getValue("ConstituentID")+"/appellation/1"
 *Mapping* `classLink` of `E82_Actor_Appellation1`
 
 Note: Some people have many appellations, which are recorded in the table "WebConAltNames".The number after the appellation needs to be increased. How to realize it in Karma?
+We use appellation/prefername/ , appellation/VariantName ,and so on.
 
 #### Birth_URI
 *PyTransform* 
@@ -159,6 +161,8 @@ E69_Death1  P4_has_time-span  Death_URI
 
 ###SAAM Ontology
 Note: The nationality of some person is not sure. So we define PE_probably_is_current_or_former_member_of (or PE_probably_has_nationality). Which one is better?
+We will change it. PE_claimed_current_or_former_member of. or probably.
+
 #### PE_probably_is_current_or_former_member_of
 ```
    <!-- http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of-->
