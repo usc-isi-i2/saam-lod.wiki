@@ -152,7 +152,7 @@ Note: The nationality of some person is not sure. So we define PE_probably_is_cu
 
 #### PE_has_note_displaydate"
 ```
-<owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_note_displaydate">
+   <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_note_displaydate">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P3_has_note"/>
     </owl:DatatypeProperty>
