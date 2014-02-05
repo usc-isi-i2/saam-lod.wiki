@@ -19,7 +19,7 @@ Note: the initial table includes individuals and institutions. The column "Const
 ```
 return "person-institution/"+getValue("ConstituentID")
 ```
-*Mapping* `classLink` of `E21_Person`
+*Mapping* `classLink` of `E21_Person1`
 
 
 #### PersonInstitutionIdentifier_URI
@@ -27,7 +27,7 @@ return "person-institution/"+getValue("ConstituentID")
 ```
 return "person-institution/"+getValue("ConstituentID")+"/id"
 ```
-*Mapping* `classLink` of `E42_Identifier`
+*Mapping* `classLink` of `E42_Identifier1`
 
 
 #### Code_URI
@@ -35,7 +35,7 @@ return "person-institution/"+getValue("ConstituentID")+"/id"
 ```
 return "thesauri/code/"+getValue("Code")
 ```
-*Mapping* `classLink` of `E55_Type`
+*Mapping* `classLink` of `E55_Type1`
 
 Note:We need to define thesauri for these different types.
 
@@ -44,7 +44,7 @@ Note:We need to define thesauri for these different types.
 ```
 return "thesauri/nationality/"+getValue("Nationality")
 ```
-*Mapping* `classLink` of `E74_Group`
+*Mapping* `classLink` of `E74_Group1`
 
 Note:We need to define thesauri for these different nationalities.
 
@@ -53,7 +53,7 @@ Note:We need to define thesauri for these different nationalities.
 ```
 return "person-institution/"+getValue("ConstituentID")+"/appellation/1"
 ```
-*Mapping* `classLink` of `E82_Actor_Appellation`
+*Mapping* `classLink` of `E82_Actor_Appellation1`
 
 Note: Some people have many appellations, which are recorded in the table "WebConAltNames".The number after the appellation needs to be increased. How to realize it in Karma?
 
@@ -62,25 +62,37 @@ Note: Some people have many appellations, which are recorded in the table "WebCo
 ```
 return "person-institution/"+getValue("ConstituentID")+"/birth"
 ```
-*Mapping* `classLink` of `E67_Birth`
+*Mapping* `classLink` of `E67_Birth1`
 
 #### Death_URI
 *PyTransform* 
 ```
 return "person-institution/"+getValue("ConstituentID")+"/death" 
 ```
-*Mapping* `classLink` of `E69_Death`
+*Mapping* `classLink` of `E69_Death1`
 
 #### BeginDate_URI
 *PyTransform* 
 ```
 return "person-institution/"+getValue("ConstituentID")+"/birth/date"
 ```
-*Mapping* `classLink` of `E52_Time-Span`
+*Mapping* `classLink` of `E52_Time-Span1`
 
 #### EndDate_URI
 *PyTransform* 
 ```
 return "person-institution/"+getValue("ConstituentID")+"/death/date"
 ```
-*Mapping* `classLink` of `E52_Time-Span`
+*Mapping* `classLink` of `E52_Time-Span2`
+
+### Object Properties
+
+source `E21_Person1` property `P100i_died_in` target `E69_Death1`
+
+source `E21_Person1` property `P1_is_identified_by` target `E82_Actor_Appellation1`
+
+source `E21_Person1` property `P48_has_preferred_identifier` target `E42_Identifier1`
+
+source `E21_Person1` property `P98i_was_born` target `E67_Birth1`
+
+source `E21_Person1` property `http://www.cidoc-crm.org/cidoc-crm/P100i_died_in` target `E69_Death1`
