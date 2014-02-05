@@ -36,6 +36,7 @@ return "person-institution/"+getValue("ConstituentID")+"/id"
 return "thesauri/code/"+getValue("Code")
 ```
 *Mapping* `classLink` of `E55_Type`
+Note:We need to define thesauri for these different types.
 
 #### NationalityThesauri_URI
 *PyTransform* 
@@ -43,6 +44,7 @@ return "thesauri/code/"+getValue("Code")
 return "thesauri/nationality/"+getValue("Nationality")
 ```
 *Mapping* `classLink` of `E74_Group`
+Note:We need to define thesauri for these different nationalities.
 
 #### Appellation_URI
 *PyTransform* 
