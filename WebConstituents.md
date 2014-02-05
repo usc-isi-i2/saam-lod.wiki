@@ -19,28 +19,37 @@ Note: the initial table includes individuals and institutions. The column "Const
 ```
 return "person-institution/"+getValue("ConstituentID")
 ```
+*Mapping* `classLink` of `E21_Person`
+
+
 #### PersonInstitutionIdentifier_URI
 *PyTransform* 
 ```
 return "person-institution/"+getValue("ConstituentID")+"/id"
 ```
+*Mapping* `classLink` of `E42_Identifier`
+
+
 #### Code_URI
 *PyTransform* 
 ```
 return "thesauri/code/"+getValue("Code")
 ```
+*Mapping* `classLink` of `E55_Type`
 
 #### NationalityThesauri_URI
 *PyTransform* 
 ```
 return "thesauri/nationality/"+getValue("Nationality")
 ```
+*Mapping* `classLink` of `E74_Group`
 
 #### Appellation_URI
 *PyTransform* 
 ```
 return "person-institution/"+getValue("ConstituentID")+"/appellation/1"
 ```
+*Mapping* `classLink` of `E82_Actor_Appellation`
 Note: Some people have many appellations, which are recorded in the table "WebConAltNames".The number after the appellation needs to be increased. How to realize it in Karma?
 
 #### Birth_URI
@@ -48,22 +57,25 @@ Note: Some people have many appellations, which are recorded in the table "WebCo
 ```
 return "person-institution/"+getValue("ConstituentID")+"/birth"
 ```
+*Mapping* `classLink` of `E67_Birth`
 
 #### Death_URI
 *PyTransform* 
 ```
 return "person-institution/"+getValue("ConstituentID")+"/death" 
 ```
+*Mapping* `classLink` of `E69_Death`
 
 #### BeginDate_URI
 *PyTransform* 
 ```
 return "person-institution/"+getValue("ConstituentID")+"/birth/date"
 ```
+*Mapping* `classLink` of `E52_Time-Span`
 
 #### EndDate_URI
 *PyTransform* 
 ```
 return "person-institution/"+getValue("ConstituentID")+"/death/date"
 ```
-
+*Mapping* `classLink` of `E52_Time-Span`
