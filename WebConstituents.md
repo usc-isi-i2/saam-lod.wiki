@@ -126,6 +126,21 @@ source `E21_Person1` property `P48_has_preferred_identifier` target `E42_Identif
 source `E21_Person1` property `P98i_was_born` target `E67_Birth1`
 
 source `E21_Person1` property `http://www.cidoc-crm.org/cidoc-crm/P100i_died_in` target `E69_Death1`
+E21_Person1  P107i_is_current_or_former_member_of   E74_Group1
+E21_Person1  E55_Type1                                                  PE_code
+E21_Person1  PE_has_note_displaydate                            column "DisplayDate"
+E82_Actor_Appellation1  rdf-schema#label column "DisplayName"
+E82_Actor_Appellation1 PE_suffix column "Suffix" 
+E82_Actor_Appellation1 PE_nametitle column "NameTitle" 
+E82_Actor_Appellation1 PE_lastname column "LastName"
+E82_Actor_Appellation1 PE_firstname column "FirstName"
+E82_Actor_Appellation1 PE_alphasortname column "AlphaSort"
+E42_Identifier1 rdf-schema#label  column "ConstituentID"
+E52_Time-Span2  P82_at_some_time_within  column "EndDate" 
+E52_Time-Span1  P82_at_some_time_within  column "BeginDate"
+E67_Birth1 P4_has_time-span  Birth_URI
+E69_Death1  P4_has_time-span  Death_URI
+
 
 ###SAAM Ontology
 Note: The nationality of some person is not sure. So we define PE_probably_is_current_or_former_member_of (or PE_probably_has_nationality). Which one is better?
