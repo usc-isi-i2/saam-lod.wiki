@@ -118,3 +118,76 @@ source `E21_Person1` property `P48_has_preferred_identifier` target `E42_Identif
 source `E21_Person1` property `P98i_was_born` target `E67_Birth1`
 
 source `E21_Person1` property `http://www.cidoc-crm.org/cidoc-crm/P100i_died_in` target `E69_Death1`
+
+###SAAM Ontology
+Note: The nationality of some person is not sure. So we define PE_probably_is_current_or_former_member_of (or PE_probably_has_nationality). Which one is better?
+#### PE_probably_is_current_or_former_member_of
+```
+   <!-- http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of-->
+    <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
+        <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E74_Group"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P107i_is_current_or_former_member_of"/>
+    </owl:ObjectProperty>
+```
+
+#### PE_probably_has_nationality
+```
+    <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontology/PE_probably_has_nationality">
+        <rdfs:subPropertyOf rdf:resource="http://erlangen-crm.org/current/P107i_is_current_or_former_member_of"/>
+        <rdfs:domain rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdfs:range rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdfs:label>probably nationality</rdfs:label>
+        <rdfs:comment>This is the probably nationality of an E39 Actor.  It is a sub-property of P107i (is current or former member of) - thus the Nation is modelled as a group (E74)</rdfs:comment>
+    </owl:ObjectProperty>
+```
+
+#### PE_has_note_displaydate"
+```
+<owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_note_displaydate">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P3_has_note"/>
+    </owl:DatatypeProperty>
+```
+
+
+#### PE_firstname
+```
+     <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_firstname">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:DatatypeProperty>
+```
+
+#### PE_lastname
+```
+    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_lastname">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:DatatypeProperty>
+```
+
+#### PE_suffix
+```
+    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_suffix">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:DatatypeProperty>
+```
+
+
+#### PE_nametitle
+```
+    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_nametitle">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:DatatypeProperty>
+``` 
+
+#### PE_alphasortname
+```
+    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_alphasortname">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:DatatypeProperty>
+```
