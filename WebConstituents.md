@@ -95,6 +95,14 @@ return "person-institution/"+getValue("ConstituentID")+"/death/date"
        <skos:prefLabel>Verified</skos:prefLabel>
     </crm:E55_Type>
 ```
+Note: We can define ontology to realize it. Which one is better?
+```
+     <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_code">
+         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E55_Type"/>
+        <rdfs:label>person/institution code</rdfs:label>
+    </owl:ObjectProperty>
+```
 
 #### NationalityThesauri_URI
 *Definition example*
