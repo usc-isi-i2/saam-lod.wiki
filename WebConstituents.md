@@ -174,8 +174,7 @@ Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "EndDa
     <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
         <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E74_Group"/>
-        <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P107i_is_current_or_former_member_of"/>
-    </owl:ObjectProperty>
+     </owl:ObjectProperty>
 
     <owl:ObjectProperty rdf:about="rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P107i_is_current_or_former_member_of">
         <rdfs:subPropertyOf http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of"/>
