@@ -16,7 +16,8 @@ Note:
 
 2.The models of the people and the institution are similar. We can use the super classes to unify the two models. The differences are:
 
-  --- | Person | Institution | unify|
+  link or property | Person | Institution | unify
+--- | --- | --- | --- | 
   PersonInstitution_URI | E21_Person | E40_Legal_Body | E39_Actor |
   Birth_URI | E67_Birth | E63_Beginning_of_Existence | E63_Beginning_of_Existence  |
   Death_URI | E68_Death | E64_End_of_Excistence | E64_End_of_Excistence |
