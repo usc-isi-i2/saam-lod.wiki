@@ -170,14 +170,15 @@ Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "EndDa
 
 #### PE_probably_is_current_or_former_member_of
 ```
-   <!-- http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of-->
-    <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of">
+   <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
         <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E74_Group"/>
-     </owl:ObjectProperty>
+        <rdfs:label>probably nationality</rdfs:label>
+        <rdfs:comment>This is the probably nationality of an E39 Actor.  </rdfs:comment>
+    </owl:ObjectProperty>
 
-    <owl:ObjectProperty rdf:about="rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P107i_is_current_or_former_member_of">
-        <rdfs:subPropertyOf http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of"/>
+    <owl:ObjectProperty rdf:about="http://www.cidoc-crm.org/cidoc-crm#P107i_is_current_or_former_member_of">
+        <rdfs:subPropertyOf rdf:resource="http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of"/>
     </owl:ObjectProperty>
 ```
 Note: The nationality of some person is not sure. So we define PE_probably_is_current_or_former_member_of.
