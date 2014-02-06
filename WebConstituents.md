@@ -242,7 +242,7 @@ Note: Because the column "alphasortname" will be ignored, it is not needed any m
 
 2.There is a nationality named "Javanese", we think maybe it is a mistake. 
 
-3. The distinct values are:
+3.The distinct values are:
 American
 American?
 Argentine
