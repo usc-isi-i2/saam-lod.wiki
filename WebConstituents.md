@@ -45,11 +45,21 @@ We need to talk with the museum experts about how to deal with it.
 #### NationalityThesauri_URI
 *PyTransform* 
 ```
-return "thesauri/nationality/"+getValue("Nationality")
+if getValue("Nationality").find("?")<0:
+    return "thesauri/nationality/"+getValue("Nationality")
 ```
 *Mapping* `classLink` of `E74_Group1`
 
-Note:We need to define thesauri for these different nationalities.
+Note: We need to define thesauri for these different nationalities.
+
+#### ProbablyNationalityThesauri_URI
+*PyTransform* 
+```
+if getValue("Nationality").find("?")>=0:
+    return "thesauri/nationality/"+(getValue("Nationality").replace("?",""))
+*Mapping* `classLink` of `E74_Group2`
+
+Note:If the value of the nationality includes the character "?", we think it is the possible nationality of a person.
 
 #### Appellation_URI
 *PyTransform* 
