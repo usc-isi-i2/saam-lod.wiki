@@ -237,7 +237,13 @@ Note: Because the column "alphasortname" will be ignored, it is not needed any m
 
 ### further discussion
 #### nationality
-Note: The table includes the nationality of a person. There are two values are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "GermanandFrench",and "ItalianorSpanish". Do we need to manually deal with them(use two sentence to deal with the situation)? There is a nationality named "Javanese", we think maybe it is  a mistake. 
+Note: 
+
+1.The table includes the nationality of a person. There are two values are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "GermanandFrench",and "ItalianorSpanish". Do we need to manually deal with them(use two sentence to deal with the situation)? 
+
+2.There is a nationality named "Javanese", we think maybe it is a mistake. 
+
+3.
 
 The distinct values are:
 American
