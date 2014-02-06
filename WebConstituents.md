@@ -57,6 +57,7 @@ Note: We need to define thesauri for these different nationalities.
 ```
 if getValue("Nationality").find("?")>=0:
     return "thesauri/nationality/"+(getValue("Nationality").replace("?",""))
+```
 *Mapping* `classLink` of `E74_Group2`
 
 Note:If the value of the nationality includes the character "?", we think it is the possible nationality of a person.
