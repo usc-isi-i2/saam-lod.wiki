@@ -65,7 +65,7 @@ Note:If the value of the nationality includes the character "?", we think it is 
 #### Appellation_URI
 *PyTransform* 
 ```
-return "person-institution/"+getValue("ConstituentID")+"/appellation/prefername"
+return "person-institution/"+getValue("ConstituentID")+"/appellation/displayname"
 ```
 *Mapping* `classLink` of `E82_Actor_Appellation1`
 
