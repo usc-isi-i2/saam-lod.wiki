@@ -10,9 +10,7 @@ ConstituentID | AlphaSort | LastName | FirstName | DisplayName | BeginDate | End
 2985|Long, McKendree Robbins | Long|McKendree Robbins | Rev. McKendree Robbins Long, Sr. | 1888 | 1976 |	born Statesville, NC 1888-died Statesville, NC 1976 | Verified | American | Sr. | Rev. | Individual
 5640 | Brown, Evan Javan | Brown | Evan Javan | Evan Javan Brown, Sr. | 1897 | 1980 | born Buckhead, GA 1897-died NC 1980 | Verified | American | Sr. |  | Individual
 
-Note: the initial table includes individuals and institutions. The column "ConstituentType" is used to distinguish a person from an institute. Because there are differences between them, so we create views to split the initial table into two. The column "ConstituentID" is used to identify a person or an institute, which is used in other tables. So we use PersonInstitution_URI as the class name in the new tables .
-
-The column "displaydate" and "AlphaSort"  will be ignored.
+Note: the initial table includes individuals and institutions. The column "ConstituentType" is used to distinguish a person from an institute. Because there are differences between them, so we create views to split the initial table into two. The column "ConstituentID" is used to identify a person or an institute, which is used in other tables. So we use PersonInstitution_URI as the class name in the new tables. We think that the columns "displaydate" and "AlphaSort"  will be ignored.
 ---
 ### Semantic Types
 #### PersonInstitution_URI
@@ -39,7 +37,8 @@ return "thesauri/code/"+getValue("Code")
 *Mapping* `classLink` of `E55_Type1`
 
 Note:We need to define thesauri for these different types.
-We need to talk with the museum experts.
+
+We need to talk with the museum experts about how to deal with it.
 
 #### NationalityThesauri_URI
 *PyTransform* 
@@ -53,12 +52,11 @@ Note:We need to define thesauri for these different nationalities.
 #### Appellation_URI
 *PyTransform* 
 ```
-return "person-institution/"+getValue("ConstituentID")+"/appellation/1"
+return "person-institution/"+getValue("ConstituentID")+"/appellation/prefername"
 ```
 *Mapping* `classLink` of `E82_Actor_Appellation1`
 
-Note: Some people have many appellations, which are recorded in the table "WebConAltNames".The number after the appellation needs to be increased. How to realize it in Karma?
-We use appellation/prefername/ , appellation/VariantName ,and so on.
+Note: Some people have many appellations, which are recorded in the table "WebConAltNames".We use different directories,such as appellation/prefername/ , appellation/VariantName ,and so on.
 
 #### Birth_URI
 *PyTransform* 
@@ -161,8 +159,6 @@ E69_Death1  P4_has_time-span  Death_URI
 
 
 ###SAAM Ontology
-Note: The nationality of some person is not sure. So we define PE_probably_is_current_or_former_member_of (or PE_probably_has_nationality). Which one is better?
-We will change it. PE_claimed_current_or_former_member of. or probably.
 
 #### PE_probably_is_current_or_former_member_of
 ```
@@ -177,17 +173,8 @@ We will change it. PE_claimed_current_or_former_member of. or probably.
         <rdfs:subPropertyOf http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of"/>
     </owl:ObjectProperty>
 ```
+Note: The nationality of some person is not sure. So we define PE_probably_is_current_or_former_member_of.
 
-#### PE_probably_has_nationality
-```
-    <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontology/PE_probably_has_nationality">
-        <rdfs:subPropertyOf rdf:resource="http://erlangen-crm.org/current/P107i_is_current_or_former_member_of"/>
-        <rdfs:domain rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
-        <rdfs:range rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
-        <rdfs:label>probably nationality</rdfs:label>
-        <rdfs:comment>This is the probably nationality of an E39 Actor.  It is a sub-property of P107i (is current or former member of) - thus the Nation is modelled as a group (E74)</rdfs:comment>
-    </owl:ObjectProperty>
-```
 
 #### PE_has_note_displaydate"
 ```
@@ -196,7 +183,7 @@ We will change it. PE_claimed_current_or_former_member of. or probably.
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P3_has_note"/>
     </owl:DatatypeProperty>
 ```
-
+Note: Because the column "displaydate" will be ignored, it is not needed any more.
 
 #### PE_firstname
 ```
@@ -238,3 +225,4 @@ We will change it. PE_claimed_current_or_former_member of. or probably.
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
     </owl:DatatypeProperty>
 ```
+Note: Because the column "alphasortname" will be ignored, it is not needed any more.
