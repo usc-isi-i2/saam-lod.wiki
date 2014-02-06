@@ -58,7 +58,7 @@ return "person-institution/"+getValue("ConstituentID")+"/appellation/prefername"
 ```
 *Mapping* `classLink` of `E82_Actor_Appellation1`
 
-Note: Some people have many appellations, which are recorded in the table "WebConAltNames".We use different directories,such as appellation/prefername/ , appellation/VariantName ,and so on.
+Note: Some people have many appellations, which are recorded in the table "WebConAltNames".We use different directories,such as appellation/displayname/ , appellation/VariantName ,and so on.
 
 #### Birth_URI
 *PyTransform* 
