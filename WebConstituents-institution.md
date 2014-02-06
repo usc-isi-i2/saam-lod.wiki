@@ -15,6 +15,7 @@ Note:
 1.We create a view named WebConstituents-institution_view to extract institutions data from the table WebConstituents. The columns FirstName, LastName, Suffix, and NameTitle are ignored. And only one record has values of FirstName and LastName, which is about "Edward Lambert". Is it an individual or an institution?
 
 2.The models of the people and the institution are similar. We can use the super classes to unify the two models. The differences are:
+
   --- | Person | Institution | unify|
   PersonInstitution_URI | E21_Person | E40_Legal_Body | E39_Actor |
   Birth_URI | E67_Birth | E63_Beginning_of_Existence | E63_Beginning_of_Existence  |
