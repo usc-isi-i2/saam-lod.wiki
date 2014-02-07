@@ -10,4 +10,82 @@ ConstituentID,FirstName,LastName,NameType,NameTitle,Suffix
 ConstituentID | FirstName | LastName | NameType | NameTitle | Suffix
 --- | --- | --- | --- | --- | --- |
 726 |  Govert  |  Camphuysen  |  Variant Name  |    |  I. 
-896 |  Claude  |  Clark  |  Variant Name  |    |  Sr. 
+896 |  Claude  |  Clark  |  Variant Name  |    |  Sr. |
+___
+
+### Semantic Types
+#### PersonInstitution_URI
+*PyTransform* 
+```
+return "person-institution/"+getValue("ConstituentID")
+```
+*Mapping* `classLink` of `E21_Person1`
+
+#### Appellation_URI
+*PyTransform* 
+```
+nameType=getValue("NameType")
+nameType=nameType.replace(" ","-")
+return "person-institution/"+getValue("ConstituentID")+"/appelletion/"+nameType
+```
+*Mapping* `classLink` of `E82_Actor_Appellation1`
+
+#### NameType_URI
+*PyTransform* 
+```
+s=getValue("NameType")
+s=s.replace(" ","-")
+return "thesauri/nametype/"+s
+```
+*Mapping* `classLink` of `E55_Type1`
+
+### thesauri
+#### NameType_URI
+*Definition example*
+```
+   <crm:E55_Type rdf:about="http://collecion.americanart.si.edu/id/thesauri/nametype//Birth-or-Maiden-Name">
+       <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+       <skos:inScheme rdf:resource="http://collecion.americanart.si.edu/id/thesauri/nametype"/>
+       <skos:prefLabel>Birth or Maiden Name</skos:prefLabel>
+   </crm:E55_Type>
+```
+```
+<rdf:Description rdf:about="http://collecion.americanart.si.edu/id/thesauri/nametype/Birth-or-Maiden-Name">
+	<rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://collecion.americanart.si.edu/id/thesauri/nametype">
+	<rdf:type rdf:resource="http://www.w3.org/2008/05/skos#ConceptScheme"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://collecion.americanart.si.edu/id/thesauri/nametype/Birth-or-Maiden-Name">
+	<topConceptOf xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collecion.americanart.si.edu/id/thesauri/nametype"/>
+	<rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+	<inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collecion.americanart.si.edu/id/thesauri/nametype"/>
+	<prefLabel xmlns="http://www.w3.org/2008/05/skos#">Birth or Maiden Name</prefLabel>
+</rdf:Description>
+```
+Note: We create a table including different name types. Karma is used to create the thesauri. Apache Any23 is used to convert the document of Turtle format to rdfxml format.
+
+### Object Properties
+
+Source `E21_Person1` property `P1_is_identified_by` target `E82_Actor_Appellation1`
+
+Source `E82_Actor_Appellation1` property `PE_has_type_name`  target `E55_Type1` .
+
+Source `E82_Actor_Appellation1` property `rdfs:label` target `column "NameLabel"` 
+
+Source `E82_Actor_Appellation1` property `PE_firstname` target `column "FirstName"` 
+
+Source `E82_Actor_Appellation1` property `PE_lastname` target `column "LastName"`
+
+Source `E82_Actor_Appellation1` property `PE_suffix` target `column "Suffix"` 
+
+Source `E82_Actor_Appellation1` property `PE_nametitle` target `column "NameTitle"`
+
+Note: We add a new column named NameLabel to the table.
+#### NameLabel
+*PyTransform* 
+```
+return getValue("NameTitle")+" "+getValue("FirstName")+" "+getValue("LastName")+" "+getValue("Suffix")
+```
