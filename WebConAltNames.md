@@ -84,7 +84,7 @@ Source `E82_Actor_Appellation1` property `PE_suffix` target `column "Suffix"`
 Source `E82_Actor_Appellation1` property `PE_nametitle` target `column "NameTitle"`
 
 Note: We add a new column named NameLabel to the table.
-#### NameLabel
+*  NameLabel
 *PyTransform* 
 ```
 return getValue("NameTitle")+" "+getValue("FirstName")+" "+getValue("LastName")+" "+getValue("Suffix")
