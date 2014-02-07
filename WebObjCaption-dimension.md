@@ -16,9 +16,9 @@ Note:
 
 2.In this table, the values of the column named label are empty.  Is it used? Do it need to be included in the model?
 
-3. We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model?
+3.We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model?
 
-4. The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model?
+4.The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model?
 
 5.The column named element has several distinct values, which are:
 sheet
