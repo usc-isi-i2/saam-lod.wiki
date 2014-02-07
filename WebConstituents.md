@@ -184,7 +184,7 @@ Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "EndDa
 Note: The nationality of some person is not sure. So we define PE_probably_is_current_or_former_member_of.
 
 
-#### PE_has_note_displaydate"
+#### PE_has_note_displaydate
 ```
    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_note_displaydate">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
@@ -304,3 +304,4 @@ Venezuelan
 Welsh
 Yugoslavian
 
+The values of nationality include "Unknown". Do we need to replace "Unknown" by null?
