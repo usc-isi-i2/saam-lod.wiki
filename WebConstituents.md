@@ -308,5 +308,8 @@ The values of nationality include "Unknown". Do we need to replace "Unknown" by 
 
 #### skos
 * Do we need to add the following sentences for the PersonInstitution_URI:
+
 <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+
 <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/person-institution"/>
+
