@@ -21,7 +21,6 @@ Note:
 4.The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model?
 
 5.The column named element has several distinct values, which are:
-
 mount
 image
 frame
@@ -51,5 +50,5 @@ overall_13
 overall_12
 overall_11
 overall_10
-overall_9. 
- What are the meanings of these values? Do we need to define thesauri for them?
+overall_9
+What are the meanings of these values? Do we need to define thesauri for them?
