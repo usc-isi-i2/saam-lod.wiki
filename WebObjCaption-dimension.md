@@ -13,5 +13,43 @@ HeightCM | HeightIN | WidthCM | WidthIN | DepthCM | DepthIN | DiamCM | DiamIN | 
 
 Note: 
 1.The initial table does not include the column named "objectnumber". We create a view named WebObjDimensions_view to add this column.
-2.In the table, the values of the column named label are empty.  Is it useful?
-3. 
+
+2.In this table, the values of the column named label are empty.  Is it used? Do it need to be included in the model?
+
+3. We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model?
+
+4. The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model?
+
+5.The column named element has several distinct values, which are:
+sheet
+mount
+image
+frame
+overall_1
+image_1
+plate
+overall
+base
+overall_3
+overall_2
+mount_1
+sheet_1
+frame_1
+overall_6
+overall_5
+overall_4
+base_1
+overall_8
+overall_7
+image_1_2
+plate_2
+plate_1
+overall_16
+overall_15
+overall_14
+overall_13
+overall_12
+overall_11
+overall_10
+overall_9. 
+ What are the meanings of these values? Do we need to define thesauri for them?
