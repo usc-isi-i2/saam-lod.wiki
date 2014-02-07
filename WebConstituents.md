@@ -238,9 +238,9 @@ Note: Because the column "alphasortname" will be ignored, it is not needed any m
 ### further discussion
 #### nationality
 
-1.The table includes the nationality of a person. There are two values that are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "GermanandFrench",and "ItalianorSpanish". Do we need to manually deal with them(use two sentence to deal with the situation)? 
+* The table includes the nationality of a person. There are two values that are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "German and French",and "Italian or Spanish". Do we need to manually deal with them(use two sentence to deal with the situation)? When defining the thesauri, do we need to replace the blank space by "-"? 
 
-2.The distinct values are:
+* The distinct values are:
 American
 American?
 Argentine
@@ -305,3 +305,8 @@ Welsh
 Yugoslavian
 
 The values of nationality include "Unknown". Do we need to replace "Unknown" by null?
+
+#### skos
+* Do we need to add the following sentences for the PersonInstitution_URI:
+<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+<skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/person-institution"/>
