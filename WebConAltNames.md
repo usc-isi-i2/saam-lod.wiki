@@ -89,3 +89,14 @@ Note: We add a new column named NameLabel to the table.
 ```
 return getValue("NameTitle")+" "+getValue("FirstName")+" "+getValue("LastName")+" "+getValue("Suffix")
 ```
+
+### SAAM Ontology
+
+#### PE_has_type_name
+```
+   <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_type_name">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E21_Person"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E55_Type"/>
+        <rdfs:label>name type</rdfs:label>
+    </owl:ObjectProperty>
+```
