@@ -21,7 +21,7 @@ Note:
 4.The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model?
 
 5.The column named element has several distinct values, which are:
-sheet
+
 mount
 image
 frame
