@@ -7,7 +7,7 @@ ConstituentID,ObjectID,Maker,DisplayName,DisplayDate,DisplayOrder,Role,Prefix,Su
 
 ConstituentID  | ObjectID  | Maker  | DisplayName  | DisplayDate  | DisplayOrder  | Role  | Prefix  | Suffix  | AlphaSort  | Displayed  | 	LastName  | FirstName  | NameTitle  | all artists  | object number
 --- | --- | --- |--- | --- | --- |--- | --- | --- |--- | --- | --- |--- | --- | --- | ---|
-195  | 824  | "Bacon  |  Peggy"  | 	"Peggy Bacon"  | "born Ridgefield  |  CT 1895-died Kennebunk  |  ME"  |  1987  | 1  |  "Artist"  | "Bacon"  |  "Peggy"  | 1  | "Bacon"  | "Peggy"  |  ""  |  "Peggy Bacon"  | "1974.86.1" |
+195  | 824  | "Bacon Peggy"  | 	"Peggy Bacon"  | "born Ridgefield, CT 1895-died Kennebunk  |  ME"  |  1987  | 1  |  "Artist"  | "Bacon"  |  "Peggy"  | 1  | "Bacon"  | "Peggy"  |  ""  |  "Peggy Bacon"  | "1974.86.1" |
 ___
 
 ### Semantic Types
