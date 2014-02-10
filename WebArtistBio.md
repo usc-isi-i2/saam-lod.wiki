@@ -18,27 +18,54 @@ ConstituentID | TextType | BioDsp | PrimaryBio
 
 
 ### Semantic Types
-#### 
+#### PersonInstitution_URI
 *PyTransform* 
 ```
-
+return "person-institution/"+getValue("ConstituentID")
 ```
-*Mapping* `classLink` of ``
-
-### Thesauri
-#### 
-*Definition example*
-```
-```
-
-Note:.
+*Mapping* `classLink` of `E21_Person1`
 
 ### Object Properties
 
-Source `` property `` target ``
+Source `PersonInstitution_URI` property `PE_has_note_artistbio` target `column "ArtistBio"`
+Source `PersonInstitution_URI` property `PE_has_note_primaryartistbio` target `column "PrimaryBio"`
+Source `PersonInstitution_URI` property `PE_has_note_luceartistbio` target `column "LuceArtistBio"`
+Source `PersonInstitution_URI` property `PE_has_note_luceartistquote` target `column "LuceArtistQuote"`
+Note: There are three different text types, which are "artist bio","luceartist bio", "luce artist quote". If a person has more than one records of artist bio, one record is tagged as "primary bio". So we add four columns to the initial table by transformation.
+#### ArtistBio
+*PyTransform* 
+```
+n=getValue("TextType").find("Artist")
+m=getValue("PrimaryBio").find("Primary")
+if (n<=2) and (m<0):
+    return getValue("BioDsp")
+return ""
+```
+#### LuceArtistBio
+*PyTransform* 
+```
+s=getValue("TextType")
+if (s.find("Luce Artist Biography")>=0):
+    return getValue("BioDsp")
+```
 
+#### LuceArtistQuote
+*PyTransform* 
+```
+s=getValue("TextType")
+if (s.find("Quote")>=0):
+    return getValue("BioDsp")
+```
 
-
+#### PrimaryBio
+*PyTransform* 
+```
+n=getValue("TextType").find("Artist")
+m=getValue("PrimaryBio").find("Primary")
+if (n<=2) and (m>=0):
+    return getValue("BioDsp")
+return ""
+```
 
 ### SAAM Ontology
 
