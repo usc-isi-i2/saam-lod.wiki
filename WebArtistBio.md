@@ -69,7 +69,34 @@ return ""
 
 ### SAAM Ontology
 
-#### 
+#### PE_has_note_artistbio
 ```
-   
+   <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_note_artistbio">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P3_has_note"/>
+    </owl:DatatypeProperty>
+```
+    
+#### PE_has_note_luceartistbio
+```
+    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_note_luceartistbio">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P3_has_note"/>
+    </owl:DatatypeProperty>
+```
+
+#### PE_has_note_luceartistquote
+```
+    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_note_luceartistquote">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P3_has_note"/>
+    </owl:DatatypeProperty>
+```
+
+#### PE_has_note_primaryartistbio
+```
+    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_note_primaryartistbio">
+        <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P3_has_note"/>
+    </owl:DatatypeProperty>
 ```
