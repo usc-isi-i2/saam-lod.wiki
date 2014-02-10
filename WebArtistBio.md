@@ -1,7 +1,3 @@
-Problems: 
-* The CSV file for this table is messed up and the columns do not line up.
-* The model file from 2014-01-15 doesn't load properly.
-
 ### Sample Data
 
 ```
@@ -28,8 +24,11 @@ return "person-institution/"+getValue("ConstituentID")
 ### Object Properties
 
 Source `PersonInstitution_URI` property `PE_has_note_artistbio` target `column "ArtistBio"`
+
 Source `PersonInstitution_URI` property `PE_has_note_primaryartistbio` target `column "PrimaryBio"`
+
 Source `PersonInstitution_URI` property `PE_has_note_luceartistbio` target `column "LuceArtistBio"`
+
 Source `PersonInstitution_URI` property `PE_has_note_luceartistquote` target `column "LuceArtistQuote"`
 
 Note: There are three different text types, which are "artist bio","luceartist bio", and "luce artist quote". If a person has more than one records of artist bio, one record is tagged as "primary bio". So we add four columns to the initial table by transformation.
