@@ -31,7 +31,7 @@ Source `PersonInstitution_URI` property `PE_has_note_luceartistbio` target `colu
 
 Source `PersonInstitution_URI` property `PE_has_note_luceartistquote` target `column "LuceArtistQuote"`
 
-Note: There are three different text types, which are "artist bio","luceartist bio", and "luce artist quote". If a person has more than one records of artist bio, one record is tagged as "primary bio". So we add four columns to the initial table by transformation.
+Note: There are three different text types, which are "artist bio","luceartist bio", and "luce artist quote". If a person has more than one records of artist bio, one record is marked as "primary bio". So we add four columns to the initial table by transformation.
 #### ArtistBio
 *PyTransform* 
 ```
