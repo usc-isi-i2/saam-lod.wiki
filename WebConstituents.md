@@ -205,10 +205,12 @@ Uruguayan
 Venezuelan
 Welsh
 Yugoslavian
-Note:
-* When defining the thesauri, we replace blank space and brackets(such as "(",")") by "-". 
-* The values of nationality include "Unknown". We  replace "Unknown" by null.
 ```
+Note:
+* The blank space and brackets(such as "(",")")  are placed by "-". 
+* The values of nationality include "Unknown". We  replace "Unknown" by null.
+* The question mark ("?") is placed by null.
+
 
 
 
