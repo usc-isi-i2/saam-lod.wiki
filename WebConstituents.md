@@ -45,8 +45,12 @@ We need to talk with the museum experts about how to deal with it.
 #### NationalityThesauri_URI
 *PyTransform* 
 ```
-if getValue("Nationality").find("?")<0:
-    return "thesauri/nationality/"+getValue("Nationality")
+n=getValue("Nationality")
+n=n.replace("(","")
+n=n.replace(")","")
+n=n.replace(" ","-")
+if n.find("?")<0:
+    return "thesauri/nationality/"+n
 ```
 *Mapping* `classLink` of `E74_Group1`
 
@@ -55,8 +59,12 @@ Note: We need to define thesauri for these different nationalities.
 #### ProbablyNationalityThesauri_URI
 *PyTransform* 
 ```
-if getValue("Nationality").find("?")>=0:
-    return "thesauri/nationality/"+(getValue("Nationality").replace("?",""))
+n=getValue("Nationality")
+n=n.replace("(","")
+n=n.replace(")","")
+n=n.replace(" ","-")
+if n.find("?")>=0:
+    return "thesauri/nationality/"+(n.replace("?",""))
 ```
 *Mapping* `classLink` of `E74_Group2`
 
@@ -238,7 +246,7 @@ Note: Because the column "alphasortname" will be ignored, it is not needed any m
 ### further discussion
 #### nationality
 
-* The table includes the nationality of a person. There are two values that are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "German and French",and "Italian or Spanish". Do we need to manually deal with them(use two sentence to deal with the situation)? When defining the thesauri, do we need to replace the blank space by "-"? 
+* The table includes the nationality of a person. There are two values that are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "German and French",and "Italian or Spanish". Do we need to manually deal with them(use two sentence to deal with the situation)? When defining the thesauri, we replace the blank space,and brackets(such as "(",")") by "-". 
 
 * The distinct values are:
 American
@@ -304,7 +312,7 @@ Venezuelan
 Welsh
 Yugoslavian
 
-The values of nationality include "Unknown". Do we need to replace "Unknown" by null?
+The values of nationality include "Unknown". We  replace "Unknown" by null.
 
 #### skos
 * Do we need to add the following sentences for the PersonInstitution_URI:
@@ -312,4 +320,3 @@ The values of nationality include "Unknown". Do we need to replace "Unknown" by 
 <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 
 <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/person-institution"/>
-
