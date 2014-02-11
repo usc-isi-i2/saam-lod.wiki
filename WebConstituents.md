@@ -140,6 +140,75 @@ Note: We can define ontology to realize it. Which one is better?
        <skos:prefLabel>American</skos:prefLabel>
     </crm:E55_Type> 
 ```
+*Distinct Values*
+
+American
+American?
+Argentine
+Armenian
+Australian
+Austrian
+Austrian?
+Belgian
+Bohemian
+Brazilian
+British
+Burmese
+Canadian
+Chilean
+Chinese
+Cuban
+Czechoslovakian
+Danish
+Dutch
+English
+English?
+European
+Flemish
+French
+German
+German and French
+German?
+Greek
+Indian
+Iranian
+Irish
+Israeli
+Italian
+Italian or Spanish
+Italian-Swiss
+Italian?
+Japanese
+Javanese
+Luxembourgeois
+Mexican
+Norwegian
+Panamanian
+Persian
+Peruvian?
+Polish
+Puerto Rican
+Roman
+Russian
+Scottish
+South African
+South American?
+Spanish
+Spanish (New Spain)
+Swedish
+Swiss
+Taiwanese
+Turkish
+Unknown
+Uruguayan
+Venezuelan
+Welsh
+Yugoslavian
+Note:
+* When defining the thesauri, we replace blank space and brackets(such as "(",")") by "-". 
+* The values of nationality include "Unknown". We  replace "Unknown" by null.
+
+
 
 ### Object Properties
 
@@ -250,73 +319,7 @@ Note: Because the column "alphasortname" will be ignored, it is not needed any m
 ### further discussion
 #### nationality
 
-* The table includes the nationality of a person. There are two values that are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "German-and-French",and "Italian-or-Spanish". Do we need to manually deal with them(use two sentence to deal with the situation)? When defining the thesauri, we replace blank space and brackets(such as "(",")") by "-". 
-
-* The distinct values are:
-American
-American?
-Argentine
-Armenian
-Australian
-Austrian
-Austrian?
-Belgian
-Bohemian
-Brazilian
-British
-Burmese
-Canadian
-Chilean
-Chinese
-Cuban
-Czechoslovakian
-Danish
-Dutch
-English
-English?
-European
-Flemish
-French
-German
-German and French
-German?
-Greek
-Indian
-Iranian
-Irish
-Israeli
-Italian
-Italian or Spanish
-Italian-Swiss
-Italian?
-Japanese
-Javanese
-Luxembourgeois
-Mexican
-Norwegian
-Panamanian
-Persian
-Peruvian?
-Polish
-Puerto Rican
-Roman
-Russian
-Scottish
-South African
-South American?
-Spanish
-Spanish (New Spain)
-Swedish
-Swiss
-Taiwanese
-Turkish
-Unknown
-Uruguayan
-Venezuelan
-Welsh
-Yugoslavian
-
-The values of nationality include "Unknown". We  replace "Unknown" by null.
+* The table includes the nationality of a person. There are two values that are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "German-and-French",and "Italian-or-Spanish". Do we need to manually deal with them(use two sentence to deal with the situation)? 
 
 #### skos
 * Do we need to add the following sentences for the PersonInstitution_URI:
