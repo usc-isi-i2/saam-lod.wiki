@@ -43,25 +43,25 @@ return "thesauri/nametype/"+s
 #### NameType_URI
 *Definition example*
 ```
-   <crm:E55_Type rdf:about="http://collecion.americanart.si.edu/id/thesauri/nametype//Birth-or-Maiden-Name">
+   <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/nametype//Birth-or-Maiden-Name">
        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-       <skos:inScheme rdf:resource="http://collecion.americanart.si.edu/id/thesauri/nametype"/>
+       <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/nametype"/>
        <skos:prefLabel>Birth or Maiden Name</skos:prefLabel>
    </crm:E55_Type>
 ```
 ```
-<rdf:Description rdf:about="http://collecion.americanart.si.edu/id/thesauri/nametype/Birth-or-Maiden-Name">
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/nametype/Birth-or-Maiden-Name">
 	<rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
 </rdf:Description>
 
-<rdf:Description rdf:about="http://collecion.americanart.si.edu/id/thesauri/nametype">
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/nametype">
 	<rdf:type rdf:resource="http://www.w3.org/2008/05/skos#ConceptScheme"/>
 </rdf:Description>
 
-<rdf:Description rdf:about="http://collecion.americanart.si.edu/id/thesauri/nametype/Birth-or-Maiden-Name">
-	<topConceptOf xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collecion.americanart.si.edu/id/thesauri/nametype"/>
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/nametype/Birth-or-Maiden-Name">
+	<topConceptOf xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/nametype"/>
 	<rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
-	<inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collecion.americanart.si.edu/id/thesauri/nametype"/>
+	<inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/nametype"/>
 	<prefLabel xmlns="http://www.w3.org/2008/05/skos#">Birth or Maiden Name</prefLabel>
 </rdf:Description>
 ```
@@ -94,7 +94,7 @@ return getValue("NameTitle")+" "+getValue("FirstName")+" "+getValue("LastName")+
 
 #### PE_has_type_name
 ```
-   <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_type_name">
+   <owl:ObjectProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_has_type_name">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E21_Person"/>
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E55_Type"/>
         <rdfs:label>name type</rdfs:label>
