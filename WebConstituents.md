@@ -142,7 +142,7 @@ Note: We can define ontology to realize it. Which one is better?
 ```
 
 *Distinct Values*
-
+```
 American
 American?
 Argentine
@@ -208,6 +208,7 @@ Yugoslavian
 Note:
 * When defining the thesauri, we replace blank space and brackets(such as "(",")") by "-". 
 * The values of nationality include "Unknown". We  replace "Unknown" by null.
+```
 
 
 
