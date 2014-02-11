@@ -115,15 +115,15 @@ return "person-institution/"+getValue("ConstituentID")+"/death/date"
 #### Code_URI
 *Definition example*
 ```
-   <crm:E55_Type rdf:about="http://collecion.americanart.si.edu/id/thesauri/code/Verified">
+   <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/code/Verified">
        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-       <skos:inScheme rdf:resource="http://collecion.americanart.si.edu/id/thesauri/code"/>
+       <skos:inScheme rdf:resource="http://colletcion.americanart.si.edu/id/thesauri/code"/>
        <skos:prefLabel>Verified</skos:prefLabel>
     </crm:E55_Type>
 ```
 Note: We can define ontology to realize it. Which one is better?
 ```
-     <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_code">
+     <owl:ObjectProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_code">
          <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E55_Type"/>
         <rdfs:label>person/institution code</rdfs:label>
@@ -133,10 +133,10 @@ Note: We can define ontology to realize it. Which one is better?
 #### NationalityThesauri_URI
 *Definition example*
 ```
-   <crm:E55_Type rdf:about="http://collecion.americanart.si.edu/id/thesauri/nationality/American">
+   <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/nationality/American">
        <rdf:type rdf:resource="http://erlangen-crm.org/current#E74_Group"/>
        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-       <skos:inScheme rdf:resource="http://collecion.americanart.si.edu/id/thesauri/nationality"/>
+       <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/nationality"/>
        <skos:prefLabel>American</skos:prefLabel>
     </crm:E55_Type> 
 ```
@@ -182,7 +182,7 @@ Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "EndDa
 
 #### PE_probably_is_current_or_former_member_of
 ```
-   <owl:ObjectProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of">
+   <owl:ObjectProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
         <rdfs:range rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E74_Group"/>
         <rdfs:label>probably nationality</rdfs:label>
@@ -190,7 +190,7 @@ Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "EndDa
     </owl:ObjectProperty>
 
     <owl:ObjectProperty rdf:about="http://www.cidoc-crm.org/cidoc-crm#P107i_is_current_or_former_member_of">
-        <rdfs:subPropertyOf rdf:resource="http://collecion.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of"/>
+        <rdfs:subPropertyOf rdf:resource="http://collection.americanart.si.edu/id/ontologies#PE_probably_is_current_or_former_member_of"/>
     </owl:ObjectProperty>
 ```
 Note: The nationality of some person is not sure. So we define PE_probably_is_current_or_former_member_of.
@@ -198,7 +198,7 @@ Note: The nationality of some person is not sure. So we define PE_probably_is_cu
 
 #### PE_has_note_displaydate
 ```
-   <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_has_note_displaydate">
+   <owl:DatatypeProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_has_note_displaydate">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E39_Actor"/>
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P3_has_note"/>
     </owl:DatatypeProperty>
@@ -207,7 +207,7 @@ Note: Because the column "displaydate" will be ignored, it is not needed any mor
 
 #### PE_firstname
 ```
-     <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_firstname">
+     <owl:DatatypeProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_firstname">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
     </owl:DatatypeProperty>
@@ -215,7 +215,7 @@ Note: Because the column "displaydate" will be ignored, it is not needed any mor
 
 #### PE_lastname
 ```
-    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_lastname">
+    <owl:DatatypeProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_lastname">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
     </owl:DatatypeProperty>
@@ -223,7 +223,7 @@ Note: Because the column "displaydate" will be ignored, it is not needed any mor
 
 #### PE_suffix
 ```
-    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_suffix">
+    <owl:DatatypeProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_suffix">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
     </owl:DatatypeProperty>
@@ -232,7 +232,7 @@ Note: Because the column "displaydate" will be ignored, it is not needed any mor
 
 #### PE_nametitle
 ```
-    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_nametitle">
+    <owl:DatatypeProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_nametitle">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
     </owl:DatatypeProperty>
@@ -240,7 +240,7 @@ Note: Because the column "displaydate" will be ignored, it is not needed any mor
 
 #### PE_alphasortname
 ```
-    <owl:DatatypeProperty rdf:about="http://collecion.americanart.si.edu/id/ontologies#PE_alphasortname">
+    <owl:DatatypeProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_alphasortname">
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E82_Actor_Appellation"/>
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
     </owl:DatatypeProperty>
