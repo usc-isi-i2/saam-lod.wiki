@@ -26,6 +26,7 @@ return "person-institution/"+getValue("ConstituentID")
 ```
 nameType=getValue("NameType")
 nameType=nameType.replace(" ","-")
+nameType=nameType.replace("/","-")
 return "person-institution/"+getValue("ConstituentID")+"/appelletion/"+nameType
 ```
 *Mapping* `classLink` of `E82_Actor_Appellation1`
@@ -35,13 +36,14 @@ return "person-institution/"+getValue("ConstituentID")+"/appelletion/"+nameType
 ```
 s=getValue("NameType")
 s=s.replace(" ","-")
+nameType=nameType.replace("/","-")
 return "thesauri/nametype/"+s
 ```
 *Mapping* `classLink` of `E55_Type1`
 
-### thesauri
+### Thesauri
 #### NameType_URI
-*Definition example*
+*Definition Example*
 ```
    <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/nametype//Birth-or-Maiden-Name">
        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -65,7 +67,22 @@ return "thesauri/nametype/"+s
 	<prefLabel xmlns="http://www.w3.org/2008/05/skos#">Birth or Maiden Name</prefLabel>
 </rdf:Description>
 ```
-Note: We create a table including different name types. Karma is used to create the thesauri. Apache Any23 is used to convert the document of Turtle format to rdfxml format.
+
+*Distinct Values*
+```
+Pseudonym
+Later Name
+former name
+Preferred w/o accents
+Married Name
+Conferred Name
+Birth or Maiden Name
+Variant Name
+NEA application name
+```
+Note: 
+* We create a view used to extract different name types,and build a model to construct the thesauri. Karma is used to create the thesauri. Apache Any23 is used to convert the document of Turtle format to rdfxml format.
+* The blank space and "/" are  replace by "-".
 
 ### Object Properties
 
