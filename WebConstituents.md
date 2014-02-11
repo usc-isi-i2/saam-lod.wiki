@@ -111,9 +111,9 @@ return "person-institution/"+getValue("ConstituentID")+"/death/date"
 ```
 *Mapping* `classLink` of `E52_Time-Span2`
 
-### thesauri
+### Thesauri
 #### Code_URI
-*Definition example*
+*Definition Example*
 ```
    <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/code/Verified">
        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -131,7 +131,7 @@ Note: We can define ontology to realize it. Which one is better?
 ```
 
 #### NationalityThesauri_URI
-*Definition example*
+*Definition Example*
 ```
    <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/nationality/American">
        <rdf:type rdf:resource="http://erlangen-crm.org/current#E74_Group"/>
