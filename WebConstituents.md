@@ -210,6 +210,7 @@ Note:
 * The blank space and brackets(such as "(",")")  are placed by "-". 
 * The values of nationality include "Unknown". We  replace "Unknown" by null.
 * The question mark ("?") is placed by null.
+* We create a table including different nationalities, and build a model for it. Karma can be used to create the thesauri. Apache Any23 can be used to convert the document of Turtle format to rdfxml format. But now we create the thesauri by manual.
 
 
 
