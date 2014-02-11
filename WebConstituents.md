@@ -140,6 +140,7 @@ Note: We can define ontology to realize it. Which one is better?
        <skos:prefLabel>American</skos:prefLabel>
     </crm:E55_Type> 
 ```
+
 *Distinct Values*
 
 American
