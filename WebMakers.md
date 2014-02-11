@@ -40,13 +40,40 @@ return "object/"+getValue("ObjectID")+"/production"
 ```
 *Mapping* `classLink` of `E12_Production1`
 
-### thesauri
+### Thesauri
 #### Role_URI
-*Definition example*
+*Definition Example*
 
 ```
 
 ```
+*Distinct Values*
+Engraver
+Art Director
+Modeler
+Workshop
+Remodeler
+Manufacturer
+Sound
+Caster
+Glassblower
+Lithographer
+Founder
+Colorist
+Photographer
+Designer
+Fabricator
+Typographer
+Inventor
+Artist
+Distributor
+Papermaker
+Commissioner
+Retailer
+Publisher
+Assistant
+Author
+Printer
 Note: We create a table including different name types. Karma is used to create the thesauri. Apache Any23 is used to convert the document of Turtle format to rdfxml format.
 
 ### Object Properties
