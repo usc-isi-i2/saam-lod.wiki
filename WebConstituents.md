@@ -46,6 +46,8 @@ We need to talk with the museum experts about how to deal with it.
 *PyTransform* 
 ```
 n=getValue("Nationality")
+if n.find("Unknown")>=0:
+    return ""
 n=n.replace("(","")
 n=n.replace(")","")
 n=n.replace(" ","-")
@@ -60,6 +62,8 @@ Note: We need to define thesauri for these different nationalities.
 *PyTransform* 
 ```
 n=getValue("Nationality")
+if n.find("Unknown")>=0:
+    return ""
 n=n.replace("(","")
 n=n.replace(")","")
 n=n.replace(" ","-")
@@ -246,7 +250,7 @@ Note: Because the column "alphasortname" will be ignored, it is not needed any m
 ### further discussion
 #### nationality
 
-* The table includes the nationality of a person. There are two values that are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "German and French",and "Italian or Spanish". Do we need to manually deal with them(use two sentence to deal with the situation)? When defining the thesauri, we replace the blank space,and brackets(such as "(",")") by "-". 
+* The table includes the nationality of a person. There are two values that are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "German-and-French",and "Italian-or-Spanish". Do we need to manually deal with them(use two sentence to deal with the situation)? When defining the thesauri, we replace blank space and brackets(such as "(",")") by "-". 
 
 * The distinct values are:
 American
