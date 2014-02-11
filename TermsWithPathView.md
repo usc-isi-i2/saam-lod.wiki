@@ -46,6 +46,7 @@ type=type.replace(".","_")
 return "http://collecion.americanart.si.edu/id/thesauri/term/"+type
 ```
 *Mapping* `classLink` of `skos:Concept1`
+
 Note: It is used in creating the thesauri.
 
 ### Thesauri
