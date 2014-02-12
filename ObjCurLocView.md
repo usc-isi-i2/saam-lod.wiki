@@ -10,7 +10,7 @@ ObjectID,ComponentID,ComponentNumber,HomeLocationID,CurLocationID,CurSite,CurRoo
 ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurSite | CurRoom | CurUnitType | CurUnitNumber | CurUnitPosition | CurLevel | CurContainer | TempFlag | TempText | TempTicklerDate | TransCodeID | TransDate | Handler | PrevLocationID | PrevSite | PrevRoom | PrevUnitType | PrevUnitNumber | PrevUnitPostion | PrevLevel | PrevContainer | Description
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
 1500 | 1500 | 1975.19.7 | 13946 | 13946 | GA | D-42 |  |  |  | 0 |  | 0 | inv. | 1900-01-01 00:00:00 | 3 | 1999-05-26 00:00:00 |  | 5780 | HISTORICAL LOCATION |  |  |  |  |  |  | 
-1746 | 1746 | 1969.190 | -1 | 6752 | ML |  |  |  |  | 0 |  | 1 | ML2024:Hereford Post Office | 1900-01-01 00:00:00 | 1 | 1981-12-11 00:00:00 | O H | 5780 | HISTORICAL LOCATION |  |  |  |  |  |  | 
+1746 | 1746 | 1969.190 | -1 | 6752 | ML |  |  |  |  | 0 |  | 1 | ML2024:Hereford Post Office | 1900-01-01 00:00:00 | 1 | 1981-12-11 00:00:00 | O H | 5780 | HISTORICAL LOCATION |  |  |  |  |  |  | |
 
 Note: Web uses the columns "ObjectId", "Cursite", and "Description". We think the column named ComponentNumber refers object number. We ignore other columns. We are been told that the museum does not want to publish the current site of objects. So we will not publish the RDF data about them .
 ---
