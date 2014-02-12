@@ -49,3 +49,7 @@ We should look for examples from the British Museum or from the Yale data.
 ### Object Properties
 
 source `E22_Man-Made_Object1` property `P55_has_current_location` target `E53_Place1`
+
+source `E53_Place1` property `P3_has_note` target `column "Description"`
+
+source `E53_Place1` property `rdfs:label` target `column "CurSite"`
