@@ -151,3 +151,7 @@ Note: In the British Museum Ontology, "P141_assigned" is used to "E39_Actor". In
  </owl:Class>
 ```
 Note: They are used to realize the relationship among production, artist, object and role, which is like "A person or an institution took part in the production of an object as the role of artist".
+
+### Further Discussion
+* Some objects don't have object numbers. But in the WebObjCaption table, every object has an object number. Where are these objects from?
+* In our design, we don't consider the sub productions.
