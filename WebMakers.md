@@ -145,4 +145,4 @@ Note: In the British Museum Ontology, "P141_assigned" is used to "E39_Actor". In
         <rdfs:comment>This is a specialisation of Attribute Assignment in order to assign attributes and typing of properties which are sub properties / specialisations of CRM asserted in the  ontology</rdfs:comment>
  </owl:Class>
 ```
-Note: They are used to realize the relationship among production, artist, object and role, which is like "An artist took part in the production of an object as the role of artist".
+Note: They are used to realize the relationship among production, artist, object and role, which is like "A person or an institution took part in the production of an object as the role of artist".
