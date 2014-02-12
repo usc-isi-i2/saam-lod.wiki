@@ -2,18 +2,20 @@
 
 ```
 ConstituentID,ObjectID,Maker,DisplayName,DisplayDate,DisplayOrder,Role,Prefix,Suffix,AlphaSort,Displayed,	LastName,FirstName,NameTitle,all artists,object number
-195,824,"Bacon, Peggy",	"Peggy Bacon","born Ridgefield, CT 1895-died Kennebunk, ME", 1987,1, "Artist",			"Bacon", "Peggy",1,"Bacon","Peggy", "", "Peggy Bacon","1974.86.1"
+195,824,"Bacon, Peggy",	"Peggy Bacon","born Ridgefield, CT 1895-died Kennebunk, ME 1987",1, "Artist","",""			"Bacon", "Peggy","","",1,"Bacon , Peggy", "", "Peggy Bacon","1974.86.1"
 ```
 
 ConstituentID  | ObjectID  | Maker  | DisplayName  | DisplayDate  | DisplayOrder  | Role  | Prefix  | Suffix  | AlphaSort  | Displayed  | 	LastName  | FirstName  | NameTitle  | all artists  | object number
 --- | --- | --- |--- | --- | --- |--- | --- | --- |--- | --- | --- |--- | --- | --- | ---|
-195  | 824  | "Bacon Peggy"  | 	"Peggy Bacon"  | "born Ridgefield, CT 1895-died Kennebunk  |  ME"  |  1987  | 1  |  "Artist"  | "Bacon"  |  "Peggy"  | 1  | "Bacon"  | "Peggy"  |  ""  |  "Peggy Bacon"  | "1974.86.1" |
+195  | 824  | Bacon , Peggy  | Peggy Bacon | born Ridgefield, CT 1895-died Kennebunk, ME 1987  | 1  |  Artist |  |  | Bacon, Peggy  | 1 | Bacon  | Peggy  |  ""  |  Peggy Bacon  | 1974.86.1 
+1063 | 6032 | Culver, Charles |	Charles Culver | born Chicago, Heights, IL 1908-died Bellaire, MI 1967 | 1 | Artist | | | Culver, Charles | 1 | Culver | Charles | "" |Charles Culver |""|	
 ___
 
 Note:
 * This table is used to link artists (or institutions) to their object records. Both the WebMakers table and the Webconstituents table have the artists names but the Webmakers table contains NEA artists that we do not to link to for copyright reasons and none of these artists link to any object anyway. This table is only used as a link between those artists and their works. So we ignores columns that are about the names, which are  Maker, DisplayName, DisplayDate, Prefix, Suffix, AlphaSort, LastName, FirstName, NameTitle, and all artists. 
 * A view is created to add the column named "objectnumber". 
 * The column named "DisplayOrder" is ignored because we think it is only about the display order of the artists.
+### Model Screenshot
 
 ### Semantic Types
 #### PersonInstitution_URI
