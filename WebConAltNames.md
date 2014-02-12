@@ -81,7 +81,7 @@ Variant Name
 NEA application name
 ```
 Note: 
-* We create a view used to extract different name types,and build a model to construct the thesauri. Karma is used to create the thesauri. Apache Any23 is used to convert the document of Turtle format to rdfxml format.
+* We create a view used to extract different name types,and build a model to generate the thesauri. Karma is used to create the initial RDF file. Apache Any23 is used to convert it to a rdfxml file.
 * The blank space and "/" are  replace by "-".
 
 ### Object Properties
