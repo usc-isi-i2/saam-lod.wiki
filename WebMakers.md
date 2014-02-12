@@ -61,7 +61,7 @@ return "thesauri/role/"+role
 ```
 http://www.cidoc-crm.org/cidoc-crm/P14_carried_out
 ```
-*Mapping* `classLink` of `ref:Property1`
+*Mapping* `classLink` of `rdf:Property1`
 
 
 ### Thesauri
@@ -81,6 +81,7 @@ http://www.cidoc-crm.org/cidoc-crm/P14_carried_out
 </rdf:Description>
 ```
 *Distinct Values*
+```
 Engraver
 Art Director
 Modeler
@@ -107,6 +108,7 @@ Publisher
 Assistant
 Author
 Printer
+```
 Note: We create a view including different roles, and build a model to generate the thesauri. Karma is used to generate the initial RDF file. Apache Any23 is used to convert it to a rdfxml file.
 
 ### Object Properties
