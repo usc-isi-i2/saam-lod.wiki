@@ -7,20 +7,36 @@
 ___
 
 ### Semantic Types
-#### 
+#### Object_URI
 *PyTransform* 
 ```
+return "object/"+getValue("ObjectNumber")
 ```
-*Mapping* `classLink` of ` `
-
-
+*Mapping* `classLink` of `E22_Man-Made_Object1`
 
 ### Object Properties
 
-Source `E21_Person1` property `P1_is_identified_by` target `E82_Actor_Appellation1`
+Source `E22_Man-Made_Object1` property `PE_has_note_researchnotes` target `column "ResearchNotes"`
 
+Source `E22_Man-Made_Object1` property `PE_has_note_luceobjectquote` target `column "LuceObjectQuote"`
 
-Note: .
+Source `E22_Man-Made_Object1` property `PE_has_note_exhibitionlabel` target `column "ExhibitionLabel"`
+
+Source `E22_Man-Made_Object1` property `PE_has_note_videoclip` target `column "VideoClip"`
+
+Source `E22_Man-Made_Object1` property `PE_has_note_lucecenterlabel` target `column "LuceCenterLabel"`
+
+Source `E22_Man-Made_Object1` property `PE_has_note_newacquisitionlabel` target `column "NewAcquisitionLabel"`
+
+Source `E22_Man-Made_Object1` property `PE_has_note_gallerylabel` target `column "GalleryLabel"`
+Note: We add seven columns to the table by transformation. The example is:
+```
+column: GalleryLabel
+pyTransform:
+if getValue("TextType").find("Gallery Label")>=0:
+    return getValue("Description")
+```
+
 
 ### SAAM Ontology
 
