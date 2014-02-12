@@ -8,5 +8,5 @@ Yale Center for British Art
 
 British Museum
 * [http://collection.britishmuseum.org/id/person-institution/45008](http://collection.britishmuseum.org/id/person-institution/45008)
-* [http://collection.britishmuseum.org/resource?uri=http://collection.britishmuseum.org/id/object/EOC3130]
-(http://collection.britishmuseum.org/resource?uri=http://collection.britishmuseum.org/id/object/EOC3130)
+* [http://collection.britishmuseum.org/id/object/EOC3130]
+(http://collection.britishmuseum.org/id/object/EOC3130)
