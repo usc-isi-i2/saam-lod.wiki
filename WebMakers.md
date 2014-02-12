@@ -22,6 +22,7 @@ Note:
 return "person-institution/"+getValue("ConstituentID")
 ```
 *Mapping* `classLink` of `E39_Actor`
+
 Note: Because artists and institutions are involved, so we use "E39_Actor" as the classLink.
 
 
