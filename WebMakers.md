@@ -110,10 +110,17 @@ Note: We create a view including different roles, and build a model to generate 
 
 ### Object Properties
 
-Source `E21_Person1` property `P1_is_identified_by` target `E82_Actor_Appellation1`
+Source `E12_Production1` property `crm:P108_has_produced` target `E22_Man-Made_Object1` 
 
+Source `E12_Production1` property `crm:P14_carried_out_by` target `E39_Actor1` 
 
+Source `EE_Association1` property `crm:P140_assigned_attribute_to` target `E39_Actor1`
 
+Source `EE_Association1` property `crm:P141_assigned` target `E12_Production1`
+
+Source `EE_Association1` property `crm:P2_has_type` target `E55_Type1`
+
+Source `EE_Association1` property `PE_property` target `rdf:Property1`
 
 Note: In the British Museum Ontology, "P141_assigned" is used to "E39_Actor". In our design, "P140_assiged_attribute_to" is used instead. Because we think the role is an attribute of an artist.
 
