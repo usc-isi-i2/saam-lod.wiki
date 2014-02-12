@@ -12,26 +12,23 @@ ObjectID | ComponentID | ComponentNumber | HomeLocationID | CurLocationID | CurS
 1500 | 1500 | 1975.19.7 | 13946 | 13946 | GA | D-42 |  |  |  | 0 |  | 0 | inv. | 1900-01-01 00:00:00 | 3 | 1999-05-26 00:00:00 |  | 5780 | HISTORICAL LOCATION |  |  |  |  |  |  | 
 1746 | 1746 | 1969.190 | -1 | 6752 | ML |  |  |  |  | 0 |  | 1 | ML2024:Hereford Post Office | 1900-01-01 00:00:00 | 1 | 1981-12-11 00:00:00 | O H | 5780 | HISTORICAL LOCATION |  |  |  |  |  |  | 
 
-Note: the CSV file for this table is messed up and the columns do not line up.
-
+Note: Web uses the columns "ObjectId", "Cursite", and "Description". We think the column named ComponentNumber refers object number. We ignore other columns. We are been told that the museum does not want to publish the current site of objects. So we will not publish the RDF data about them .
 ---
+
 ### Semantic Types
 
-#### Object
+#### Object_URI
 *PyTransform* 
 ```
-return "object/"+getValue("ObjectID")
+return "object/"+getValue("ComponentNumber")
 ```
 
 *Mapping* `classLink` of `E22_Man-Made_Object1`
 
-* We should be consistent and use Object_URI for the new column for all object URIs. 
-* Also, we should define the URI in terms of `ObjectID` rather than accession number. The reason is that not all tables have accession number.
-
-#### Location
+#### Location_URI
 *PyTransform* 
 ```
-return "location/"+getValue("CurLocationId")
+return "object/"+getValue("ComponentNumber")+"/location"
 ```
 
 *Mapping* `classLink` of `E53_Place1`
