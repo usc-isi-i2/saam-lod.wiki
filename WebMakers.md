@@ -15,6 +15,7 @@ Note:
 * This table is used to link artists (or institutions) to their object records. Both the WebMakers table and the Webconstituents table have the artists names but the Webmakers table contains NEA artists that we do not to link to for copyright reasons and none of these artists link to any object anyway. This table is only used as a link between those artists and their works. So we ignores columns that are about the names, which are  Maker, DisplayName, DisplayDate, Prefix, Suffix, AlphaSort, LastName, FirstName, NameTitle, and all artists. 
 * A view is created to add the column named "objectnumber". 
 * The column named "DisplayOrder" is ignored because we think it is only about the display order of the artists.
+
 ### Model Screenshot
 
 ### Semantic Types
