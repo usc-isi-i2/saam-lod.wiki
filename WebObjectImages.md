@@ -1,9 +1,14 @@
 ### Sample Data
 
 ```
-
+ObjectID,ObjectNumber,ObjRightsType,RenditionNumber,Rank,PrimaryDisplay,MediaType,FileName
+11083,"1879.1","Unrestricted (Public Domain)","1879.1_1",1,1,"Digital Image - from CT","1879.1_1a.jpg"
+21145,"1882.1.7","Unrestricted (Public Domain)","1882.1.7_1",1,1,"Digital Image - from CT","1882.1.7_1a.jpg"
 ```
-
+ObjectID | ObjectNumber | ObjRightsType | RenditionNumber | Rank | PrimaryDisplay | MediaType | FileName
+--- | --- | --- | --- |--- | --- | --- | --- |
+11083 | 1879.1 | Unrestricted (Public Domain) | 1879.1_1 | 1 | 1 | Digital Image - from CT | 1879.1_1a.jpg
+21145 | 1882.1.7 | Unrestricted (Public Domain) | 1882.1.7_1 | 1 | 1 | Digital Image - from CT | 1882.1.7_1a.jpg
 ___
 
 ### Semantic Types
