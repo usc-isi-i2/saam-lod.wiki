@@ -32,10 +32,9 @@ Source `E22_Man-Made_Object1` property `PE_has_note_gallerylabel` target `column
 
 Note: We add seven columns to the table by transformation. The example is:
 
-*column: GalleryLabel*
-
-*pyTransform*
 ```
+*column: GalleryLabel
+*pyTransform
 if getValue("TextType").find("Gallery Label")>=0:
     return getValue("Description")
 ```
