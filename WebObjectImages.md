@@ -17,9 +17,13 @@ return "object/"+getValue("ObjectNumber")
 #### ObjectImage_URI
 *PyTransform* 
 ```
-return "object/"+getValue("ObjectNumber")+"/image"
+direct=getValue("ObjectNumber")[0:4]
+if len(getValue("FileName"))>1:
+    return "http://americanart.si.edu/images/"+direct+"/"+getValue("FileName")
 ```
 *Mapping* `classLink` of `E38_Image1`
+
+Note: The image directory is always the first 4 digits of the accession number. So the image for the accession number, 1981.76 would be 1981.76_1a.jpg and would found in the location: http://americanart.si.edu/images/1981/1981.76_1a.jpg. If a row has no value of FileName, the ObjectImage_URI will not be generated.
 
 #### 
 *PyTransform* 
