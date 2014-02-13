@@ -8,13 +8,13 @@ ObjectID,ObjectNumber,ObjRightsType,RenditionNumber,Rank,PrimaryDisplay,MediaTyp
 ObjectID | ObjectNumber | ObjRightsType | RenditionNumber | Rank | PrimaryDisplay | MediaType | FileName
 --- | --- | --- | --- |--- | --- | --- | --- |
 11083 | 1879.1 | Unrestricted (Public Domain) | 1879.1_1 | 1 | 1 | Digital Image - from CT | 1879.1_1a.jpg
-21145 | 1882.1.7 | Unrestricted (Public Domain) | 1882.1.7_1 | 1 | 1 | Digital Image - from CT | 1882.1.7_1a.jpg
-```
-```
+21145 | 1882.1.7 | Unrestricted (Public Domain) | 1882.1.7_1 | 1 | 1 | Digital Image - from CT | 1882.1.7_1a.jpg |
+
 Note: 
 * Display images if (Rank=1 and PrimaryDisplay=1 and (ObjrightsType is not Restricted(see File)). We insert a column "ImageDisplayType_URI". If the image is displayed, the value will be thesauri/imageshowtype/displayimage. The other value is thesauri/imageshowtype/undisplayimage
 * Should we only publish the image that the museum has the copyright?
 * We ignore column "RenditiaonNumber".
+
 ___
 
 ### Semantic Types
