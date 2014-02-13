@@ -27,6 +27,7 @@ if len(getValue("FileName"))>1 and media.find("Luce")>=0:
 return url
 ```
 *Mapping* `classLink` of `E38_Image1`
+
 Note:It is the real location of a image. There are three different types of the media view. And their location are different.
 
 
