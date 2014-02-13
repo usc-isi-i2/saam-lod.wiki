@@ -9,6 +9,11 @@ ObjectID | ObjectNumber | ObjRightsType | RenditionNumber | Rank | PrimaryDispla
 --- | --- | --- | --- |--- | --- | --- | --- |
 11083 | 1879.1 | Unrestricted (Public Domain) | 1879.1_1 | 1 | 1 | Digital Image - from CT | 1879.1_1a.jpg
 21145 | 1882.1.7 | Unrestricted (Public Domain) | 1882.1.7_1 | 1 | 1 | Digital Image - from CT | 1882.1.7_1a.jpg
+```
+```
+Note: 
+*Rank=1, PrimaryDisplay=1, ObjrightsType="Unrestricted", FileName!=null.
+*We ignore columns "Rank" and "PrimaryDisplay".
 ___
 
 ### Semantic Types
@@ -107,6 +112,22 @@ Undetermined*
 Note: 
 * We define three different right types that are "restricted","unrestricted",and "undetermined". 
 * We should talk with the museum experts about the meanings of other values, which are  "copyright not applicable","NULL" or "(not assigned)".
+
+#### MediaType_URI
+*Definition Example*
+```
+```
+*Distinct Values*
+```
+Negative
+Slide
+Black and White Print
+Color Transparency
+Digital Image - from CT
+Digital Image - Direct Capture
+Digital Image - from Slide
+```
+
 
 ### Object Properties
 
