@@ -123,6 +123,15 @@ Note:
 * We define three different right types that are "restricted","unrestricted",and "undetermined". 
 * We should talk with the museum experts about the meanings of other values, which are  "copyright not applicable","NULL" or "(not assigned)".
 * We consider using  "cdm:P105_right_held_by" rather than "cdm:P140_is_subject_to".
+* We also can deal with it by the following :
+```
+<owl:DatatypeProperty rdf:about="***/PX_has_copyright">
+	<rdfs:subPropertyOf rdf:resource="http://erlangen-crm.org/current/P3_has_note"/>
+	<rdfs:label>has copyright</rdfs:label>
+	<rdfs:comment>This is a sub-property of crm:P3_has_note, used to represent copyright information</rdfs:comment>
+</owl:DatatypeProperty>
+```
+
 
 #### MediaType_URI
 *Definition Example*
@@ -171,5 +180,4 @@ Source `E38_Image1` property  `crm:P2_has_type`  target `E55_Type1`
 Source `E38_Image1` property  `crm:P2_has_type`  target `E55_Type2`
 
 Source `E75_Conceptual_Object_Appellation1` property `rdfs:label`  target `column “FileName”`
-
 
