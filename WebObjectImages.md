@@ -12,7 +12,7 @@ ObjectID | ObjectNumber | ObjRightsType | RenditionNumber | Rank | PrimaryDispla
 ```
 ```
 Note: 
-*Display images if (Rank=1 and PrimaryDisplay=1 and (ObjrightsType is not Restricted(see File)). Now we insert a column "ImageDisplayType_URI". If the image is displayed, the value will be thesauri/imageshowtype/displayimage. The other value is thesauri/imageshowtype/undisplayimage
+*Display images if (Rank=1 and PrimaryDisplay=1 and (ObjrightsType is not Restricted(see File)). We insert a column "ImageDisplayType_URI". If the image is displayed, the value will be thesauri/imageshowtype/displayimage. The other value is thesauri/imageshowtype/undisplayimage
 *Should we only publish the image that the museum has the copyright?
 *We ignore column "RenditiaonNumber".
 ___
@@ -36,6 +36,7 @@ if len(getValue("FileName"))>1:
 
 Note: 
 * The image directory is always the first 4 digits of the accession number. So the image for the accession number, 1981.76 would be 1981.76_1a.jpg and would found in the location: http://americanart.si.edu/images/1981/1981.76_1a.jpg. If a row has no value of FileName, the ObjectImage_URI will not be generated.
+* It is the real url of the image. When you input it in the web browser, a image will display.
 * According to the table, every object has no more than one image.
 
 #### ObjRightType_URI
@@ -57,26 +58,34 @@ if len(right)<=0:
 ```
 *Mapping* `classLink` of `E30_Right1 `
 
-#### 
+
+#### ImageDisplay_URI
 *PyTransform* 
 ```
-
+n1= getValue("Rank")
+n2= getValue("PrimaryDisplay")
+n3= getValue("ObjRightsType")
+if n1=="1" and n2=="1" and (n3.find("Unrestriected")>=0):
+    return "thesauri/imagedisplaytype/displayimage"
+return "thesauri/imagedisplaytype/undisplayimage"
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E55_Type1`
 
-#### 
+#### MediaType_URI
 *PyTransform* 
 ```
-
+type=getValue("MediaType").replace(" - ","-")
+type=type.replace(" ","-")
+return "thesauri/mediatype/"+type
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E55_Type2 `
 
-#### 
+#### FileName_URI
 *PyTransform* 
 ```
-
+return "object/"+getValue("ObjectNumber")+"/images/filename"
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E75_Conceptual_Object_Appellation>`
 
 
 ### Thesauri
@@ -118,6 +127,11 @@ Note:
 #### MediaType_URI
 *Definition Example*
 ```
+    <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/mediatype/Black-and-White-Print">
+         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+         <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/mediatype"/>
+         <skos:prefLabel>Black-and-White-Print</skos:prefLabel>
+    </crm:E55_Type> 
 ```
 *Distinct Values*
 ```
@@ -129,7 +143,20 @@ Digital Image - from CT
 Digital Image - Direct Capture
 Digital Image - from Slide
 ```
-
+#### ImageDisplayType_URI
+*Definition Example*
+```
+   <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/imagedisplaytype/undisplayimage">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/imagedisplaytype"/>
+        <skos:prefLabel>undisplay image</skos:prefLabel>
+    </crm:E55_Type> 
+```
+*Distinct Values*
+```
+undisplayimage
+displayimage
+```
 
 ### Object Properties
 
