@@ -12,8 +12,9 @@ ObjectID | ObjectNumber | ObjRightsType | RenditionNumber | Rank | PrimaryDispla
 ```
 ```
 Note: 
-*Rank=1, PrimaryDisplay=1, ObjrightsType="Unrestricted", FileName!=null.
-*We ignore columns "Rank" and "PrimaryDisplay".
+*Display images if (Rank=1 and PrimaryDisplay=1 and (ObjrightsType is not Restricted(see File)). Now we insert a column "ImageDisplayType_URI". If the image is displayed, the value will be thesauri/imageshowtype/displayimage. The other value is thesauri/imageshowtype/undisplayimage
+*Should we only publish the image that the museum has the copyright?
+*We ignore column "RenditiaonNumber".
 ___
 
 ### Semantic Types
