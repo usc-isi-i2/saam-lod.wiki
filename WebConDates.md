@@ -79,7 +79,6 @@ if getValue("DateDescription").find("Birth")>=0:
 ```
 if getValue("DateDescription").find("Death")>=0:
     return getValue("DateBegSearch")
-"
 ```
 
 ### further discussion
