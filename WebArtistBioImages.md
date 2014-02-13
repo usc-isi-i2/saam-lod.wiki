@@ -7,21 +7,79 @@
 ___
 
 ### Semantic Types
-#### 
+#### PersonInstitution_URI
 *PyTransform* 
 ```
+return "person-institution/"+getValue("ConstituentID")
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E21_Person1`
+
+#### PersonImage_URI
+*PyTransform* 
+```direct=getValue("ObjectNumber")[0:4]
+media=getValue("MediaView")
+if len(getValue("FileName"))>1 and media.find("Collection")>=0:
+    url="http://americanart.si.edu/images/"+direct+"/"+getValue("FileName")
+if len(getValue("FileName"))>1 and media.find("Juley")>=0:
+    url="http://americanart.si.edu/images/JuleyBio/"+getValue("FileName")
+if len(getValue("FileName"))>1 and media.find("Luce")>=0:
+    url="http://americanart.si.edu/images/luce/artists/"+getValue("FileName")
+return url
+```
+*Mapping* `classLink` of `E38_Image1`
+Note:It is the real location of a image. There are three different types of the media view. And their location are different.
+
+
+#### MainPersonImage_URI
+*PyTransform* 
+```
+if getValue("PrimaryDisplay").find("1")>=0:
+    return getValue("PersonImage_URI")
+```
+*Mapping* `classLink` of `E38_Image2`
+Note: PrimaryDisplay=1 Image will display first if more than one image.
+
+#### FileName_URI
+*PyTransform* 
+```
+return "person-institution/"+getValue("ConstituentID")+"/images/filename"
+```
+*Mapping* `classLink` of `E75_Conceptual_Object_Appellation1`
+
+#### MediaView_URI
+*PyTransform* 
+```
+type=getValue("MediaView").replace(" ","-")
+return "thesauri/mediaview/"+type
+```
+*Mapping* `classLink` of `E55_Type1`
+
+#### Object_URI
+*PyTransform* 
+```
+if(len(getValue("ObjectNumber"))>1):
+    return "object/"+getValue("ObjectNumber")
+```
+*Mapping* `classLink` of `E22_Man-Made_Object1`
+
 
 
 ### Thesauri
-#### 
+#### MediaView
 *Definition Example*
 ```
+    <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/mediaview/Permanent-Collection">
+         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+         <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/meidaview"/>
+         <skos:prefLabel>Permanent Collection </skos:prefLabel>
+     </crm:E55_Type> 
 ```
 
 *Distinct Values*
 ```
+Juley
+Luce
+Permanent Collection
 ```
 
 ### Object Properties
@@ -32,9 +90,11 @@ Source `E21_Person1` property  `P138i_has_representation`  target ` E38_Image1`
 
 Source `E38_Image1` property  `P2_has_type`  target `E55_Type1`
 
+Source `E38_Image1` property  `P2_has_type`  target `E22_Man-Made_Object1`
+
 Source `E38_Image1` property  `P3_has_note`  target `column "PublicCaption"`
 
-Source `E38_Image1` property  `P1_is_identified_by`  target `  E75_Conceptual_Object_Appellation1`
+Source `E38_Image1` property  `P1_is_identified_by`  target `E75_Conceptual_Object_Appellation1`
 
 Source `E75_Conceptual_Object_Appellation1` property  `rdfs:label `  target `column “FileName”` 
 
