@@ -160,12 +160,16 @@ displayimage
 
 ### Object Properties
 
-Source `  ` property  `   `  target `   `
+Source `E22_Man-Made_Object1` property `P138i_has_representation `  target `E38_Image1`
+
+Source `E38_Image1` property `P104_is_subject_to`  target ` E30_Right1`
+
+Source `E38_Image1` property `P1_is_identified_by`  target ` E75_Conceptual_Object_Appellation1`
+
+Source `E38_Image1` property  `crm:P2_has_type`  target `E55_Type1`
+
+Source `E38_Image1` property  `crm:P2_has_type`  target `E55_Type2`
+
+Source `E75_Conceptual_Object_Appellation1` property `rdfs:label`  target `column “FileName”`
 
 
-
-### SAAM Ontology
-
-#### 
-```
-```
