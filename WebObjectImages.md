@@ -112,6 +112,7 @@ Undetermined*
 Note: 
 * We define three different right types that are "restricted","unrestricted",and "undetermined". 
 * We should talk with the museum experts about the meanings of other values, which are  "copyright not applicable","NULL" or "(not assigned)".
+* We consider using  "cdm:P105_right_held_by" rather than "cdm:P140_is_subject_to".
 
 #### MediaType_URI
 *Definition Example*
