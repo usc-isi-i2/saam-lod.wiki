@@ -27,12 +27,24 @@ Note:
 * The image directory is always the first 4 digits of the accession number. So the image for the accession number, 1981.76 would be 1981.76_1a.jpg and would found in the location: http://americanart.si.edu/images/1981/1981.76_1a.jpg. If a row has no value of FileName, the ObjectImage_URI will not be generated.
 * According to the table, every object has no more than one image.
 
-#### 
+#### ObjRightType_URI
 *PyTransform* 
 ```
-
+right=getValue("ObjRightsType")
+if right.find("Unrestricted")>=0:
+    return "thesauri/objrightstype/unrestricted"
+if right.find("Restricted")>=0:
+    return "thesauri/objrightstype/restricted"
+if right.find("Undetermined")>=0:
+    return "thesauri/objrightstype/undetermined"
+if right.find("Copyright Not Applicable")>=0:
+    return ""
+if right.find("Not Assigned")>=0:
+    return ""
+if len(right)<=0:
+    return ""
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E30_Right1 `
 
 #### 
 *PyTransform* 
