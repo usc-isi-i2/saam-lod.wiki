@@ -72,6 +72,12 @@ if len(right)<=0:
 #### ObjRightsType_URI
 *Definition Example*
 ```
+<crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/objrightstype/unrestricted">
+       <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E30_Right"/>
+       <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+       <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/objrighsttype"/>
+       <skos:prefLabel>unrestricted right </skos:prefLabel>
+    </crm:E55_Type> 
 ```
 
 *Distinct Values*
