@@ -19,7 +19,8 @@ Note:
     ON cbev2.WebObjDimensions.ObjectID = cbev2.WebObjCaption.ObjectID
 ```
 
-2.In this table, the values of the column named label are empty.  The values of the columns named WeightCH and WeightCM are all zero. Are they used? Do they need to be included in the model?  We ignored them.
+2.In this table, the values of the column named label are empty.  We ignored them.
+The values of the columns named WeightCH and WeightCM are all zero. Are they used? Do they need to be included in the model? 
 
 3.We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model? We ignored them.
 
