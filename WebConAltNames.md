@@ -36,7 +36,7 @@ return "person-institution/"+getValue("ConstituentID")+"/appelletion/"+nameType
 ```
 s=getValue("NameType")
 s=s.replace(" ","-")
-nameType=nameType.replace("/","-")
+s=s.replace("/","-")
 return "thesauri/nametype/"+s
 ```
 *Mapping* `classLink` of `E55_Type1`
