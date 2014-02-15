@@ -19,11 +19,11 @@ Note:
     ON cbev2.WebObjDimensions.ObjectID = cbev2.WebObjCaption.ObjectID
 ```
 
-2.In this table, the values of the column named label are empty.  Is it used? Do it need to be included in the model?
+2.In this table, the values of the column named label are empty.  The values of the columns named WeightCH and WeightCM are all zero. Are they used? Do they need to be included in the model?  We ignored them.
 
-3.We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model?
+3.We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model? We ignored them.
 
-4.The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model?
+4.The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model? We ignored them.
 
 5.The column named element has several distinct values, which are:
 
