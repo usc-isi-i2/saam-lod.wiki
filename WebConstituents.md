@@ -85,33 +85,7 @@ return "person-institution/"+getValue("ConstituentID")+"/appellation/displayname
 
 Note: Some people have many appellations, which are recorded in the table "WebConAltNames".We use different directories,such as appellation/displayname/ , appellation/VariantName ,and so on.
 
-#### Birth_URI
-*PyTransform* 
-```
-return "person-institution/"+getValue("ConstituentID")+"/birth"
-```
-*Mapping* `classLink` of `E67_Birth1`
 
-#### Death_URI
-*PyTransform* 
-```
-return "person-institution/"+getValue("ConstituentID")+"/death" 
-```
-*Mapping* `classLink` of `E69_Death1`
-
-#### BeginDate_URI
-*PyTransform* 
-```
-return "person-institution/"+getValue("ConstituentID")+"/birth/date"
-```
-*Mapping* `classLink` of `E52_Time-Span1`
-
-#### EndDate_URI
-*PyTransform* 
-```
-return "person-institution/"+getValue("ConstituentID")+"/death/date"
-```
-*Mapping* `classLink` of `E52_Time-Span2`
 
 ### Thesauri
 #### Code_URI
@@ -228,11 +202,6 @@ Source `E21_Person1` property `P1_is_identified_by` target `E82_Actor_Appellatio
 
 Source `E21_Person1` property `P48_has_preferred_identifier` target `E42_Identifier1` 
 
-Source `E21_Person1` property `P98i_was_born` target `E67_Birth1`
-
-Source `E21_Person1` property `P100i_died_in` target `E68_Death1` 
-
-
 Source `E82_Actor_Appellation1` property `rdfs:label` target `column "DisplayName"` 
 
 Source `E82_Actor_Appellation1` property `PE_firstname` target `column "FirstName"` 
@@ -243,16 +212,7 @@ Source `E82_Actor_Appellation1` property `PE_suffix` target `column "Suffix"`
 
 Source `E82_Actor_Appellation1` property `PE_nametitle` target `column "NameTitle"` 
 
-
 Source `E42_Identifier1` property `rdfs:label` target `column "ConstituentID"`
-
-Source `E67_Birth1` property `P4_has_time-span` target `E52_Time-Span1`
-
-Source `E52_Time-Span1` property `P82_at_some_time_within` target `column "BeginDate"`
-
-Source `E68_Death1` property `P4_has_time-span` target `E52_Time-Span2`  
-
-Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "EndDate"`
 
 ###SAAM Ontology
 
