@@ -39,14 +39,16 @@ if getValue("DateDescription").find("Death")>=0:
 #### BeginDate_URI
 *PyTransform* 
 ```
-return "person-institution/"+getValue("ConstituentID")+"/birth/date"
+if getValue("DateDescription").find("Birth")>=0 and int(getValue("DateBegSearch")) > 0 :
+    return "person-institution/"+getValue("ConstituentID")+"/birth/date"
 ```
 *Mapping* `classLink` of `E52_Time-Span1`
 
 #### EndDate_URI
 *PyTransform* 
 ```
-return "person-institution/"+getValue("ConstituentID")+"/death/date"
+if getValue("DateDescription").find("Death")>=0 and int(getValue("DateEndSearch")) > 0 :
+    return "person-institution/"+getValue("ConstituentID")+"/death/date"
 ```
 *Mapping* `classLink` of `E52_Time-Span2`
 
@@ -67,18 +69,56 @@ Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "Death
 
 Note: We add two columns to record the birth date and death date.
 
+#### BirthDay2Digit
+*PyTransform* 
+```
+return "%02d" % int(getValue("DayBegSearch"))
+````
+
+#### BirthMonth2Digit
+*PyTransform* 
+```
+return "%02d" % int(getValue("MonthBegSearch"))
+````
+
 #### BirthDateLabel 
 *PyTransform* 
 ```
+x = ""
 if getValue("DateDescription").find("Birth")>=0:
-    return getValue("DateBegSearch")+"/"+getValue("MonthBegSearch")+"/"+getValue("DayBegSearch")
+    if int(getValue("DateBegSearch")) > 0 :
+        x = getValue("DateBegSearch")
+    if int(getValue("MonthBegSearch")) > 0 :
+        x = x+"/"+getValue("MonthDay2Digit")
+    if int(getValue("DayBegSearch")) > 0 :
+        x = x+"/"+getValue("BirthDay2Digit")
+return x
 ```
+
+#### DeathDay2Digit
+*PyTransform* 
+```
+return "%02d" % int(getValue("DayEndSearch"))
+````
+
+#### DeathMonth2Digit
+*PyTransform* 
+```
+return "%02d" % int(getValue("MonthBegSearch"))
+````
 
 #### DeathDateLabel 
 *PyTransform* 
 ```
+x = ""
 if getValue("DateDescription").find("Death")>=0:
-    return getValue("DateBegSearch")
+    if int(getValue("DateEndSearch")) > 0 :
+        x = getValue("DateEndSearch")
+    if int(getValue("MonthEndSearch")) > 0 :
+        x = x+"/"+getValue("DeathMonth2Digit")
+    if int(getValue("DayEndSearch")) > 0 :
+        x = x+"/"+getValue("DeathDay2Digit")
+return x
 ```
 
 ### further discussion
