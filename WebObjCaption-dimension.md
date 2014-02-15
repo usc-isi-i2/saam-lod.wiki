@@ -63,15 +63,15 @@ What are the meanings of these values? Do we need to define thesauri for them?
 ### Example
 ```
   <crm:E22_Man-Made_Object rdf:about="http://collection.americanart.si.edu/id/object/1950.4.18
-     <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/height/inch"/>
-     <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/height/cm"/>
-     <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/width/inch"/>
+      <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/height/inch"/>
+      <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/height/cm"/>
+      <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/width/inch"/>
 	<crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/width/cm"/>
 	<crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/depth/inch"/>
 	<crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/depth/cm"/>
    </crm:E22_Man-Made_Object>
 	
-   <crm:E54_Dimension rdf:about="http://collection.americanart.si.edu/id/object/1950.4.18/height/cm">
+  <crm:E54_Dimension rdf:about="http://collection.americanart.si.edu/id/object/1950.4.18/height/cm">
 	<crm:P2_has_type rdf:resource="http://collection.britishmuseum.org/id/thesauri/dimension/height"/>
 	<crm:P90_has_value rdf:datatype="http://www.w3.org/2001/XMLSchema#double">11.7475</crm:P90_has_value>
 	<crm:P91_has_unit rdf:resource="http://qudt.org/vocab/unit#Centimeter"/>
