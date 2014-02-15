@@ -88,6 +88,17 @@ if getValue("ConGeoCode").find("Residence")>=1:
 </rdf:Description>
 ```
 
+```
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/thesauri/place/thesauri/place/United-States">
+	<rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
+	<inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/place"/>
+	<rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+	<P2_has_type xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/placetype/Country"/>
+	<topConceptOf xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/place"/>
+	<prefLabel>United States</prefLabel>
+</rdf:Description>
+```
+
 *Distinct Values*
 ```
 ```
@@ -97,10 +108,19 @@ Note: We need to define places that appears in the table, that include city,coun
 #### placetype 
 *Definition Example*
 ```
+<crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/placetype/City">
+  <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+  <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/placetype"/>
+  <skos:prefLabel>City</skos:prefLabel>
+</crm:E55_Type>
 ```
 
 *Distinct Values*
 ```
+City
+County
+State
+Country
 ```
 
 ### Object Properties
