@@ -13,6 +13,11 @@ HeightCM | HeightIN | WidthCM | WidthIN | DepthCM | DepthIN | DiamCM | DiamIN | 
 
 Note: 
 1.The initial table does not include the column named "objectnumber". We create a view named WebObjDimensions_view to add this column.
+```
+    SELECT cbev2.WebObjCaption.objectnumber, cbev2.WebObjDimensions.*
+    FROM  cbev2.WebObjDimensions LEFT OUTER JOIN cbev2.WebObjCaption 
+    ON cbev2.WebObjDimensions.ObjectID = cbev2.WebObjCaption.ObjectID
+```
 
 2.In this table, the values of the column named label are empty.  Is it used? Do it need to be included in the model?
 
@@ -54,3 +59,8 @@ overall_10
 overall_9
 
 What are the meanings of these values? Do we need to define thesauri for them?
+```
+SELECT cbev2.WebObjCaption.objectnumber, cbev2.WebObjDimensions.*
+FROM  cbev2.WebObjDimensions LEFT OUTER JOIN cbev2.WebObjCaption 
+ON cbev2.WebObjDimensions.ObjectID = cbev2.WebObjCaption.ObjectID
+```
