@@ -18,6 +18,9 @@ return "object/"+getValue("ObjectNumber")
 ```
 *Mapping* `classLink` of `E22_Man-Made_Object1`
 
+Pedro: there is a more elegant way to do this by defining a PyTransform to map each of the values in TextType to the corresponding  PE_ property. 
+Then, use the `specifies specialization for edge` feature in the semantic types dialog to tell Karma to use the corresponding property. I can show Jane how to do this.
+
 ### Object Properties
 
 Source `E22_Man-Made_Object1` property `PE_has_note_researchnotes` target `column "ResearchNotes"`
