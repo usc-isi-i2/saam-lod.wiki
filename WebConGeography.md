@@ -21,65 +21,80 @@ ___
 ```
 return "person-institution/"+getValue("ConstituentID")
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E21_Person1 `
 
-#### 
+#### Death_URI
 *PyTransform* 
 ```
+if getValue("ConGeoCode").find("Death")>=0:
+    return  getValue("PersonInstitution_URI")+"/"+"death"
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E69_Death1 `
 
-#### 
+#### Birth_URI
 *PyTransform* 
 ```
+if getValue("ConGeoCode").find("Birth")>=0:
+    return  getValue("PersonInstitution_URI")+"/"+"birth"
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E67_Birth1`
 
-#### 
+#### Associate_URI
 *PyTransform* 
 ```
+if getValue("ConGeoCode").find("Associate")>=0:
+    return  getValue("PersonInstitution_URI")+"/"+"associate"
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E5_Event1`
 
-#### 
+#### Place_URI
 *PyTransform* 
 ```
+city=getValue("City").replace(" ","-")
+county=getValue("County").replace(" ","-")
+state=getValue("State").replace(" ","-")
+country=getValue("Country").replace(" ","-")
+if len(city)>=1:
+    return "thesauri/place/"+city
+if len(county)>=1:
+    return "thesauri/place/"+county
+if len(state)>=1:
+    return "thesauri/place/"+state
+if len(country)>=1:
+    return "thesauri/place/"+country
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E53_Place1 `
 
-#### 
+#### ResidencePlace_URI
 *PyTransform* 
 ```
+if getValue("ConGeoCode").find("Residence")>=1:
+    return getValue("Place_URI")
 ```
-*Mapping* `classLink` of ` `
-
-#### 
-*PyTransform* 
-```
-```
-*Mapping* `classLink` of ` `
-
-#### 
-*PyTransform* 
-```
-```
-*Mapping* `classLink` of ` `
-
-#### 
-*PyTransform* 
-```
-```
-*Mapping* `classLink` of ` `
-
-#### 
-*PyTransform* 
-```
-```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E53_Place2`
 
 
 ### Thesauri
-#### 
+#### place 
+*Definition Example*
+```
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/thesauri/place/thesauri/place/Massachusetts">
+	<rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
+	<inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/place"/>
+	<rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+	<P2_has_type xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/placetype/State"/>
+	<broader  xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/place/United-States"/>
+	<prefLabel>Massachusetts</prefLabel>
+</rdf:Description>
+```
+
+*Distinct Values*
+```
+```
+
+Note: We need to define places that appears in the table, that include city,county,states and country.For example, a city is a place, and is a part of a county.
+
+#### placetype 
 *Definition Example*
 ```
 ```
