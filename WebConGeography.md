@@ -133,11 +133,10 @@ Source `E21_Person1` property  `P98i_was_born`  target `E67_Birth1`
 
 Source `E21_Person1` property  `P100i_died_in`  target `E69_Death1`
 
-Source `E21_Person1` property  `P69_is_associated_with`  target `E5_Event1>
+Source `E21_Person1` property  `P69_is_associated_with`  target `E5_Event1`
 
 Source `E5_Event1` property  `P7_took_place_at`  target `E53_Place1`
 
 Source `E67_Birth1` property  `P7_took_place_at`  target `E53_Place1`
 
-Source `E69_Death` property  `P7_took_place_at`  target `E53_Place1`
-
+Source `E69_Death1` property  `P7_took_place_at`  target `E53_Place1`
