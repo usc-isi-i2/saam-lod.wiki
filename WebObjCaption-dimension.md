@@ -60,6 +60,27 @@ overall_9
 
 What are the meanings of these values? Do we need to define thesauri for them?
 
+### Thesauri
+#### dimension
+*Definition Example*
+```
+   <crm:E55_Type rdf:about="http://collection.britishmuseum.org/id/thesauri/dimension/weight">
+      <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+      <skos:inScheme rdf:resource="http://collection.britishmuseum.org/id/thesauri/dimension"/>
+      <skos:prefLabel>weight</skos:prefLabel>
+    </crm:E55_Type>
+```
+
+*Distinct Values*
+```
+height
+width
+depth
+diamerter
+length
+weight
+```
+
 ### Example
 ```
   <crm:E22_Man-Made_Object rdf:about="http://collection.americanart.si.edu/id/object/1950.4.18
