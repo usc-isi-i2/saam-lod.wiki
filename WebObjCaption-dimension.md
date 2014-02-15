@@ -81,7 +81,7 @@ length
 weight
 ```
 
-### Example
+### RDF Example
 ```
   <crm:E22_Man-Made_Object rdf:about="http://collection.americanart.si.edu/id/object/1950.4.18
     <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/height/inch"/>
