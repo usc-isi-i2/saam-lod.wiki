@@ -18,7 +18,7 @@ Note:
 ---
 
 ### Image
-![](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConstituents-person-view1.png)
+crm-models/sreenshot/WebConstituents-person-view1.png
 
 ### Semantic Types
 #### PersonInstitution_URI
