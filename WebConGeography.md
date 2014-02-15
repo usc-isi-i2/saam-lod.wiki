@@ -13,6 +13,7 @@ ConstituentID | City | County | State | Country | ConGeoCode |
 Note: 
 * Geographical data for all artists. There are four types of ConGeoCode: Place of Birth, Place of Death, Associated Place, Last Known Residence.
 * http://collection.britishmuseum.org/resource?uri=http%3A%2F%2Fcollection.britishmuseum.org%2Fid%2Fplace%2Fx17904
+
 ___
 
 ### Semantic Types
@@ -83,6 +84,7 @@ if getValue("ConGeoCode").find("Residence")>=1:
 	<inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/place"/>
 	<rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
 	<P2_has_type xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/placetype/State"/>
+        <P88i_forms_part_of xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/place/United-States"/>
 	<broader  xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/thesauri/place/United-States"/>
 	<prefLabel>Massachusetts</prefLabel>
 </rdf:Description>
@@ -125,12 +127,11 @@ Country
 
 ### Object Properties
 
-Source `  ` property  `   `  target `   `
+Source `E21_Person1` property  `P74_has_current_or_former_residence`  target `E53_Place2`
+Source `E21_Person1` property  `P98i_was_born`  target `E67_Birth1`
+Source `E21_Person1` property  `P100i_died_in`  target `E69_Death1`
+Source `E21_Person1` property  `P69_is_associated_with`  target `E5_Event1>
+Source `E5_Event1` property  `P7_took_place_at`  target `E53_Place1`
+Source `E67_Birth1` property  `P7_took_place_at`  target `E53_Place1`
+Source `E69_Death` property  `P7_took_place_at`  target `E53_Place1`
 
-
-
-### SAAM Ontology
-
-#### 
-```
-```
