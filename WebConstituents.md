@@ -16,6 +16,9 @@ Note:
 * At first, we built a model includes BeginDate and EndDate. But we found the values are also included in the table WebCondates. And we build a view to compare these date. We found that values about some people in the two tables( WebConstituents.BeginDate WebCondates.DateBegSearch) are different. We think the displaydate and DateBegSearch are correct data. So we decided to delete birth and death date from the model of this table. 
 
 ---
+
+### Image
+
 ### Semantic Types
 #### PersonInstitution_URI
 *PyTransform* 
