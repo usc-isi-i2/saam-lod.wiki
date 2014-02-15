@@ -23,7 +23,7 @@ return "person-institution/"+getValue("ConstituentID")
 #### Birth_URI
 *PyTransform* 
 ```
-if getValue("DateDescription").find("Birth")>=0:
+if getValue("DateDescription").find("Birth")>=0 and int(getValue("DateBegSearch")) > 0 :
     return "person-institution/"+getValue("ConstituentID")+"/birth"
 ```
 *Mapping* `classLink` of `E67_Birth1`
@@ -31,7 +31,7 @@ if getValue("DateDescription").find("Birth")>=0:
 #### Death_URI
 *PyTransform* 
 ```
-if getValue("DateDescription").find("Death")>=0:
+if getValue("DateDescription").find("Death")>=0 and int(getValue("DateEndSearch")) > 0 :
     return "person-institution/"+getValue("ConstituentID")+"/death"
 ```
 *Mapping* `classLink` of `E69_Death1`
