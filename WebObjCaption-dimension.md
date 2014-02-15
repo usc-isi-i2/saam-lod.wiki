@@ -63,9 +63,9 @@ What are the meanings of these values? Do we need to define thesauri for them?
 ### Example
 ```
   <crm:E22_Man-Made_Object rdf:about="http://collection.americanart.si.edu/id/object/1950.4.18
-      <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/height/inch"/>
-      <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/height/cm"/>
-      <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/width/inch"/>
+    <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/height/inch"/>
+    <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/height/cm"/>
+    <crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/width/inch"/>
 	<crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/width/cm"/>
 	<crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/depth/inch"/>
 	<crm:P43_has_dimension rdf:resource="http://collection.americanart.si.edu/id/object/1950.4.18/depth/cm"/>
