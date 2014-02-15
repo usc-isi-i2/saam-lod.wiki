@@ -42,6 +42,8 @@ Note:
 #### ObjRightType_URI
 *PyTransform* 
 ```
+if !getValue("ObjectImage_URI"):
+    return ""
 right=getValue("ObjRightsType")
 if right.find("Unrestricted")>=0:
     return "thesauri/objrightstype/unrestricted"
@@ -62,6 +64,8 @@ if len(right)<=0:
 #### ImageDisplay_URI
 *PyTransform* 
 ```
+if !getValue("ObjectImage_URI"):
+    return ""
 n1= getValue("Rank")
 n2= getValue("PrimaryDisplay")
 n3= getValue("ObjRightsType")
@@ -74,6 +78,8 @@ return "thesauri/imagedisplaytype/undisplayimage"
 #### MediaType_URI
 *PyTransform* 
 ```
+if !getValue("ObjectImage_URI"):
+    return ""
 type=getValue("MediaType").replace(" - ","-")
 type=type.replace(" ","-")
 return "thesauri/mediatype/"+type
@@ -83,7 +89,10 @@ return "thesauri/mediatype/"+type
 #### FileName_URI
 *PyTransform* 
 ```
-return "object/"+getValue("ObjectNumber")+"/images/filename"
+if getValue("ObjectImage_URI"):
+    return "object/"+getValue("ObjectNumber")+"/images/filename"
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E75_Conceptual_Object_Appellation>`
 
