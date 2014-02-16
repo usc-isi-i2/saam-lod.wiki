@@ -49,6 +49,8 @@ if getValue("ConGeoCode").find("Associate")>=0:
 *Mapping* `classLink` of `E5_Event1`
 
 #### Place_URI
+The places will be defined in a Thesaurus. In this mapping we only generate the thesaurus entry URI.
+
 *PyTransform* 
 Pedro replaced transform by the following so each place gets a unique URI.
 Also, previous code gives error when a cell is empty.
@@ -64,6 +66,8 @@ city = getValue("City") if getValue("City") else "unknown"
 uri = uri+city
 return uri.replace(" ","")
 ```
+
+Old definition:
 ```
 city=getValue("City").replace(" ","-")
 county=getValue("County").replace(" ","-")
@@ -81,6 +85,7 @@ if len(country)>=1:
 *Mapping* `classLink` of `E53_Place1 `
 
 #### ResidencePlace_URI
+THe URI for the place of residence is the same URI as Place_URI, except that we make it blank for all rows, except the ones marked as `Place of Residence` in the `ConGeoCode`
 *PyTransform* 
 ```
 if getValue("ConGeoCode").find("Residence")>=1:
