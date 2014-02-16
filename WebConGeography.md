@@ -50,6 +50,20 @@ if getValue("ConGeoCode").find("Associate")>=0:
 
 #### Place_URI
 *PyTransform* 
+Pedro replaced transform by the following so each place gets a unique URI.
+Also, previous code gives error when a cell is empty.
+```
+uri = "thesauri/place/"
+country = getValue("Country") if getValue("Country") else "unknown"
+uri = uri+country+"/"
+state = getValue("State") if getValue("State") else "unknown"
+uri = uri+state+"/"
+county = getValue("County") if getValue("County") else "unknown"
+uri = uri+county+"/"
+city = getValue("City") if getValue("City") else "unknown"
+uri = uri+city
+return uri.replace(" ","")
+```
 ```
 city=getValue("City").replace(" ","-")
 county=getValue("County").replace(" ","-")
