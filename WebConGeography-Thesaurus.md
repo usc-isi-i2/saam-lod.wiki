@@ -58,9 +58,113 @@ This column, defined using `AddColumn` holds the URI of the place concept scheme
 
 *Mapping* `classLink` of `ConceptScheme1`
 
+###edit by Jane
+#### City_URI
+*PyTransform* 
+```
+place=getValue("City").replace(" ","-")
+if len(place)>=1 and place.find("NULL")<0:
+    return "thesauri/place/"+place
+```
+*Mapping* `classLink` of `E53_Place1`
+
+#### County_URI
+*PyTransform* 
+```
+place=getValue("County").replace(" ","-")
+if len(place)>=1 and place.find("NULL")<0:
+    return "thesauri/place/"+place
+```
+*Mapping* `classLink` of `E53_Place2`
+
+#### State_URI
+*PyTransform* 
+```
+place=getValue("State").replace(" ","-")
+if len(place)>=1 and place.find("NULL")<0:
+    return "thesauri/place/"+place
+```
+*Mapping* `classLink` of `E53_Place3`
+
+#### Country_URI
+*PyTransform* 
+```
+place=getValue("State").replace(" ","-")
+if len(place)>=1 and place.find("NULL")<0:
+    return "thesauri/place/"+place
+```
+*Mapping* `classLink` of `E53_Place4`
+
+#### CityType_URI
+*Value* 
+```
+thesauri/placetype/City
+```
+*Mapping* `classLink` of E55_Type1`
+
+#### CountyType_URI
+*Value* 
+```
+thesauri/placetype/County
+```
+*Mapping* `classLink` of E55_Type2`
+
+
+#### StateType_URI
+*Value* 
+```
+thesauri/placetype/State
+```
+*Mapping* `classLink` of E55_Type3`
+
+
+#### CountryType_URI
+*Value* 
+```
+thesauri/placetype/Country
+```
+*Mapping* `classLink` of E55_Type4`
+
+#### PlaceInScheme_URI
+*value* 
+```
+thesauri/place
+```
+*Mapping* `classLink` of `skos:ConceptScheme1`
+
+#### City_Same_URI
+*PyTransform* 
+```
+return getValue("City_URI")
+```
+*Mapping* `classLink` of `Concept1`
+
+#### County_Same_URI
+*PyTransform* 
+```
+return getValue("County_URI")
+```
+*Mapping* `classLink` of `Concept2`
+
+#### State_Same_URI
+*PyTransform* 
+```
+return getValue("State_URI")
+```
+*Mapping* `classLink` of `Concept3`
+
+#### Country_Same_URI
+*PyTransform* 
+```
+return getValue("Country_URI")
+```
+*Mapping* `classLink` of `Concept4`
+
+
 ### Object Properties
 
 Source `Concept1` property  `skos:inScheme`  target `skos:ConceptScheme1`
+
 
 #### RDF Example
 ```
