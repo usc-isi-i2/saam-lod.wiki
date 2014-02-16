@@ -91,10 +91,11 @@ Installation Art
 Not Assigned
 ```
 
-### Thesauri
+
 #### SubClassification
 *Definition Example*
 ```
+
 ```
 
 *Distinct Values*
@@ -107,9 +108,7 @@ Jewelry	  | Decorative Arts
 Ceramic	  | Decorative Arts
 Fiber	  | Decorative Arts
 Miniature | Drawing
-NULL	  | Drawing
 Block/plate/stencil	 | Graphic Arts
-NULL	                 | Graphic Arts
 Print	                 | Graphic Arts
 Mechanical Reproduction	 | Graphic Arts
 Book	                 | Graphic Arts
