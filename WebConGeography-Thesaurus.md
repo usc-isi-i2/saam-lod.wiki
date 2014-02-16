@@ -68,6 +68,7 @@ Source `Concept1` property  `skos:inScheme`  target `skos:ConceptScheme1`
    <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#ConceptScheme"/>
 </rdf:Description>
 
+<!--Country-->
 <rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Afghanistan">
    <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
@@ -76,4 +77,17 @@ Source `Concept1` property  `skos:inScheme`  target `skos:ConceptScheme1`
    <preflabel>Afghanistan</preflabel>
    <topConceptOf xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
 </rdf:Description>
+
+<!--State-->
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Massachusetts">
+   <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
+   <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+   <inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
+   <P2_has_type xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/placetype/Country"/>
+   <preflabel>Massachusetts</preflabel>
+   <broder xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place/United-States"/>
+</rdf:Description>
+
+
+
 ```
