@@ -19,3 +19,36 @@ ___
 The URI for places.
 See the `PyTransform` in [[WebConGeography]]
 
+This same URI was mapped to `E53_Place` in [[WebConGeography]].
+Here we are defining the thesaurus so we map it to `skos:Concept`
+
+*Mapping* `classLink` of `skos:Concept`
+
+#### PlaceLabel
+This column, defined using a `PyTransform` is the concatenation of the city, county, state and country columns, and is used to define the `skos:prefLabel` of our `skos:Concept`
+
+*PyTransform* 
+```
+label = ""
+appendComma = None
+if getValue("City") :
+    label = getValue("City")
+    appendComma = True
+if getValue("County") :
+    if appendComma :
+        label = label + ", "
+    label = label + getValue("County")
+    appendComma = True
+if getValue("State") :
+    if appendComma :
+        label = label + ", "
+    label = label + getValue("State")
+    appendComma = True
+if getValue("Country") :
+    if appendComma :
+        label = label + ", "
+    label = label + getValue("Country")
+    appendComma = True
+return label
+```
+*Mapping* `skos:prefLabel` of `Concept1`
