@@ -150,7 +150,27 @@ Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimen
 
 Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension2`
 
-Source `E54_Dimension1` property  ` P90_has_value`  target `column "HeightCM" <http://www.w3.org/2001/XMLSchema#double> `
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension3 `
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension4`
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension5 `
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension6`
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension7 `
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension8`
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension9 `
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension10`
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension11`
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension12`
+
+Source `E54_Dimension1` property  ` P90_has_value`  target `column "HeightCM" <XMLSchema#double> `
 
 Source `E54_Dimension1` property  ` P91_has_unit`  target `  E58_Measurement_Unit1 .
 
@@ -158,7 +178,7 @@ Source `E54_Dimension1` property  ` P2_has_type`  target ` thesauri/dimension/he
 
 Source `E54_Dimension2` property  ` P2_has_type`  target ` thesauri/dimension/height> `
 
-Source `E54_Dimension2` property  ` P90_has_value`  target `column "HeightIN" <http://www.w3.org/2001/XMLSchema#double> `
+Source `E54_Dimension2` property  ` P90_has_value`  target `column "HeightIN" <XMLSchema#double> `
 
 Source `E54_Dimension2` property  ` P91_has_unit`  target ` E58_Measurement_Unit2 `
 
@@ -185,4 +205,3 @@ Source `E54_Dimension2` property  ` P91_has_unit`  target ` E58_Measurement_Unit
 	<skos:prefLabel>Height</skos:prefLabel>
   </crm:E55_Type>
 ```
-
