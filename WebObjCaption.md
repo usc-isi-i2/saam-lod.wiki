@@ -193,6 +193,7 @@ Source `E22_Man-made_Object1` property  `P1_is_identified_by`  target `E42_Ident
 Source `E22_Man-made_Object1` property  `PE_object_mainclass`  target `E55_Type3`
 Source `E22_Man-made_Object1` property  `PE_object_subclass`  target  `E55_Type4`
 Source `E22_Man-made_Object1` property  `P102_has_title`  target  `E35_Title1`
+Source `E22_Man-made_Object1` property  `PE_medium_description`  target  `column "Medium"`
 
 Source `E42_Identifier1` property  `rdfs:Label`  target `column "id"`
 Source `E42_Identifier2` property  `rdfs:Label`  target `column "objectnumber"   `
@@ -222,3 +223,13 @@ Source `E35_Title1` property  `rdfs:label`  target `column "Title"`
 ```
 Note：
 The mainclass is broder than subclass.  In general, we only need to record the subclass. But some objects have not subclass,so we record mainclass too.
+
+#### PE_medium_description
+```
+   <owl:DatatypeProperty rdf:about="http://collection.americanart.si.edu/id/ontologies/PE_medium_description">
+	<rdfs:subPropertyOf rdf:resource="http://erlangen-crm.org/current/P3_has_note"/>
+	<rdfs:label>medium</rdfs:label>
+	<rdfs:comment>This is a sub-property of crm:P3_has_note, used to represent a medium description of an object</rdfs:comment>
+   </owl:DatatypeProperty>
+```
+Note: The medium column in the table has 5821 different values. I think it is not normalized.So we did not define thesauri for it. If it is normalized, we may consider use P16_used_specific_object.
