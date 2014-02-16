@@ -175,4 +175,4 @@ Source `  ` property  `   `  target `   `
     </owl:ObjectProperty>
 ```
 Note：
-The mainclass is broder than subclass.  In general, we can only record the subclass. But some objects have not subclass,so we record mainclass too.
+The mainclass is broder than subclass.  In general, we only need to record the subclass. But some objects have not subclass,so we record mainclass too.
