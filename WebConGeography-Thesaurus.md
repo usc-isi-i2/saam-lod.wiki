@@ -62,3 +62,18 @@ This column, defined using `AddColumn` holds the URI of the place concept scheme
 
 Source `Concept1` property  `skos:inScheme`  target `skos:ConceptScheme1`
 
+#### RDF Example
+```
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place">
+   <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#ConceptScheme"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Afghanistan">
+   <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
+   <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+   <inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
+   <P2_has_type xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/placetype/Country"/>
+   <preflabel>Afghanistan</preflabel>
+   <topConceptOf xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
+</rdf:Description>
+```
