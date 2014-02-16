@@ -16,6 +16,8 @@
 
 [[WebConGeography]]
 
+[[WebConGeography Thesaurus]]
+
 [[WebConstituents]]
 
 [[WebMakers]]
