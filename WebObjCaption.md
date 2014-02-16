@@ -211,6 +211,7 @@ Source `E22_Man-made_Object1` property  `PE_object_subclass`  target  `E55_Type4
 Source `E22_Man-made_Object1` property  `P102_has_title`  target  `E35_Title1`
 Source `E22_Man-made_Object1` property  `PE_medium_description`  target  `column "Medium"`
 Source `E22_Man-made_Object1` property  `P104_is_subject_to`  target  `E30_Right1`
+Source `E22_Man-made_Object1` property  `P104_is_subject_to`  target  `E30_Right1`
 E8_Acquisition1
 Source `E22_Man-made_Object1` property  `P104_is_subject_to`  target  `E30_Right1`
 Source `E42_Identifier1` property  `rdfs:Label`  target `column "id"`
@@ -254,6 +255,16 @@ Note: The medium column in the table has 5821 different values. I think it is no
 
 ### RDF Example
 ```
+<crm:E22_Man-Made_Object rdf:about="http://collection.britishmuseum.org/id/object/1983.16.3">
+        <crm:P52_has_current_owner rdf:resource="http://collection.americanart.si.edu/id/the-british-museum"/>
+	<crm:P50_has_current_keeper rdf:resource="http://collection.americanart.si.edu/id/the-british-museum"/>
+       <crm:P30i_custody_transferred_through rdf:resource="http://collection.britishmuseum.org/id/object/EOC3130/acquisition"/>
+	<crm:P24i_changed_ownership_through rdf:resource="http://collection.britishmuseum.org/id/object/EOC3130/acquisition"/>
+        <crm:P49_has_former_or_current_keeper rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>
+(we don't include it now)
+	<crm:P51_has_former_or_current_owner rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>(we don't include it now)
+</crm:E22_Man-Made_Object>
+
 <crm:E8_Acquisition rdf:about="http://collection.americanart.si.edu/id/object/1983.16.3/acquisition">
         <crm:P3_has_note>Gift of George McNeil</crm:P3_has_note>
 	<rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm#/E10_Transfer_of_Custody"/>
@@ -262,8 +273,8 @@ Note: The medium column in the table has 5821 different values. I think it is no
 	<crm:P29_custody_received_by rdf:resource="http://collection.americanart.si.edu/id/the-american-art-museum"/>
 	<crm:P30_transferred_custody_of rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3"/>
 	
-	<crm:P23_transferred_title_from rdf:resource="http://collection.americanart.si.edu/id/person-institution/49731"/>(we don't include it now)
-	<crm:P28_custody_surrendered_by rdf:resource="http://collection.americanart.si.edu/id/person-institution/49731"/>(we don't include it now)
+	<crm:P23_transferred_title_from rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>(we don't include it now)
+	<crm:P28_custody_surrendered_by rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>(we don't include it now)
         <crm:P4_has_time-span rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/acquisition/date"/>(we don't include it now)
 	<crm:P2_has_type rdf:resource="http://collection.americanart.si.edu/id/thesauri/acquisition/gift"/>(we don't include it now.)
 </crm:E8_Acquisition>
