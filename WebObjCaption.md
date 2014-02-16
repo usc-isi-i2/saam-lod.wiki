@@ -88,6 +88,10 @@ return "object/"+getValue("ojbectnumber")+"/acquisition"
 ```
 *Mapping* `classLink` of `E8_Acquisition1`
 
+Note: 
+* We checked the table and found that every object has no more than one record about its acquisition. So we don't need to consider P9_consist_of.
+* Do we need to define acquisition types?  They are not normalized. We used has_note to record them by this time.
+
 
 ### Thesauri
 #### 
@@ -207,7 +211,8 @@ Source `E22_Man-made_Object1` property  `PE_object_subclass`  target  `E55_Type4
 Source `E22_Man-made_Object1` property  `P102_has_title`  target  `E35_Title1`
 Source `E22_Man-made_Object1` property  `PE_medium_description`  target  `column "Medium"`
 Source `E22_Man-made_Object1` property  `P104_is_subject_to`  target  `E30_Right1`
-
+E8_Acquisition1
+Source `E22_Man-made_Object1` property  `P104_is_subject_to`  target  `E30_Right1`
 Source `E42_Identifier1` property  `rdfs:Label`  target `column "id"`
 Source `E42_Identifier2` property  `rdfs:Label`  target `column "objectnumber"   `
 Source `E42_Identifier1` property  `P2_has_type`  target `E55_Type1`
@@ -246,3 +251,20 @@ The mainclass is broder than subclass.  In general, we only need to record the s
    </owl:DatatypeProperty>
 ```
 Note: The medium column in the table has 5821 different values. I think it is not normalized.So we did not define thesauri for it. If it is normalized, we may consider use P16_used_specific_object.
+
+### RDF Example
+```
+<crm:E8_Acquisition rdf:about="http://collection.americanart.si.edu/id/object/1983.16.3/acquisition">
+        <crm:P3_has_note>Gift of George McNeil</crm:P3_has_note>
+	<rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm#/E10_Transfer_of_Custody"/>
+	<crm:P22_transferred_title_to rdf:resource="http://collection.americanart.si.edu/id/the-american-art-museum"/>
+	<crm:P24_transferred_title_of rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3"/>
+	<crm:P29_custody_received_by rdf:resource="http://collection.americanart.si.edu/id/the-american-art-museum"/>
+	<crm:P30_transferred_custody_of rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3"/>
+	
+	<crm:P23_transferred_title_from rdf:resource="http://collection.americanart.si.edu/id/person-institution/49731"/>(we don't include it now)
+	<crm:P28_custody_surrendered_by rdf:resource="http://collection.americanart.si.edu/id/person-institution/49731"/>(we don't include it now)
+        <crm:P4_has_time-span rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/acquisition/date"/>(we don't include it now)
+	<crm:P2_has_type rdf:resource="http://collection.americanart.si.edu/id/thesauri/acquisition/gift"/>(we don't include it now.)
+</crm:E8_Acquisition>
+```
