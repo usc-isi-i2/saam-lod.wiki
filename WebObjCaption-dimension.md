@@ -75,15 +75,16 @@ type | objectnumber | value |  Label | Element | ObjID | Method | Description | 
 HeightCM | 1962.8.76 | 58.1025 | | sheet | 2 |  | NULL | NULL | 2 | 35 
 HeightIN | 1986.62 | 31 |  |sheet | 3 |  | NULL | NULL | 3 | 50 | 
 
-2.In this table, the values of the column named label are empty.  We ignored them.
-The values of the columns named WeightCH and WeightCM are all zero. Are they used? Do they need to be included in the model? 
+distinct type: HeightCM,WidthCM,DepthCM,DiamCM,LenCM,WeightCM,HeightIN,WidthIN,DepthIN,DiamIN,LenIN,WeightIN
 
-3.We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model? We ignored them.
+3.In this table, the values of the column named label are empty.  We ignored them. Are they used? Do they need to be included in the model? 
 
-4.The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model? We ignored them.
+4.We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model? We ignored them.
 
-5.The column named element has several distinct values, which are:
+5.The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model? We ignored them.
 
+6.The column named element has several distinct values, which are:
+```
 mount
 image
 frame
@@ -114,7 +115,7 @@ overall_12
 overall_11
 overall_10
 overall_9
-
+```
 What are the meanings of these values? Do we need to define thesauri for them?
 
 
