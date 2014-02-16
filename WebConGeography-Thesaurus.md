@@ -162,8 +162,28 @@ return getValue("Country_URI")
 
 
 ### Object Properties
-
+Source `E53_Place1` property `P2_has_type` target `E55_Type1`
+Source `E53_Place1` property `skos:prefLabe` target `column "City"`
+Source `E53_Place1` property `P88i_forms_part_of` target `E53_Place2`
 Source `Concept1` property  `skos:inScheme`  target `skos:ConceptScheme1`
+Source `Concept1` property  `skos:broder`  target `Concept2`
+
+Source `E53_Place2` property `P2_has_type` target `E55_Type2`
+Source `E53_Place2` property `skos:prefLabe` target `column "County"`
+Source `E53_Place2` property `P88i_forms_part_of` target `E53_Place3`
+Source `Concept2` property  `skos:inScheme`  target `skos:ConceptScheme1`
+Source `Concept2` property  `skos:broder`  target `Concept3`
+
+Source `E53_Place3` property `P2_has_type` target `E55_Type3`
+Source `E53_Place3` property `skos:prefLabe` target `column "State"`
+Source `E53_Place3` property `P88i_forms_part_of` target `E53_Place4`
+Source `Concept3` property  `skos:inScheme`  target `skos:ConceptScheme1`
+Source `Concept3` property  `skos:broder`  target `Concept4`
+
+Source `E53_Place4` property `P2_has_type` target `E55_Type4`
+Source `E53_Place4` property `skos:prefLabe` target `column "Country"`
+Source `Concept4` property  `skos:inScheme`  target `skos:ConceptScheme1`
+Source `Concept4` property  `skos:topConceptOf`  target `ConceptShcheme1`
 
 
 #### RDF Example
