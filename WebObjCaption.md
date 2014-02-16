@@ -205,21 +205,51 @@ id
 ### Object Properties
 
 Source `E22_Man-made_Object1` property  `P48_has_preferred_identifier   `  target `E42_Identifier1`
+
 Source `E22_Man-made_Object1` property  `P1_is_identified_by`  target `E42_Identifier1`
+
 Source `E22_Man-made_Object1` property  `PE_object_mainclass`  target `E55_Type3`
+
 Source `E22_Man-made_Object1` property  `PE_object_subclass`  target  `E55_Type4`
+
 Source `E22_Man-made_Object1` property  `P102_has_title`  target  `E35_Title1`
+
 Source `E22_Man-made_Object1` property  `PE_medium_description`  target  `column "Medium"`
+
 Source `E22_Man-made_Object1` property  `P104_is_subject_to`  target  `E30_Right1`
-Source `E22_Man-made_Object1` property  `P104_is_subject_to`  target  `E30_Right1`
-E8_Acquisition1
-Source `E22_Man-made_Object1` property  `P104_is_subject_to`  target  `E30_Right1`
+
+Source `E22_Man-made_Object1` property  `P52_has_current_owner`  target  `E40_Legal_Body1`
+
+Source `E22_Man-made_Object1` property  `P50_has_current_keeper`  target  `E40_Legal_Body1`
+
+Source `E22_Man-made_Object1` property  `P30i_custody_transferred_through`  target  `E8_Acquisition1`
+
+Source `E22_Man-made_Object1` property  `P24i_changed_ownership_through `  target  `E8_Acquisition1`
+
 Source `E42_Identifier1` property  `rdfs:Label`  target `column "id"`
+
 Source `E42_Identifier2` property  `rdfs:Label`  target `column "objectnumber"   `
+
 Source `E42_Identifier1` property  `P2_has_type`  target `E55_Type1`
+
 Source `E42_Identifier2` property  `P2_has_type`  target `E55_Type2`
+
 Source `E35_Title1` property  `rdfs:label`  target `column "Title"`
+
 Source `E30_Right1` property  `p3_has_note`  target `column "CreditLineRepro"`
+
+Source `E8_Acquisition1` property  `P3_has_note`  target `column "CreditLine"`
+
+Source `E8_Acquisition1` property  `rdf:type`  target `E10_Transfer_of_Custody`
+
+Source `E8_Acquisition1` property  `P22_transferred_title_to`  target `E40_Legal_Body1`
+
+Source `E8_Acquisition1` property  `P24_transferred_title_of`  target `E22_Man-made_Object1`
+
+Source `E8_Acquisition1` property  `P29_custody_received_by`  target ` E40_Legal_Body1`
+
+Source `E8_Acquisition1` property  `P30_transferred_custody_of `  target `E22_Man-made_Object1`
+
 
 ### SAAM Ontology
 
