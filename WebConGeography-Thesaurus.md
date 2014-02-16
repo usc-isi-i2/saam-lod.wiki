@@ -52,3 +52,13 @@ if getValue("Country") :
 return label
 ```
 *Mapping* `skos:prefLabel` of `Concept1`
+
+#### Scheme_URI
+This column, defined using `AddColumn` holds the URI of the place concept scheme `thesauri/place`
+
+*Mapping* `classLink` of `ConceptScheme1`
+
+### Object Properties
+
+Source `Concept1` property  `skos:inScheme`  target `skos:ConceptScheme1`
+
