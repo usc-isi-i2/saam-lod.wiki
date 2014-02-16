@@ -60,7 +60,10 @@ This column, defined using `AddColumn` holds the URI of the place concept scheme
 
 *Mapping* `classLink` of `ConceptScheme1`
 
+
 ###edit by Jane
+[click here to view the model screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/thesauri-place.PNG)
+
 #### City_URI
 *PyTransform* 
 ```
