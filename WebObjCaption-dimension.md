@@ -98,14 +98,23 @@ http://qudt.org/vocab/unit#Inch
 ```
 *Mapping* `classLink` of `E58_Measurement_Unit2`
 
-#### _URI
+#### HeightIN_URI
 *PyTransform* 
 ```
-
+return "object/"+getValue("objectnumber")+"/dimension/height/in"
 ```
-*Mapping* `classLink` of ``
+*Mapping* `classLink` of `E54_Dimension2`
 
-
+Note: 
+* There are URIs for HeightCM,HeightIN, WidthCM ,WidthIN, DepthCM,DepthIN ,DiamCM , DiamIN , LenCM, LenIN, WeightCM,WeightIN. We list the URIs for  HeightCM and HeightIN. The URIs for others are like these. 
+* The URI for HeightType_URI is listed. The URIs for WdithType_URI, DepthType_URI, DiamType_URI, LenType_URI,WeightType_URI are like it. The values are:
+```
+thesauri/dimension/width
+thesauri/dimension/depth
+thesauri/dimension/dimamirter
+thesauri/dimension/length
+thesauri/dimension/weight
+```
 #### _URI
 *PyTransform* 
 ```
