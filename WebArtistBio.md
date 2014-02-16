@@ -58,6 +58,8 @@ if (s.find("Quote")>=0):
 ```
 
 #### PrimaryBio
+Pedro: it would be clearer to define a new column rather than replace the word `Primary` with the bio.
+
 *PyTransform* 
 ```
 n=getValue("TextType").find("Artist")
