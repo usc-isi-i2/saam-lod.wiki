@@ -42,11 +42,20 @@ return "object/"+getValue("objectnumber")+"/id"
 ```
 *Mapping* `classLink` of `E55_Type2 `
 
-#### 
+#### Classification_URI
 *PyTransform* 
 ```
+return "object/"+getValue("ojbectnumber")+"/"+getValue("Classification")
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E55_Type3`
+
+#### SubClassification_URI
+*PyTransform* 
+```
+return "object/"+getValue("ojbectnumber")+"/"+getValue("SubClassification")
+```
+*Mapping* `classLink` of `E55_Type4`
+
 
 #### 
 *PyTransform* 
@@ -180,6 +189,9 @@ id
 
 Source `E22_Man-made_Object1` property  `P48_has_preferred_identifier   `  target `E42_Identifier1`
 Source `E22_Man-made_Object1` property  `P1_is_identified_by`  target `E42_Identifier1`
+Source `E22_Man-made_Object1` property  `PE_object_mainclass`  target `E55_Type3`
+Source `E22_Man-made_Object1` property  `PE_object_subclass`  target  `E55_Type4`
+
 Source `E42_Identifier1` property  `rdfs:Label`  target `column "id"`
 Source `E42_Identifier2` property  `rdfs:Label`  target `column "objectnumber"   `
 Source `E42_Identifier1` property  `P2_has_type`  target `E55_Type1`
