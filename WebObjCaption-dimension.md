@@ -18,7 +18,7 @@ Note:
     FROM  cbev2.WebObjDimensions LEFT OUTER JOIN cbev2.WebObjCaption 
     ON cbev2.WebObjDimensions.ObjectID = cbev2.WebObjCaption.ObjectID
 ```
-2. In order to make the model simple, we create another view named WebObjDimensionsSplit_view. We delete rows  that their dimension values are zero.
+2.The initial table include columns HeightCM,HeightIN, WidthCM ,WidthIN, DepthCM,DepthIN ,DiamCM , DiamIN , LenCM, LenIN, WeightCM,WeightIN. We can process them using a same model. So in order to make the model simple, we create another view named WebObjDimensionsSplit_view. We delete rows  that their dimension values are zero.
 ```
 SELECT 'HeightCM' AS type, objectnumber, HeightCM AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
 FROM  dbo.WebObjDimensions_view
@@ -75,7 +75,7 @@ type | objectnumber | value |  Label | Element | ObjID | Method | Description | 
 HeightCM | 1962.8.76 | 58.1025 | | sheet | 2 |  | NULL | NULL | 2 | 35 
 HeightIN | 1986.62 | 31 |  |sheet | 3 |  | NULL | NULL | 3 | 50 | 
 
-distinct type: HeightCM,WidthCM,DepthCM,DiamCM,LenCM,WeightCM,HeightIN,WidthIN,DepthIN,DiamIN,LenIN,WeightIN
+Distinct types:HeightCM, WidthCM, DepthCM, DiamCM, LenCM, WeightCM, HeightIN, WidthIN, DepthIN, DiamIN, LenIN, WeightIN
 
 3.In this table, the values of the column named label are empty.  We ignored them. Are they used? Do they need to be included in the model? 
 
@@ -127,57 +127,37 @@ return "object/"+getValue("objectnumber")
 ```
 *Mapping* `classLink` of `E22_Man-Made_Object1`
 
-#### HeightCM_URI
+#### Dimension_URI
 *PyTransform* 
 ```
-return "object/"+getValue("objectnumber")+"/dimension/height/cm"
+type=getValue("type")
+direct=type[0:len(type)-2]+"/"+type[len(type)-2:len(type)]
+return "object/"+getValue("objectnumber")+"/dimension/"+direct
 ```
 *Mapping* `classLink` of `E54_Dimension1`
 
-#### HeightType_URI
-*Value* 
+#### DimensionType_URI
+*PyTransform*  
 ```
-thesauri/dimension/height
+type=getValue("type")
+type=type[0:len(type)-2].lower()
+return "thesauri/dimension/"+type
 ```
 *Mapping* `classLink` of `E55_Type1`
 
-#### UnitCentimeter_URI
+
+#### Unit_URI
 *Value* 
 ```
-http://qudt.org/vocab/unit#Centimeter
+type=getValue("type")
+type=type[len(type)-2:len(type)]
+if(type.find("CM"))>=0:
+    return "http://qudt.org/vocab/unit#Centimeter"
+if(type.find("IN"))>=0:
+    return "http://qudt.org/vocab/unit#Inch"
+
 ```
 *Mapping* `classLink` of `E58_Measurement_Unit1`
-
-#### UnitInch_URI
-*Value* 
-```
-http://qudt.org/vocab/unit#Inch
-```
-*Mapping* `classLink` of `E58_Measurement_Unit2`
-
-#### HeightIN_URI
-*PyTransform* 
-```
-return "object/"+getValue("objectnumber")+"/dimension/height/in"
-```
-*Mapping* `classLink` of `E54_Dimension2`
-
-Note: 
-* There are URIs for HeightCM,HeightIN, WidthCM ,WidthIN, DepthCM,DepthIN ,DiamCM , DiamIN , LenCM, LenIN, WeightCM,WeightIN. We list the URIs for  HeightCM and HeightIN. The URIs for others are like these. 
-* The URI for HeightType_URI is listed. The URIs for WdithType_URI, DepthType_URI, DiamType_URI, LenType_URI,WeightType_URI are like it. Their values are:
-```
-thesauri/dimension/width
-thesauri/dimension/depth
-thesauri/dimension/diamerter
-thesauri/dimension/length
-thesauri/dimension/weight
-```
-#### _URI
-*PyTransform* 
-```
-
-```
-*Mapping* `classLink` of ``
 
 
 ### Thesauri
@@ -205,39 +185,11 @@ weight
 
 Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension1 `
 
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension2`
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension3 `
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension4`
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension5 `
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension6`
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension7 `
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension8`
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension9 `
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension10`
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension11`
-
-Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension12`
-
-Source `E54_Dimension1` property  ` P90_has_value`  target `column "HeightCM" <XMLSchema#double> `
+Source `E54_Dimension1` property  ` P90_has_value`  target `column "value" <XMLSchema#double> `
 
 Source `E54_Dimension1` property  ` P91_has_unit`  target `  E58_Measurement_Unit1 .
 
-Source `E54_Dimension1` property  ` P2_has_type`  target ` thesauri/dimension/height> `
-
-Source `E54_Dimension2` property  ` P2_has_type`  target ` thesauri/dimension/height> `
-
-Source `E54_Dimension2` property  ` P90_has_value`  target `column "HeightIN" <XMLSchema#double> `
-
-Source `E54_Dimension2` property  ` P91_has_unit`  target ` E58_Measurement_Unit2 `
+Source `E54_Dimension1` property  ` P2_has_type`  target `column "DimensionType_URI" `
 
 ### RDF Example
 ```
