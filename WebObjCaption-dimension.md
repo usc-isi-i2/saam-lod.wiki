@@ -61,6 +61,64 @@ overall_9
 
 What are the meanings of these values? Do we need to define thesauri for them?
 
+
+### Semantic Types
+#### Object_URI
+*PyTransform* 
+```
+return "object/"+getValue("objectnumber")
+```
+*Mapping* `classLink` of `E22_Man-Made_Object1`
+
+### Semantic Types
+#### HeightCM_URI
+*PyTransform* 
+```
+return "object/"+getValue("objectnumber")+"/dimension/height/cm"
+```
+*Mapping* `classLink` of `E54_Dimension1`
+
+### Semantic Types
+#### HeightType_URI
+*Value* 
+```
+thesauri/dimension/height
+```
+*Mapping* `classLink` of `E55_Type1`
+
+### Semantic Types
+#### UnitCentimeter_URI
+*Value* 
+```
+http://qudt.org/vocab/unit#Centimeter
+```
+*Mapping* `classLink` of `E58_Measurement_Unit1`
+
+### Semantic Types
+#### UnitInch_URI
+*Value* 
+```
+http://qudt.org/vocab/unit#Inch
+```
+*Mapping* `classLink` of `E58_Measurement_Unit2`
+
+### Semantic Types
+#### _URI
+*PyTransform* 
+```
+
+```
+*Mapping* `classLink` of ``
+
+### Semantic Types
+#### _URI
+*PyTransform* 
+```
+
+```
+*Mapping* `classLink` of ``
+
+
 ### Thesauri
 #### dimension
 *Definition Example*
