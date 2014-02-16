@@ -157,6 +157,22 @@ Source `  ` property  `   `  target `   `
 
 ### SAAM Ontology
 
-#### 
+#### PE_object_mainclass
 ```
+    <owl:ObjectProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_object_mainclass">
+         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E22_Man-Made_Object"/>
+         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P2_has_Type"/>
+         <rdfs:label>object classification</rdfs:label>
+    </owl:ObjectProperty>
 ```
+
+#### PE_object_subclass
+```
+    <owl:ObjectProperty rdf:about="http://collection.americanart.si.edu/id/ontologies#PE_object_subsclass">
+             <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm#E22_Man-Made_Object"/>
+             <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P2_has_Type"/>
+             <rdfs:label>object subclassification</rdfs:label>
+    </owl:ObjectProperty>
+```
+Note：
+The mainclass is broder than subclass.  In general, we can only record the subclass. But some objects have not subclass,so we record mainclass too.
