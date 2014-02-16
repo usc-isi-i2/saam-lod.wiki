@@ -51,14 +51,14 @@ return "object/"+getValue("objectnumber")+"/id"
 #### Classification_URI
 *PyTransform* 
 ```
-return "thesauri/classification/"+getValue("Classification")
+return "thesauri/classification/"+getValue("Classification").replace(" ","-")
 ```
 *Mapping* `classLink` of `E55_Type3`
 
 #### SubClassification_URI
 *PyTransform* 
 ```
-return "thesauri/classification/"+getValue("SubClassification")
+return "thesauri/classification/"+getValue("SubClassification").replace(" ","-")
 ```
 *Mapping* `classLink` of `E55_Type4`
 
@@ -66,14 +66,14 @@ return "thesauri/classification/"+getValue("SubClassification")
 #### Title_URI
 *PyTransform* 
 ```
-return "object/"+getValue("ojbectnumber")+"/title"
+return "object/"+getValue("objectnumber")+"/title"
 ```
 *Mapping* `classLink` of `E35_Title1 `
 
 #### CopyRight_URI
 *PyTransform* 
 ```
-return "object/"+getValue("ojbectnumber")+"/copyright"
+return "object/"+getValue("objectnumber")+"/copyright"
 ```
 *Mapping* `classLink` of `E30_Right1`
 
@@ -84,7 +84,7 @@ Note:
 #### Acquisition_URI
 *PyTransform* 
 ```
-return "object/"+getValue("ojbectnumber")+"/acquisition"
+return "object/"+getValue("objectnumber")+"/acquisition"
 ```
 *Mapping* `classLink` of `E8_Acquisition1`
 
