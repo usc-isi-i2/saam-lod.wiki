@@ -88,6 +88,13 @@ return "object/"+getValue("objectnumber")+"/acquisition"
 ```
 *Mapping* `classLink` of `E8_Acquisition1`
 
+#### Acquisition_Same_URI
+*PyTransform* 
+```
+return getValue("Acquisition_URI")
+```
+*Mapping* `classLink` of `E10_Transfer_of_Custody1`
+
 Note: 
 * We checked the table and found that every object has no more than one record about its acquisition. So we don't need to consider P9_consist_of.
 * Do we need to define acquisition types?  They are not normalized. We used has_note to record them by this time.
@@ -218,7 +225,7 @@ Source `E22_Man-made_Object1` property  `P52_has_current_owner`  target  `E40_Le
 
 Source `E22_Man-made_Object1` property  `P50_has_current_keeper`  target  `E40_Legal_Body1`
 
-Source `E22_Man-made_Object1` property  `P30i_custody_transferred_through`  target  `E8_Acquisition1`
+Source `E22_Man-made_Object1` property  `P30i_custody_transferred_through`  target `E10_Transfer_of_Custody1`
 
 Source `E22_Man-made_Object1` property  `P24i_changed_ownership_through `  target  `E8_Acquisition1`
 
@@ -235,8 +242,6 @@ Source `E35_Title1` property  `rdfs:label`  target `column "Title"`
 Source `E30_Right1` property  `p3_has_note`  target `column "CreditLineRepro"`
 
 Source `E8_Acquisition1` property  `P3_has_note`  target `column "CreditLine"`
-
-Source `E8_Acquisition1` property  `rdf:type`  target `E10_Transfer_of_Custody`
 
 Source `E8_Acquisition1` property  `P22_transferred_title_to`  target `E40_Legal_Body1`
 
@@ -281,11 +286,19 @@ Note: The medium column in the table has 5821 different values. I think it is no
 
 ### RDF Example
 ```
-<crm:E22_Man-Made_Object rdf:about="http://collection.britishmuseum.org/id/object/1983.16.3">
-        <crm:P52_has_current_owner rdf:resource="http://collection.americanart.si.edu/id/the-british-museum"/>
+<crm:E22_Man-Made_Object rdf:about="http://collection.americanart.si.edu/id/object/1983.16.3">
+          <crm:P48_has_preferred_identifier rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/objnum"/> 
+         <http://collection.americanart.si.edu/id/ontologies#PE_object_mainclass rdf:resource="http://collection.americanart.si.edu/id/<thesauri/classification/Photography"/>
+         <http://collection.americanart.si.edu/id/ontologies#PE_object_subsclass> <http://collection.americanart.si.edu/id/thesauri/classification/Photoprint></...>
+         <http://collection.americanart.si.edu/id/ontologies/PE_medium_description> "gelatin silver print" </..>
+         <crm:P102_has_title rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/title"/>
+         <http://www.w3.org/1999/02/22-rdf-syntax-ns#type  rdf:resource="crm:E22_Man-Made_Object"/> 
+         <crm:P104_is_subject_to  rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/copyright"/> 
+         <crm:P1_is_identified_by   rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/id"/>
+       <crm:P52_has_current_owner rdf:resource="http://collection.americanart.si.edu/id/the-british-museum"/>
 	<crm:P50_has_current_keeper rdf:resource="http://collection.americanart.si.edu/id/the-british-museum"/>
-       <crm:P30i_custody_transferred_through rdf:resource="http://collection.britishmuseum.org/id/object/EOC3130/acquisition"/>
-	<crm:P24i_changed_ownership_through rdf:resource="http://collection.britishmuseum.org/id/object/EOC3130/acquisition"/>
+       <crm:P30i_custody_transferred_through rdf:resource="http://collection.britishmuseum.org/id/object/1983.16.3/acquisition"/>
+	<crm:P24i_changed_ownership_through rdf:resource="http://collection.britishmuseum.org/id/object/1983.16.3/acquisition"/>
         <crm:P49_has_former_or_current_keeper rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>
 (we don't include it now)
 	<crm:P51_has_former_or_current_owner rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>(we don't include it now)
