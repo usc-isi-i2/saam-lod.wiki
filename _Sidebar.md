@@ -10,8 +10,6 @@
 
 [[WebArtistBioImages]]
 
-[[WebArtistBioImages Thesaurus]]
-
 [[WebConAltNames]]
 
 [[WebConDates]]
