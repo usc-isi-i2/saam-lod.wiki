@@ -70,11 +70,16 @@ return "object/"+getValue("ojbectnumber")+"/title"
 ```
 *Mapping* `classLink` of `E35_Title1 `
 
-#### 
+#### CopyRight_URI
 *PyTransform* 
 ```
+return "object/"+getValue("ojbectnumber")+"/copyright"
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E30_Right1`
+
+Note: 
+* Another choice is to define PE_copyright_description. Which is better? 
+* if the value of the field CreditLineRepro is null, does it mean that the art museum has the right? If it is true, we will add P105_right_held_by the museum.
 
 #### 
 *PyTransform* 
