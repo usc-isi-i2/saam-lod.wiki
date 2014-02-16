@@ -11,6 +11,8 @@ ConstituentID | City | County | State | Country | ConGeoCode |
 2 | St. Petersburg|  |  | Russia | Place of Birth |
 
 Here we define the thesaurus of places
+
+Note: We create a view to extract distinct cities from the database. We need to delete duplicates from the final RDF file.
 ___
 
 ### Semantic Types
@@ -100,14 +102,14 @@ if len(place)>=1 and place.find("NULL")<0:
 ```
 thesauri/placetype/City
 ```
-*Mapping* `classLink` of E55_Type1`
+*Mapping* `classLink` of `E55_Type1`
 
 #### CountyType_URI
 *Value* 
 ```
 thesauri/placetype/County
 ```
-*Mapping* `classLink` of E55_Type2`
+*Mapping* `classLink` of `E55_Type2`
 
 
 #### StateType_URI
@@ -115,7 +117,7 @@ thesauri/placetype/County
 ```
 thesauri/placetype/State
 ```
-*Mapping* `classLink` of E55_Type3`
+*Mapping* `classLink` of `E55_Type3`
 
 
 #### CountryType_URI
@@ -123,7 +125,7 @@ thesauri/placetype/State
 ```
 thesauri/placetype/Country
 ```
-*Mapping* `classLink` of E55_Type4`
+*Mapping* `classLink` of `E55_Type4`
 
 #### PlaceInScheme_URI
 *value* 
