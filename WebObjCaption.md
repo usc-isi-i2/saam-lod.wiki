@@ -79,13 +79,14 @@ return "object/"+getValue("ojbectnumber")+"/copyright"
 
 Note: 
 * Another choice is to define PE_copyright_description. Which is better? 
-* if the value of the field CreditLineRepro is null, does it mean that the art museum has the right? If it is true, we will add P105_right_held_by the museum.
+* if the value of the field CreditLineRepro is null, does it mean that the art museum has the right? If it is true, we will add "P105_right_held_by the museum".
 
-#### 
+#### Acquisition_URI
 *PyTransform* 
 ```
+return "object/"+getValue("ojbectnumber")+"/acquisition"
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E8_Acquisition1`
 
 
 ### Thesauri
@@ -205,13 +206,14 @@ Source `E22_Man-made_Object1` property  `PE_object_mainclass`  target `E55_Type3
 Source `E22_Man-made_Object1` property  `PE_object_subclass`  target  `E55_Type4`
 Source `E22_Man-made_Object1` property  `P102_has_title`  target  `E35_Title1`
 Source `E22_Man-made_Object1` property  `PE_medium_description`  target  `column "Medium"`
+Source `E22_Man-made_Object1` property  `P104_is_subject_to`  target  `E30_Right1`
 
 Source `E42_Identifier1` property  `rdfs:Label`  target `column "id"`
 Source `E42_Identifier2` property  `rdfs:Label`  target `column "objectnumber"   `
 Source `E42_Identifier1` property  `P2_has_type`  target `E55_Type1`
 Source `E42_Identifier2` property  `P2_has_type`  target `E55_Type2`
 Source `E35_Title1` property  `rdfs:label`  target `column "Title"`
-
+Source `E30_Right1` property  `p3_has_note`  target `column "CreditLineRepro"`
 
 ### SAAM Ontology
 
