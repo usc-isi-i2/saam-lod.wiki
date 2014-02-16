@@ -9,7 +9,7 @@ Note:
 * We don't know the meaning of the column Dated. We ignored it by this time. Is it about the production or aquisition？
 * The Column DateBegin and DateEnd are used only for searching. We ignored them.
 * The Column Dimensions is ignored because we use the table WebObjCaption-dimensions instead.
-
+* We need to talk with the museum experts about the copyright(keeper, owner).
 ___
 
 ### Semantic Types
@@ -92,16 +92,12 @@ Note:
 * We checked the table and found that every object has no more than one record about its acquisition. So we don't need to consider P9_consist_of.
 * Do we need to define acquisition types?  They are not normalized. We used has_note to record them by this time.
 
-
-### Thesauri
-#### 
-*Definition Example*
+#### Museum_URI
+*value* 
 ```
+"http://collection.americanart.si.edu/id/the-american-art-museum"
 ```
-
-*Distinct Values*
-```
-```
+*Mapping* `classLink` of `E40_Legal_Body1`
 
 ### Thesauri
 #### Classificiation
