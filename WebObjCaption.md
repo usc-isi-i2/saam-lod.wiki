@@ -1,3 +1,4 @@
+
 ### Sample Data
 
 ```
@@ -73,6 +74,14 @@ return "object/"+getValue("objectnumber")+"/id"
 #### Classificiation
 *Definition Example*
 ```
+<crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/Sculpture">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:scopeNote>note about the term.</skos:scopeNote>
+	<skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/classcification"/>
+	<skos:prefLabel>Sculpture</skos:prefLabel>
+        <topConceptOf xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/classification"/>
+
+</crm:E55_Type>
 ```
 
 *Distinct Values*
@@ -95,7 +104,19 @@ Not Assigned
 #### SubClassification
 *Definition Example*
 ```
+<crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/Furniture">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:scopeNote>note about the term.</skos:scopeNote>
+	<skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/classcification"/>
+	<skos:prefLabel>Furniture</skos:prefLabel>
+	<skos:broader rdf:resource="http://collection.americanart.si.edu/id/thesauri/classcification/ Decorative-Arts"/>
+</crm:E55_Type>
 
+<skos:ConceptScheme rdf:about="http://collection.americanart.si.edu/id/thesauri/classcification">
+	<rdfs:label>object classcification</rdfs:label>
+	<rdfs:comment>Type of object</rdfs:comment>
+	<dc:contributor>The American Art  Museum</dc:contributor>
+</skos:ConceptScheme>
 ```
 
 *Distinct Values*
@@ -127,7 +148,7 @@ Medal	     | Sculpture
 Miniature    | Sculpture
 Medal-Sample | Sculpture | 
 
-
+Note：These values are extracted directly from the database. That means they only include the classifications used in the Web.Should we include all classifications that this museum used?
 
 ### Object Properties
 
