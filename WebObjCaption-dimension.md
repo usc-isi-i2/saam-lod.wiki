@@ -146,7 +146,21 @@ weight
 
 ### Object Properties
 
-Source `E21_Person1` property  ` PE_has_main_representation`  target `E38_Image2`
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension1 `
+
+Source `E22_Man-Made_Object1` property  ` P43_has_dimension`  target ` E54_Dimension2`
+
+Source `E54_Dimension1` property  ` P90_has_value`  target `column "HeightCM" <http://www.w3.org/2001/XMLSchema#double> `
+
+Source `E54_Dimension1` property  ` P91_has_unit`  target `  E58_Measurement_Unit1 .
+
+Source `E54_Dimension1` property  ` P2_has_type`  target ` thesauri/dimension/height> `
+
+Source `E54_Dimension2` property  ` P2_has_type`  target ` thesauri/dimension/height> `
+
+Source `E54_Dimension2` property  ` P90_has_value`  target `column "HeightIN" <http://www.w3.org/2001/XMLSchema#double> `
+
+Source `E54_Dimension2` property  ` P91_has_unit`  target ` E58_Measurement_Unit2 `
 
 ### RDF Example
 ```
@@ -171,3 +185,4 @@ Source `E21_Person1` property  ` PE_has_main_representation`  target `E38_Image2
 	<skos:prefLabel>Height</skos:prefLabel>
   </crm:E55_Type>
 ```
+
