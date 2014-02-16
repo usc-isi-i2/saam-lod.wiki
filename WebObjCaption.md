@@ -286,35 +286,58 @@ Note: The medium column in the table has 5821 different values. I think it is no
 
 ### RDF Example
 ```
-<crm:E22_Man-Made_Object rdf:about="http://collection.americanart.si.edu/id/object/1983.16.3">
-          <crm:P48_has_preferred_identifier rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/objnum"/> 
-         <http://collection.americanart.si.edu/id/ontologies#PE_object_mainclass rdf:resource="http://collection.americanart.si.edu/id/<thesauri/classification/Photography"/>
-         <http://collection.americanart.si.edu/id/ontologies#PE_object_subsclass> <http://collection.americanart.si.edu/id/thesauri/classification/Photoprint></...>
-         <http://collection.americanart.si.edu/id/ontologies/PE_medium_description> "gelatin silver print" </..>
-         <crm:P102_has_title rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/title"/>
-         <http://www.w3.org/1999/02/22-rdf-syntax-ns#type  rdf:resource="crm:E22_Man-Made_Object"/> 
-         <crm:P104_is_subject_to  rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/copyright"/> 
-         <crm:P1_is_identified_by   rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/id"/>
-       <crm:P52_has_current_owner rdf:resource="http://collection.americanart.si.edu/id/the-british-museum"/>
-	<crm:P50_has_current_keeper rdf:resource="http://collection.americanart.si.edu/id/the-british-museum"/>
-       <crm:P30i_custody_transferred_through rdf:resource="http://collection.britishmuseum.org/id/object/1983.16.3/acquisition"/>
-	<crm:P24i_changed_ownership_through rdf:resource="http://collection.britishmuseum.org/id/object/1983.16.3/acquisition"/>
-        <crm:P49_has_former_or_current_keeper rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>
-(we don't include it now)
-	<crm:P51_has_former_or_current_owner rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>(we don't include it now)
+<crm:E22_Man-Made_Object rdf:about="object/1983.16.3">
+    <crm:P48_has_preferred_identifier rdf:resource="object/1983.16.3/objnum"/> 
+    <ontologies#PE_object_mainclass rdf:resource="<thesauri/classification/Photography"/>
+    <ontologies#PE_object_subsclass rdf:resource="thesauri/classification/Photoprint"/>
+    <ontologies/PE_medium_description> "gelatin silver print" </ontologies/PE_medium_description>
+    <crm:P102_has_title rdf:resource="object/1983.16.3/title"/>
+    <crm:P104_is_subject_to  rdf:resource="object/1983.16.3/copyright"/> 
+    <crm:P1_is_identified_by   rdf:resource="object/1983.16.3/id"/>
+    <crm:P52_has_current_owner rdf:resource="the-british-museum"/>
+    <crm:P50_has_current_keeper rdf:resource="the-british-museum"/>
+    <crm:P30i_custody_transferred_through rdf:resource="object/1983.16.3/acquisition"/>
+    <crm:P24i_changed_ownership_through rdf:resource="object/1983.16.3/acquisition"/>
+    <crm:P49_has_former_or_current_keeper rdf:resource="person-institution/3243"/>(we don't include it now)
+    <crm:P51_has_former_or_current_owner rdf:resource="person-institution/3243"/>(we don't include it now)
 </crm:E22_Man-Made_Object>
 
-<crm:E8_Acquisition rdf:about="http://collection.americanart.si.edu/id/object/1983.16.3/acquisition">
+<crm:E8_Acquisition rdf:about="object/1983.16.3/acquisition">
         <crm:P3_has_note>Gift of George McNeil</crm:P3_has_note>
-	<rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm#/E10_Transfer_of_Custody"/>
-	<crm:P22_transferred_title_to rdf:resource="http://collection.americanart.si.edu/id/the-american-art-museum"/>
-	<crm:P24_transferred_title_of rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3"/>
-	<crm:P29_custody_received_by rdf:resource="http://collection.americanart.si.edu/id/the-american-art-museum"/>
-	<crm:P30_transferred_custody_of rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3"/>
-	
-	<crm:P23_transferred_title_from rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>(we don't include it now)
-	<crm:P28_custody_surrendered_by rdf:resource="http://collection.americanart.si.edu/id/person-institution/3243"/>(we don't include it now)
-        <crm:P4_has_time-span rdf:resource="http://collection.americanart.si.edu/id/object/1983.16.3/acquisition/date"/>(we don't include it now)
-	<crm:P2_has_type rdf:resource="http://collection.americanart.si.edu/id/thesauri/acquisition/gift"/>(we don't include it now.)
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm#/E10_Transfer_of_Custody"/>
+    <crm:P22_transferred_title_to rdf:resource="the-american-art-museum"/>
+    <crm:P24_transferred_title_of rdf:resource="object/1983.16.3"/>
+    <crm:P29_custody_received_by rdf:resource="the-american-art-museum"/>
+    <crm:P30_transferred_custody_of rdf:resource="object/1983.16.3"/>
+    <crm:P23_transferred_title_from rdf:resource="person-institution/3243"/>(we don't include it now)
+    <crm:P28_custody_surrendered_by rdf:resource="person-institution/3243"/>(we don't include it now)
+    <crm:P4_has_time-span rdf:resource="object/1983.16.3/acquisition/date"/>(we don't include it now)
+    <crm:P2_has_type rdf:resource="thesauri/acquisition/gift"/>(we don't include it now.)
 </crm:E8_Acquisition>
+
+<crm:E40_Legal_Body rdf:about="the-american-art-museum"/>
+<crm:E30_Right rdf:about="object/1983.16.3/copyright" />
+<crm:E55_Type  rdf:about="thesauri/classification/Photography"/>  
+<crm:E55_Type  rdf:about="thesauri/classification/Photoprint"/>  
+
+<crm:E35_Title rdf:about="object/1983.16.3/title">
+   <rdf:label> "Sutton Place, Anne Morgan's Townhouse on Corner, Northeast Corner of East 57th Street, Manhattan" .</rdf:label>
+</crm:E35_Title>
+
+<crm:E42_Identifier rdf:about="object/1983.16.3/id">
+   <crm:P2_has_type rdf:resource="thesauri/identifier/id"/>
+   <rdfs:label>"25"</rdfs:label>
+</crm:E42_Identifier>
+
+<crm:E55_Type rdf:about="thesauri/identifier/id"/>
+
+<crm:E42_Identifier rdf:about="object/1983.16.3/objnum">
+   <crm:P2_has_type rdf:resource="thesauri/identifier/id"/>
+   <rdfs:label>"1983.16.3"</rdfs:label>
+</crm:E42_Identifier>
+
+<crm:E55_Type rdf:about="thesauri/identifier/objnum"/>
+
+
+
 ```
