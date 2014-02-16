@@ -44,7 +44,7 @@ if getValue("ConGeoCode").find("Birth")>=0:
 *PyTransform* 
 ```
 if getValue("ConGeoCode").find("Associate")>=0:
-    return  getValue("PersonInstitution_URI")+"/"+"associate"
+    return  getValue("PersonInstitution_URI")+"/"+"associatedevent"
 ```
 *Mapping* `classLink` of `E5_Event1`
 
