@@ -12,12 +12,67 @@ HeightCM | HeightIN | WidthCM | WidthIN | DepthCM | DepthIN | DiamCM | DiamIN | 
 78.74 | 31 | 70.8025 | 27.875 | 0 | 0 | 0 | 0 | 0 | 0 | |sheet | 3 | 0 | 0 | NULL | NULL | 3 | 50 | 1986.62 |
 
 Note: 
-1.The initial table does not include the column named "objectnumber". We create a view named WebObjDimensions_view to add this column.
+1.The initial table does not include the column named "objectnumber". We create a view named WebObjDimensions_view to add this column. 
 ```
     SELECT cbev2.WebObjCaption.objectnumber, cbev2.WebObjDimensions.*
     FROM  cbev2.WebObjDimensions LEFT OUTER JOIN cbev2.WebObjCaption 
     ON cbev2.WebObjDimensions.ObjectID = cbev2.WebObjCaption.ObjectID
 ```
+2. In order to make the model simple, we create another view named WebObjDimensionsSplit_view. We delete rows  that their dimension values are zero.
+```
+SELECT 'HeightCM' AS type, objectnumber, HeightCM AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE HeightCM > 0
+UNION ALL
+SELECT 'WidthCM' AS type, objectnumber, WidthCM AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE WidthCM > 0
+UNION ALL
+SELECT 'DepthCM' AS type, objectnumber, DepthCM AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE DepthCM > 0
+UNION ALL
+SELECT 'DiamCM' AS type, objectnumber, DiamCM AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE DiamCM > 0
+UNION ALL
+SELECT 'LenCM' AS type, objectnumber, LenCM AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE LenCM > 0
+UNION ALL
+SELECT 'WeightCM' AS type, objectnumber, WeightCM AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE WeightCM > 0
+UNION ALL
+SELECT 'HeightIN' AS type, objectnumber, HeightIN AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE HeightIN > 0
+UNION ALL
+SELECT 'WidthIN' AS type, objectnumber, WidthIN AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE WidthIn > 0
+UNION ALL
+SELECT 'DepthIN' AS type, objectnumber, DepthIN AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE DepthIN > 0
+UNION ALL
+SELECT 'DiamIN' AS type, objectnumber, DiamIN AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE DiamIn > 0
+UNION ALL
+SELECT 'LenIN' AS type, objectnumber, LenIN AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE LenIn > 0
+UNION ALL
+SELECT 'WeightIN' AS type, objectnumber, WeightIN AS value, Label, Element, ObjID, Method, dbo.WebObjDimensions_view.Description, ISN, ObjectID
+FROM  dbo.WebObjDimensions_view
+WHERE WeightIN > 0
+```
+The sample data of the view:
+type | objectnumber | value |  Label | Element | ObjID | Method | Description | ISN | ObjectID | 
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+HeightCM | 1962.8.76 | 58.1025 | | sheet | 2 |  | NULL | NULL | 2 | 35 
+HeightIN | 1986.62 | 31 |  |sheet | 3 |  | NULL | NULL | 3 | 50 | 
 
 2.In this table, the values of the column named label are empty.  We ignored them.
 The values of the columns named WeightCH and WeightCM are all zero. Are they used? Do they need to be included in the model? 
