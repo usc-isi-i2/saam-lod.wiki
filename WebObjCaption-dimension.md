@@ -120,6 +120,7 @@ What are the meanings of these values? Do we need to define thesauri for them?
 
 ### Model Screenshot
 [model](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebOjbDimensionsSplit_view.png)
+![model](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebOjbDimensionsSplit_view.png)
 ### Semantic Types
 #### Object_URI
 *PyTransform* 
