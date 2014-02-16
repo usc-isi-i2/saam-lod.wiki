@@ -12,3 +12,10 @@ ConstituentID | City | County | State | Country | ConGeoCode |
 
 Here we define the thesaurus of places
 ___
+
+### Semantic Types
+
+#### Place_URI
+The URI for places.
+See the `PyTransform` in [[WebConGeography]]
+
