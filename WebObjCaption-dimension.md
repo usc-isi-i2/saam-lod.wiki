@@ -69,6 +69,7 @@ FROM  dbo.WebObjDimensions_view
 WHERE WeightIN > 0
 ```
 The sample data of the view:
+
 type | objectnumber | value |  Label | Element | ObjID | Method | Description | ISN | ObjectID | 
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 HeightCM | 1962.8.76 | 58.1025 | | sheet | 2 |  | NULL | NULL | 2 | 35 
