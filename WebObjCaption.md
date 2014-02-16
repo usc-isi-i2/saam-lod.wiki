@@ -5,11 +5,11 @@ ObjectStatus,ObjectID,objectnumber,Classification,SubClassification,Title,Medium
 "Accessioned Object",65,"1988.16","Graphic Arts","Print","Untitled--Lovers/Night Sky","etching and monotype on paper",1987,1987,1987,"Gift of the artist","sheet and image: 44 x 30 in. (111.7 x 76.2 cm)","? 1988, K. Achepol"																																																																																																																																																																																																																																																		
 "Accessioned Object",352,"1983.63.52","Photography","Photoprint","Mars Hill College, N.C.","gelatin silver print","ca. 1978",1978,1978,"Transfer from the National Endowment for the Arts","? Rob Amberg"																																																																																																																																																																																																																																																			
 ```
-
-ObjectStatus,ObjectID,objectnumber,Classification,SubClassification,Title,Medium,dated,datebegin,dateend,Creditline,Dimensions,CreditLineRepro |
+ObjectStatus | ObjectID | objectnumber | Classification | SubClassification | Title | Medium | dated | datebegin | dateend | Creditline | Dimensions | CreditLineRepro |
 --- | ---| --- | ---|--- | ---| --- | ---|--- | ---| --- | ---| ---|
-Accessioned Object | 65,1988.16 | Graphic Arts | Print | Untitled--Lovers/Night Sky | etching and monotype on paper | 1987,1987,1987,Gift of the artist | sheet and image: 44 x 30 in. (111.7 x 76.2 cm) | ? 1988, K. Achepol																																																																																																																																																																																																																																																		
-Accessioned Object | 352,1983.63.52 | Photography | Photoprint | Mars Hill College, N.C. | gelatin silver print | ca. 1978 | 1978,1978,Transfer from the National Endowment for the Arts | ? Rob Amberg	
+Accessioned Object | 65 | 1988.16 | Graphic Arts | Print | Untitled--Lovers/Night Sky | etching and monotype on paper | 1987 | 1987 | 1987 | Gift of the artist | sheet and image: 44 x 30 in. (111.7 x 76.2 cm) | ? 1988 |  K. Achepol																																																																																																																																																																																																																																																		
+Accessioned Object | 352 | 1983.63.52 | Photography | Photoprint | Mars Hill College |  N.C. | gelatin silver print | ca. 1978 | 1978 | 1978 | Transfer from the National Endowment for the Arts | ? Rob Amberg |	
+
 Note: 
 * We don't know the meaning of the column ObjectStatus. We ignored it by this time.
 * We don't know the meaning of the column Dated. We ignored it by this time. Is it about the production or aquisition？
