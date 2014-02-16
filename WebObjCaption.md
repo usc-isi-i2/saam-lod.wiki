@@ -8,7 +8,8 @@ Note:
 * We don't know the meaning of the column ObjectStatus. We ignored it by this time.
 * We don't know the meaning of the column Dated. We ignored it by this time. Is it about the production or aquisition？
 * The Column DateBegin and DateEnd are used only for searching. We ignored them.
-* The Column Dimensions is ignored because we prefer use the table WebObjCaption-dimensions.
+* The Column Dimensions is ignored because we use the table WebObjCaption-dimensions instead.
+
 ___
 
 ### Semantic Types
