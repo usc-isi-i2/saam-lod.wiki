@@ -107,11 +107,11 @@ return "object/"+getValue("objectnumber")+"/dimension/height/in"
 
 Note: 
 * There are URIs for HeightCM,HeightIN, WidthCM ,WidthIN, DepthCM,DepthIN ,DiamCM , DiamIN , LenCM, LenIN, WeightCM,WeightIN. We list the URIs for  HeightCM and HeightIN. The URIs for others are like these. 
-* The URI for HeightType_URI is listed. The URIs for WdithType_URI, DepthType_URI, DiamType_URI, LenType_URI,WeightType_URI are like it. The values are:
+* The URI for HeightType_URI is listed. The URIs for WdithType_URI, DepthType_URI, DiamType_URI, LenType_URI,WeightType_URI are like it. Their values are:
 ```
 thesauri/dimension/width
 thesauri/dimension/depth
-thesauri/dimension/dimamirter
+thesauri/dimension/diamerter
 thesauri/dimension/length
 thesauri/dimension/weight
 ```
@@ -143,6 +143,10 @@ diamerter
 length
 weight
 ```
+
+### Object Properties
+
+Source `E21_Person1` property  ` PE_has_main_representation`  target `E38_Image2`
 
 ### RDF Example
 ```
