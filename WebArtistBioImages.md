@@ -24,9 +24,10 @@ return "person-institution/"+getValue("ConstituentID")
 
 #### PersonImage_URI
 *PyTransform* 
-```direct=getValue("ObjectNumber")[0:4]
+```
 media=getValue("MediaView")
 if len(getValue("FileName"))>1 and media.find("Collection")>=0:
+    direct=getValue("ObjectNumber")[0:4]
     url="http://americanart.si.edu/images/"+direct+"/"+getValue("FileName")
 if len(getValue("FileName"))>1 and media.find("Juley")>=0:
     url="http://americanart.si.edu/images/JuleyBio/"+getValue("FileName")
