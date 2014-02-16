@@ -1,4 +1,3 @@
-
 ### Sample Data
 
 ```
@@ -74,7 +73,7 @@ return "object/"+getValue("objectnumber")+"/id"
 #### Classificiation
 *Definition Example*
 ```
-<crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/Sculpture">
+<crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/classcification/Sculpture">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 	<skos:scopeNote>note about the term.</skos:scopeNote>
 	<skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/classcification"/>
@@ -104,7 +103,7 @@ Not Assigned
 #### SubClassification
 *Definition Example*
 ```
-<crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/Furniture">
+<crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/classcification/Furniture">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 	<skos:scopeNote>note about the term.</skos:scopeNote>
 	<skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/classcification"/>
