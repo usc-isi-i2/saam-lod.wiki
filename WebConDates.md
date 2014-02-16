@@ -89,7 +89,7 @@ if getValue("DateDescription").find("Birth")>=0:
     if int(getValue("DateBegSearch")) > 0 :
         x = getValue("DateBegSearch")
     if int(getValue("MonthBegSearch")) > 0 :
-        x = x+"/"+getValue("MonthDay2Digit")
+        x = x+"/"+getValue("BirthMonth2Digit")
     if int(getValue("DayBegSearch")) > 0 :
         x = x+"/"+getValue("BirthDay2Digit")
 return x
