@@ -28,11 +28,19 @@ return "object/"+getValue("objectnumber")+"/id"
 ```
 *Mapping* `classLink` of `E42_Identifier2 `
 
-#### 
-*PyTransform* 
+#### ObjnumType_URI
+*value* 
 ```
+"thesauri/identifier/objnum"
 ```
-*Mapping* `classLink` of ` `
+*Mapping* `classLink` of `E55_Type1 `
+
+#### IDType_URI
+*value* 
+```
+"thesauri/identifier/id"
+```
+*Mapping* `classLink` of `E55_Type2 `
 
 #### 
 *PyTransform* 
@@ -149,9 +157,33 @@ Medal-Sample | Sculpture |
 
 Note：These values are extracted directly from the database. That means they only include the classifications used in the Web.Should we include all classifications that this museum used?
 
+#### identifier
+*Definition Example*
+```
+<crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/identifier/objnum>
+       <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+       <skos:scopeNote>register number used in the management</skos:scopeNote>
+       <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/identifier"/>
+       <skos:prefLabel>objnum</skos:prefLabel>
+ </crm:E55_Type>
+ 
+ <rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/identifier">
+     <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#ConceptScheme"/>
+</rdf:Description>
+```
+*Distinct Value*
+```
+objnum
+id
+```
 ### Object Properties
 
-Source `  ` property  `   `  target `   `
+Source `E22_Man-made_Object1` property  `P48_has_preferred_identifier   `  target `E42_Identifier1`
+Source `E22_Man-made_Object1` property  `P1_is_identified_by`  target `E42_Identifier1`
+Source `E42_Identifier1` property  `rdfs:Label`  target `column "id"`
+Source `E42_Identifier2` property  `rdfs:Label`  target `column "objectnumber"   `
+Source `E42_Identifier1` property  `P2_has_type`  target `E55_Type1`
+Source `E42_Identifier2` property  `P2_has_type`  target `E55_Type2`
 
 
 
