@@ -12,7 +12,11 @@ ConstituentID | City | County | State | Country | ConGeoCode |
 
 Here we define the thesaurus of places
 
-Note: We create a view to extract distinct cities from the database. We need to delete duplicates from the final RDF file.
+Note: 
+* We write a program to extract different place from the database. Because there are different cities that have the same name. 
+* Some places data are not complete. For example,  country name  of some place are blank, but the same place in other rows has country name.
+* Some city names has Unrecognized characters in the final RDF file.
+* We need to delete duplicates from the final RDF file.
 ___
 
 ### Semantic Types
