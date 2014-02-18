@@ -53,7 +53,7 @@ UPDATE cbev2.WebConGeography SET country = 'Italian' WHERE state='Venice' and Co
 UPDATE cbev2.WebConGeography SET country = 'German' WHERE city='Soest' and ConstituentID=6463
 UPDATE cbev2.WebConGeography SET country = 'China' WHERE city='Taiwan' and ConstituentID=87
 ```
-There are still three records that we don't know their Countries. They are: (5747,Santa Cruz,NULL,NULL,NULL,	Associated Place),(30159,Santo Domingo,Dominican Republic,NULL,NULL,Place of Birth)
+There are still two records that we don't know their Countries. They are: (5747,Santa Cruz,NULL,NULL,NULL,	Associated Place),(30159,Santo Domingo,Dominican Republic,NULL,NULL,Place of Birth)
 
 
 
