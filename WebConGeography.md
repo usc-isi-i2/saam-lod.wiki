@@ -13,6 +13,51 @@ ConstituentID | City | County | State | Country | ConGeoCode |
 Note: 
 * Geographical data for all artists. There are four types of ConGeoCode: Place of Birth, Place of Death, Associated Place, Last Known Residence.
 * http://collection.britishmuseum.org/resource?uri=http%3A%2F%2Fcollection.britishmuseum.org%2Fid%2Fplace%2Fx17904
+* There are 149 records that their country value is null. We add right values to the table.
+```
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='California'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Arkansas'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Colorado'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Connecticut'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='District of Columbia'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Florida'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Hawaii'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Illinois'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Indiana'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Kansas'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Kentucky'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Louisiana'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Maine'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Maryland'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Massachusetts'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Michigan'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Minnesota'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Mississippi'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Missouri'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='New Hampshire'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='New Jersey'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='New Mexico'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='New York'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='North Carolina'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Ohio'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Oregon'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Pennsylvania'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Rhode Island'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Tennessee'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Texas'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Vienna'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Virginia'
+UPDATE cbev2.WebConGeography SET country = 'United States' WHERE state='Washington'
+UPDATE cbev2.WebConGeography SET country = 'Italian' WHERE city='Ferrara' and ConstituentID=4818
+UPDATE cbev2.WebConGeography SET country = 'Italian' WHERE state='Venice' and ConstituentID=6527
+UPDATE cbev2.WebConGeography SET country = 'German' WHERE city='Soest' and ConstituentID=6463
+UPDATE cbev2.WebConGeography SET country = 'China' WHERE city='Taiwan' and ConstituentID=87
+```
+There are still three records that we don't know their Countries. They are: (5747,Santa Cruz,NULL,NULL,NULL,	Associated Place),(30159,Santo Domingo,Dominican Republic,NULL,NULL,Place of Birth)
+
+
+
+ 
 
 ___
 
