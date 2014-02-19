@@ -152,6 +152,23 @@ Note: In the British Museum Ontology, "P141_assigned" is used to "E39_Actor". In
 ```
 Note: They are used to realize the relationship among production, artist, object and role, which is like "A person or an institution took part in the production of an object as the role of artist".
 
+### RDF Example
+```
+<object/1974.86.1/production> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E12_Production> .
+<object/1974.86.1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E22_Man-Made_Object> .
+<object/1974.86.1/production> <http://www.cidoc-crm.org/cidoc-crm/P108_has_produced> <object/1974.86.1> .
+<person-institution/195> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E39_Actor> .
+<object/1974.86.1/production> <http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by> <person-institution/195> .
+<object/1974.86.1/production/association/Artist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://collection.americanart.si.edu/id/ontologies/EE_Association> .
+<http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<object/1974.86.1/production/association/Artist> <http://collection.americanart.si.edu/id/ontologies/PE_property> <http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by> .
+<object/1974.86.1/production/association/Artist> <http://www.cidoc-crm.org/cidoc-crm/P141_assigned> <object/1974.86.1/production> .
+<thesauri/role/Artist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
+<object/1974.86.1/production/association/Artist> <http://www.cidoc-crm.org/cidoc-crm/P2_has_type> <thesauri/role/Artist> .
+<object/1974.86.1/production/association/Artist> <http://www.cidoc-crm.org/cidoc-crm/P140_assigned_attribute_to> <person-institution/195> .
+
+```
+
 ### Further Discussion
 * Some objects don't have object numbers. But in the WebObjCaption table, every object has an object number. Where are these objects from?
 * In our design, we don't consider the sub productions.
