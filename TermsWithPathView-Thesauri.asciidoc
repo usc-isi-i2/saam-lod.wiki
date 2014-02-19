@@ -1,0 +1,1 @@
+This model used to define term thesauri.
