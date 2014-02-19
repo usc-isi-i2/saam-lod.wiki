@@ -17,7 +17,7 @@ ___
 
 
 ### Model ScreenShot
-
+https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/thesauri-term.png[Click here to view the model screenshot]
 
 ### Semantic Types
 #### TermURI
