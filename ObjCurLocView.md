@@ -29,7 +29,7 @@ return "object/"+getValue("ComponentNumber")
 #### Location_URI
 *PyTransform* 
 ```
-return "object/"+getValue("ComponentNumber")+"/location"
+return getValue("Object_URI")+"/location"
 ```
 
 *Mapping* `classLink` of `E53_Place1`
