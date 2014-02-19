@@ -56,7 +56,7 @@ There are still three records that we don't know their Countries. They are: (574
 ___
 
 ### Model Screenshot
-[Click here to view the screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConGeography.png)
+[Click here to view the screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConGeography-jane.png)
 
 ### Semantic Types
 #### PersonInstitution_URI
@@ -248,3 +248,18 @@ Source `E5_Event1` property  `P7_took_place_at`  target `E53_Place1`
 Source `E67_Birth1` property  `P7_took_place_at`  target `E53_Place1`
 
 Source `E69_Death1` property  `P7_took_place_at`  target `E53_Place1`
+
+### RDF Example
+```
+<person-institution/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<person-institution/2/death> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E69_Death> .
+<person-institution/2> <http://www.cidoc-crm.org/cidoc-crm/P100i_died_in> <person-institution/2/death> .
+<person-institution/2/death> <http://www.cidoc-crm.org/cidoc-crm/P7_took_place_at> <thesauri/place/Gloucester_none_Massachusetts_United-States> .
+<thesauri/place/Gloucester_none_Massachusetts_United-States> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E53_Place> .
+
+<person-institution/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<person-institution/2/birth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E67_Birth> .
+<person-institution/2> <http://www.cidoc-crm.org/cidoc-crm/P98i_was_born> <person-institution/2/birth> .
+<thesauri/place/St-Petersburg_none_none_Russia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E53_Place> .
+<person-institution/2/birth> <http://www.cidoc-crm.org/cidoc-crm/P7_took_place_at> <thesauri/place/St-Petersburg_none_none_Russia> .
+```
