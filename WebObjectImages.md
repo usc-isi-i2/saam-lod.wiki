@@ -17,6 +17,9 @@ Note:
 
 ___
 
+### Model Screenshot
+[Click here to view the model sreenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebObjectImages.png)
+
 ### Semantic Types
 #### Object_URI
 *PyTransform* 
