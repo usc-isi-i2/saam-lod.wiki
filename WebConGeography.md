@@ -12,7 +12,7 @@ ConstituentID | City | County | State | Country | ConGeoCode |
 
 Note: 
 * Geographical data for all artists. There are four types of ConGeoCode: Place of Birth, Place of Death, Associated Place, Last Known Residence.
-* A person may has several associated places. Should we need to design URI like "object/***/assciate/1"? At this time, we used "object/***/assicate/"
+* A person may has several associated places. Should we need to design URI like "object/***/associateevent/1"? At this time, we used "object/***/assoicateevent/"
 * http://collection.britishmuseum.org/resource?uri=http%3A%2F%2Fcollection.britishmuseum.org%2Fid%2Fplace%2Fx17904
 * There are 149 records that their country value is null. We add right values to the table.
 ```
@@ -91,7 +91,7 @@ else:
 *PyTransform* 
 ```
 if getValue("ConGeoCode").find("Associate")>=0:
-    return  getValue("PersonInstitution_URI")+"/"+"associate"
+    return  getValue("PersonInstitution_URI")+"/"+"associateevent"
 else:
    return ""
 ```
