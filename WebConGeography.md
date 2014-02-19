@@ -116,22 +116,22 @@ Jane modified the transform by the following so they are consistency with the th
 ```
 if getValue("City"):
    city=getValue("City")
-else
+else:
    city="none" 
 
 if getValue("County"):
    county=getValue("County")
-else 
+else:
    county="none"
 
 if getValue("State"):
    state=getValue("State")
-else
+else:
    state="none"
 
 if getValue("Country"):
    country=getValue("Country")
-else
+else:
   country="none"
 
 countryuri=country.replace(" ","-").replace(".","").replace(",","")
