@@ -74,6 +74,8 @@ return "thesauri/mediaview/"+type
 ```
 if(len(getValue("ObjectNumber"))>1):
     return "object/"+getValue("ObjectNumber")
+else:
+    return ""   
 ```
 *Mapping* `classLink` of `E22_Man-Made_Object1`
 
