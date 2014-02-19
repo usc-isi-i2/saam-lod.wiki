@@ -68,6 +68,8 @@ return "person-institution/"+getValue("ConstituentID")
 ```
 if getValue("ConGeoCode").find("Death")>=0:
     return  getValue("PersonInstitution_URI")+"/"+"death"
+else:
+   return ""
 ```
 *Mapping* `classLink` of `E69_Death1 `
 
@@ -76,6 +78,8 @@ if getValue("ConGeoCode").find("Death")>=0:
 ```
 if getValue("ConGeoCode").find("Birth")>=0:
     return  getValue("PersonInstitution_URI")+"/"+"birth"
+else:
+   return ""
 ```
 *Mapping* `classLink` of `E67_Birth1`
 
@@ -83,7 +87,9 @@ if getValue("ConGeoCode").find("Birth")>=0:
 *PyTransform* 
 ```
 if getValue("ConGeoCode").find("Associate")>=0:
-    return  getValue("PersonInstitution_URI")+"/"+"associatedevent"
+    return  getValue("PersonInstitution_URI")+"/"+"associated event"
+else:
+   return ""
 ```
 *Mapping* `classLink` of `E5_Event1`
 
