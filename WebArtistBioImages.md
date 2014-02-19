@@ -56,7 +56,8 @@ Note: PrimaryDisplay=1 Image will display first if more than one image.
 #### FileName_URI
 *PyTransform* 
 ```
-return "person-institution/"+getValue("ConstituentID")+"/images/filename"
+return getValue("PersonInstitution_URI")+"/images/filename"
+
 ```
 *Mapping* `classLink` of `E75_Conceptual_Object_Appellation1`
 
