@@ -32,7 +32,7 @@ type=getValue("ThesXrefType")
 type=type.replace(" ","_")
 type=type.replace(",","_")
 type=type.replace(".","_")
-if(type.find("not assigned")<0 and type.find("Not Assigned")<0):
+if(type.find("not_assigned")<0 and type.find("Not_Assigned")<0):
     return "thesauri/term/"+type+"/"+getValue("TermID")
 else:
     return ""
