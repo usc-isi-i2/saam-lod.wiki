@@ -11,7 +11,8 @@ ConstituentID | TextType | BioDsp | PrimaryBio
 1020 | Luce Artist Biography | <p>Sarah Eakin Cowan studied in Paris before embarking on a career as a miniaturist and painter of full-scale portraits. She settled in New York for several years, then traveled around the country making a book of silhouettes of famous people.</p> | NULL
 218 | Luce Artist Quote | <p>“I hold that in a perfect work of art the artist’s own imagination should be depicted, but in so unobtrusive a manner as to require to be looked for, but when found, not to be mistaken.” Thomas Ball, <i>My Fourscore Years</i></p> | NULL |
 
-
+### Model Screenshot
+[Click here to view the model screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebArtistBio.PNG)
 
 ### Semantic Types
 #### PersonInstitution_URI
