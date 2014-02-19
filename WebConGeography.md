@@ -56,7 +56,7 @@ There are still three records that we don't know their Countries. They are: (574
 ___
 
 ### Model Screenshot
-![click here to view the screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConGeography.png)
+[Click here to view the screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConGeography.png)
 
 ### Semantic Types
 #### PersonInstitution_URI
