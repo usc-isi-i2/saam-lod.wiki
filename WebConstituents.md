@@ -17,11 +17,11 @@ Note:
 
 ---
 
-### Model Scrrenshot
-[model image part 1](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConstituents-person-view1.png)
+### Model Screenshot
+[model  screenshot part 1](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConstituents-person-view1.png)
 
 
-[model image part 2](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConstituents-person-view2.png)
+[model screenshot part 2](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConstituents-person-view2.png)
 
 ### Semantic Types
 #### PersonInstitution_URI
