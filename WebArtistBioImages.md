@@ -45,8 +45,12 @@ Note:It is the real location of a image. There are three different types of the 
 ```
 if getValue("PrimaryDisplay").find("1")>=0:
     return getValue("PersonImage_URI")
+else：
+    return ""
+
 ```
 *Mapping* `classLink` of `E38_Image2`
+
 Note: PrimaryDisplay=1 Image will display first if more than one image.
 
 #### FileName_URI
