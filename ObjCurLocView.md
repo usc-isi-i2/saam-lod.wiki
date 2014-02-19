@@ -59,5 +59,5 @@ source `E53_Place1` property `rdfs:label` target `column "CurSite"`
 <object/1975.19.7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E22_Man-Made_Object> .
 <object/1975.19.7/location> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E53_Place> .
 <object/1975.19.7> <http://www.cidoc-crm.org/cidoc-crm/P55_has_current_location> <object/1975.19.7/location> .
-```
 <object/1975.19.7/location> <http://www.w3.org/2000/01/rdf-schema#label> "GA" .
+```
