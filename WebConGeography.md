@@ -53,11 +53,6 @@ UPDATE cbev2.WebConGeography SET country = 'Italian' WHERE state='Venice' and Co
 UPDATE cbev2.WebConGeography SET country = 'German' WHERE city='Soest' and ConstituentID=6463
 ```
 There are still three records that we don't know their Countries. They are: (5747,Santa Cruz,NULL,NULL,NULL,	Associated Place),(30159,Santo Domingo,Dominican Republic,NULL,NULL,Place of Birth),(87,Taiwan,NULL,Null,Place of Birth)
-
-
-
- 
-
 ___
 
 ### Semantic Types
@@ -93,7 +88,7 @@ if getValue("ConGeoCode").find("Associate")>=0:
 *Mapping* `classLink` of `E5_Event1`
 
 #### Place_URI
-The places will be defined in a Thesaurus. In this mapping we only generate the thesaurus entry URI.
+The places will be defined in a Thesaurus. In this mapping we only generate the thesaurus entry URI. 
 
 *PyTransform* 
 Pedro replaced transform by the following so each place gets a unique URI.
@@ -109,6 +104,45 @@ uri = uri+county+"/"
 city = getValue("City") if getValue("City") else "unknown"
 uri = uri+city
 return uri.replace(" ","")
+```
+
+Jane modified the transform by the following so they are consistency with the thesauri and each place gets a unique URI.
+```
+if getValue("City"):
+   city=getValue("City")
+else
+   city="none" 
+
+if getValue("County"):
+   county=getValue("County")
+else 
+   county="none"
+
+if getValue("State"):
+   state=getValue("State")
+else
+   state="none"
+
+if getValue("Country"):
+   country=getValue("Country")
+else
+  country="none"
+
+countryuri=country.replace(" ","-").replace(".","").replace(",","")
+stateuri=state.replace(" ","-").replace(".","").replace(",","")+"_"+countryuri
+countyuri=county.replace(" ","-").replace(".","").replace(",","")+"_"+stateuri
+cityuri=city.replace(" ","-").replace(".","").replace(",","")+"_"+countyuri
+
+if city.find("none")<0:
+    return "thesauri/place/"+cityuri
+if county.find("none")<0:
+    return "thesauri/place/"+countyuri
+if state.find("none")<0:
+    return "thesauri/place/"+stateuri
+if country.find("none")<0:
+    return "thesauri/place/"+countryuri
+return ""
+
 ```
 
 Old definition:
