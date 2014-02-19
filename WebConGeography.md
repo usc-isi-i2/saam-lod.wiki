@@ -55,6 +55,8 @@ UPDATE cbev2.WebConGeography SET country = 'German' WHERE city='Soest' and Const
 There are still three records that we don't know their Countries. They are: (5747,Santa Cruz,NULL,NULL,NULL,	Associated Place),(30159,Santo Domingo,Dominican Republic,NULL,NULL,Place of Birth),(87,Taiwan,NULL,Null,Place of Birth)
 ___
 
+#### Model Screenshot
+[https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConGeography.png](Click here to view the sceenshot)
 ### Semantic Types
 #### PersonInstitution_URI
 *PyTransform* 
@@ -115,24 +117,24 @@ return uri.replace(" ","")
 Jane modified the transform by the following so they are consistency with the thesauri and each place gets a unique URI.
 ```
 if getValue("City"):
-   city=getValue("City")
+    city=getValue("City")
 else:
-   city="none" 
+    city="none" 
 
 if getValue("County"):
-   county=getValue("County")
+    county=getValue("County")
 else:
-   county="none"
+    county="none"
 
 if getValue("State"):
-   state=getValue("State")
+    state=getValue("State")
 else:
-   state="none"
+    state="none"
 
 if getValue("Country"):
-   country=getValue("Country")
+    country=getValue("Country")
 else:
-  country="none"
+    country="none"
 
 countryuri=country.replace(" ","-").replace(".","").replace(",","")
 stateuri=state.replace(" ","-").replace(".","").replace(",","")+"_"+countryuri
@@ -147,8 +149,8 @@ if state.find("none")<0:
     return "thesauri/place/"+stateuri
 if country.find("none")<0:
     return "thesauri/place/"+countryuri
-return ""
 
+return ""
 ```
 
 Old definition:
@@ -174,6 +176,8 @@ THe URI for the place of residence is the same URI as Place_URI, except that we 
 ```
 if getValue("ConGeoCode").find("Residence")>=1:
     return getValue("Place_URI")
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E53_Place2`
 
