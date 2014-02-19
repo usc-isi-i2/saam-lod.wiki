@@ -127,3 +127,17 @@ Source `E75_Conceptual_Object_Appellation1` property  `rdfs:label `  target `col
         <rdfs:comment>The primary image of an artist,which will display first if more than one image.</rdfs:comment>
     </owl:ObjectProperty>
 ```
+
+### RDF Example
+```
+<http://americanart.si.edu/images/luce/artists/aarons_george.jpg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E38_Image> .
+<person-institution/2/images/filename> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E75_Conceptual_Object_Appellation> .
+<http://americanart.si.edu/images/luce/artists/aarons_george.jpg> <http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by> <person-institution/2/images/filename> .
+<thesauri/mediaview/Luce> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
+<http://americanart.si.edu/images/luce/artists/aarons_george.jpg> <http://www.cidoc-crm.org/cidoc-crm/P2_has_type> <thesauri/mediaview/Luce> .
+<http://americanart.si.edu/images/luce/artists/aarons_george.jpg> <http://www.cidoc-crm.org/cidoc-crm/P3_has_note> "George Aarons Archive, Courtesy the North Shore Arts Association." .
+<person-institution/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<person-institution/2> <http://collection.americanart.si.edu/id/ontologies#PE_has_main_representation> <http://americanart.si.edu/images/luce/artists/aarons_george.jpg> .
+<person-institution/2> <http://www.cidoc-crm.org/cidoc-crm/P138i_has_representation> <http://americanart.si.edu/images/luce/artists/aarons_george.jpg> .
+<person-institution/2/images/filename> <http://www.w3.org/2000/01/rdf-schema#label> "aarons_george.jpg" .
+```
