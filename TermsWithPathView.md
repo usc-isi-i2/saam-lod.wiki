@@ -20,6 +20,8 @@ ___
 ```
 if getValue("objectnumber").find("NULL")<0:
     return "object/"+getValue("objectnumber")
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E22_Man-Made_Object1`
 
@@ -30,44 +32,28 @@ type=getValue("ThesXrefType")
 type=type.replace(" ","_")
 type=type.replace(",","_")
 type=type.replace(".","_")
-if(type.find("not")<0):
+if(type.find("not assigned")<0 and type.find("Not Assigned")<0):
     return "thesauri/term/"+type+"/"+getValue("TermID")
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E55_Type1`
-*Mapping* `classLink` of `skos：Concept1`
 
-#### TermInScheme_URI
-*PyTransform* 
-```
-type=getValue("ThesXrefType")
-type=type.replace(" ","_")
-type=type.replace(",","_")
-type=type.replace(".","_")
-return "http://collecion.americanart.si.edu/id/thesauri/term/"+type
-```
-*Mapping* `classLink` of `skos:Concept1`
-
-Note: It is used in creating the thesauri.
 
 ### Thesauri
 #### Term_URI
 *Definition example*
-```
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#ConceptScheme> .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#inScheme> <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific> .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#prefLabel> "Portrait maleGrant, Ulysses S." .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#Concept> .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#topConceptOf> <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific> .
-```
+[term thesauri ](https://github.com/InformationIntegrationGroup/saam-lod/wiki/TermsWithPathView-Thesauri)
+
 Note:There are about 17000 different terms. The thesauri for them is not complete.
 
 ### Object Properties
 
 Source `E22_Man-Made_Object1` property `P129_is_about` target `E55_Type1`
 
-Source `E55_Type1` property `skos:prefLabel` target `column "Keyword" `
 
-Source `E55_Type1` property `skos：inScheme` target  `TermInScheme_URI `
+### RDF Example
+<object/1984.124.1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E22_Man-Made_Object> .
+<thesauri/term/Mark_Type/2027520> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
+<object/1984.124.1> <http://www.cidoc-crm.org/cidoc-crm/P129_is_about> <thesauri/term/Mark_Type/2027520> .
 
-Source `E55_Type1` property `skos#topConceptOf` target  `TermInScheme_URI `
