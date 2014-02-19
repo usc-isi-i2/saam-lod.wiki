@@ -45,7 +45,7 @@ Note:It is the real location of a image. There are three different types of the 
 ```
 if getValue("PrimaryDisplay").find("1")>=0:
     return getValue("PersonImage_URI")
-else：
+else:
     return ""
 
 ```
