@@ -13,6 +13,8 @@ ConstituentID | FirstName | LastName | NameType | NameTitle | Suffix
 896 |  Claude  |  Clark  |  Variant Name  |    |  Sr. |
 ___
 
+### Model Screenshot
+[Click here to view the model screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConAltNames.png)
 ### Semantic Types
 #### PersonInstitution_URI
 *PyTransform* 
