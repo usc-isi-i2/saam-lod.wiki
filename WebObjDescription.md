@@ -124,4 +124,11 @@ Luce Center Label
 New Acquisition Label
 Gallery Label
 ```
+
+### RDF Example
+```
+<object/1906.9.11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E22_Man-Made_Object> .
+<object/1906.9.11> <http://collection.americanart.si.edu/id/ontologies#PE_has_note_gallerylabel> "Jack Porter, a veteran of the War of 1812 who made a handsome living from Pennsylvania's coal mines, is surrounded by handmade objects, including a corncob pipe, a roughly-hewn wooden bench, and his wife's knitting. ..." .
+```
+
  
