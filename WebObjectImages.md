@@ -45,7 +45,7 @@ Note:
 #### ObjRightType_URI
 *PyTransform* 
 ```
-if len(getValue("ObjectImage_URI"))<=0:
+if !getValue("ObjectImage_URI"):
     return ""
 right=getValue("ObjRightsType")
 if right.find("Unrestricted")>=0:
