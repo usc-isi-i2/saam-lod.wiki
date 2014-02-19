@@ -17,6 +17,9 @@ Note:
 
 ___
 
+### Model Screenshot
+
+[Click here to view the model screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConDates.png)
 
 ### Semantic Types
 #### PersonInstitution_URI
@@ -134,6 +137,17 @@ if getValue("DateDescription").find("Death")>=0:
     if int(getValue("DayEndSearch")) > 0 :
         x = x+"/"+getValue("DeathDay2Digit")
 return x
+```
+
+### RDF Example
+```
+<person-institution/0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<person-institution/0/birth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E67_Birth> .
+<person-institution/0/birth/date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span> .
+<person-institution/0/birth> <http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span> <person-institution/0/birth/date> .
+<person-institution/0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<person-institution/0> <http://www.cidoc-crm.org/cidoc-crm/P98i_was_born> <person-institution/0/birth> .
+<person-institution/0/birth/date> <http://www.cidoc-crm.org/cidoc-crm/P82_at_some_time_within> "1896/04/06" .
 ```
 
 ### further discussion
