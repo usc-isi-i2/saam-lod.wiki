@@ -119,3 +119,16 @@ return getValue("NameTitle")+" "+getValue("FirstName")+" "+getValue("LastName")+
         <rdfs:label>name type</rdfs:label>
     </owl:ObjectProperty>
 ```
+
+### PDF Sample
+```
+<person-institution/726/appelletion/Variant-Name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E82_Actor_Appellation> .
+<person-institution/726/appelletion/Variant-Name> <http://collection.americanart.si.edu/id/ontologies#PE_firstname> "Govert" .
+<thesauri/nametype/Variant-Name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
+<person-institution/726/appelletion/Variant-Name> <http://collection.americanart.si.edu/id/ontologies#PE_has_type_name> <thesauri/nametype/Variant-Name> .
+<person-institution/726/appelletion/Variant-Name> <http://collection.americanart.si.edu/id/ontologies#PE_lastname> "Camphuysen" .
+<person-institution/726/appelletion/Variant-Name> <http://collection.americanart.si.edu/id/ontologies#PE_suffix> "I" .
+<person-institution/726/appelletion/Variant-Name> <http://www.w3.org/2000/01/rdf-schema#label> " Govert Camphuysen I" .
+<person-institution/726> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<person-institution/726> <http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by> <person-institution/726/appelletion/Variant-Name> .
+```
