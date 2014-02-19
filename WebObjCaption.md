@@ -67,7 +67,7 @@ return "object/"+getValue("objectnumber")+"/id"
 #### Classification_URI
 *PyTransform* 
 ```
-return "thesauri/classification/"+getValue("Classification").replace(" ","")
+return "thesauri/classification/"+getValue("Classification").replace(" ","-")
 ```
 *Mapping* `classLink` of `E55_Type3`
 
