@@ -43,6 +43,7 @@ else:
 ### Thesauri
 #### Term_URI
 *Definition example*
+
 [term thesauri ](https://github.com/InformationIntegrationGroup/saam-lod/wiki/TermsWithPathView-Thesauri)
 
 Note:There are about 17000 different terms. The thesauri for them is not complete.
@@ -53,7 +54,8 @@ Source `E22_Man-Made_Object1` property `P129_is_about` target `E55_Type1`
 
 
 ### RDF Example
+```
 <object/1984.124.1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E22_Man-Made_Object> .
 <thesauri/term/Mark_Type/2027520> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
 <object/1984.124.1> <http://www.cidoc-crm.org/cidoc-crm/P129_is_about> <thesauri/term/Mark_Type/2027520> .
-
+```
