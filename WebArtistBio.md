@@ -37,9 +37,10 @@ Note: There are three different text types, which are "artist bio","luceartist b
 ```
 n=getValue("TextType").find("Artist")
 m=getValue("PrimaryBio").find("Primary")
-if (n<=2) and (m<0):
+if (n==0) and (m<0):
     return getValue("BioDsp")
-return ""
+else:
+    return ""
 ```
 #### LuceArtistBio
 *PyTransform* 
@@ -47,6 +48,8 @@ return ""
 s=getValue("TextType")
 if (s.find("Luce Artist Biography")>=0):
     return getValue("BioDsp")
+else:
+    return ""
 ```
 
 #### LuceArtistQuote
@@ -55,6 +58,8 @@ if (s.find("Luce Artist Biography")>=0):
 s=getValue("TextType")
 if (s.find("Quote")>=0):
     return getValue("BioDsp")
+else:
+    return ""
 ```
 
 #### PrimaryBio
@@ -64,9 +69,10 @@ Pedro: it would be clearer to define a new column rather than replace the word `
 ```
 n=getValue("TextType").find("Artist")
 m=getValue("PrimaryBio").find("Primary")
-if (n<=2) and (m>=0):
+if (n==0) and (m>=0):
     return getValue("BioDsp")
-return ""
+else:
+    return ""
 ```
 
 ### SAAM Ontology
