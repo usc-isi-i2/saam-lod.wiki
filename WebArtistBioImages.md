@@ -14,6 +14,10 @@ ConstituentID | FileName | MediaView | PrimaryDisplay | PublicCaption | ObjectNu
 Note: This table includes all artists images displayed on artist biography pages.
 ___
 
+
+### Model Screenshot
+[Click here to view the model screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebArtistBioImages-jane.png)
+
 ### Semantic Types
 #### PersonInstitution_URI
 *PyTransform* 
