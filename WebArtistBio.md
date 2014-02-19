@@ -109,3 +109,11 @@ else:
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm#P3_has_note"/>
     </owl:DatatypeProperty>
 ```
+
+### RDF Example
+```
+<person-institution/26> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<person-institution/26> <http://collection.americanart.si.edu/id/ontologies#PE_has_note_primaryartistbio> "<P>The works of basket maker Mary Adams represent the ingenious marriage of traditional Mohawk crafts with contemporary popular forms. Adams, who is in her sixties, teaches basketry at the local reservation museum )</P>" .
+<person-institution/26> <http://collection.americanart.si.edu/id/ontologies#PE_has_note_artistbio> "<P>Mary Adams's life\u301Eher dual Mohawk and Catholic heritage\u301Eis interwoven with her splint ash and sweet grass baskets. ..." .
+
+```
