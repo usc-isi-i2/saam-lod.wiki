@@ -7,8 +7,8 @@ ThesXrefType,TermID,PathTerm
 
 ```
 
- ThesXrefType | TermID |  PathTerm |
- --- | --- | --- | 
+ThesXrefType | TermID |  PathTerm |
+--- | --- | --- | 
 Mark Type |  2027520 |  Authorities\Attributes\Objects\Mark Type\signature |
 Medium |  2027523 | Authorities\Attributes\Objects\Medium\PAINT\GOUACHE | 
 
