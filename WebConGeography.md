@@ -55,8 +55,9 @@ UPDATE cbev2.WebConGeography SET country = 'German' WHERE city='Soest' and Const
 There are still three records that we don't know their Countries. They are: (5747,Santa Cruz,NULL,NULL,NULL,	Associated Place),(30159,Santo Domingo,Dominican Republic,NULL,NULL,Place of Birth),(87,Taiwan,NULL,Null,Place of Birth)
 ___
 
-#### Model Screenshot
-[click here to view the screenshot]([https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConGeography.png])
+### Model Screenshot
+![click here to view the screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebConGeography.png)
+
 ### Semantic Types
 #### PersonInstitution_URI
 *PyTransform* 
