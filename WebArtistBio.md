@@ -64,6 +64,7 @@ else:
 
 #### PrimaryArtistBio
 Pedro: it would be clearer to define a new column rather than replace the word `Primary` with the bio.
+
 Jane: it has been modified according to this suggestion.
 
 *PyTransform* 
