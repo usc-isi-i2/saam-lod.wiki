@@ -16,7 +16,17 @@ Note:
 * The Column DateBegin and DateEnd are used only for searching. We ignored them.
 * The Column Dimensions is ignored because we use the table WebObjCaption-dimensions instead.
 * We need to talk with the museum experts about the copyright. We built the model that regarded the museum as the keeper and the owner of all objects at this time.  
+
 ___
+
+### Model Screenshot
+[Screenshot part1](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebObjCaption-1.PNG)
+
+[Screenshot part2](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebObjCaption-2.PNG)
+
+[Screenshot part3](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebObjCaption-3.PNG)
+
+[Screenshot part4](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebObjCaption-4.PNG)
 
 ### Semantic Types
 #### Object_URI
