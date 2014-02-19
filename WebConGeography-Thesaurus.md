@@ -14,9 +14,11 @@ Here we define the thesaurus of places
 
 Note: 
 * We write a program to extract different place from the database. Because there are different cities that have the same name. 
-* Some places data are not complete. For example,  country name  of some place are blank, but the same place in other rows has country name.
+* Some places data are not complete. For example,  country name  of some place are blank, but the same place in other rows has country name. We added these data by manual. We only added countries at this time.
 * Some city names has Unrecognized characters in the final RDF file.
-* We need to delete duplicates from the final RDF file.
+* It is difficult to represent the border concept when there are blank values(county,state,country) in Karma. We describe the model of this table in the following. But  if there are bank values, the broader  relationship will missing. For example, (Villanova,NULL,Pennsylvania,United States), "Pennsylvania is broader than Villanava" will not record d in the final RDF file. We can modify this model to fix this problem, but it will make the model become very complicate.
+* At last we wrote a program to create the RDF file that include the definitions of all places(city,county,state,country). 
+
 ___
 
 ### Semantic Types
@@ -218,25 +220,24 @@ Source `Concept4` property  `skos:topConceptOf`  target `ConceptShcheme1`
 </rdf:Description>
 
 <!--Country-->
-<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Afghanistan">
-   <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
-   <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
-   <inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
-   <P2_has_type xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/placetype/Country"/>
-   <preflabel>Afghanistan</preflabel>
-   <topConceptOf xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Auver-sur-Oise_none_Siene-et-Oise_France">
+    <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    <inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
+    <P2_has_type xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/placetype/City"/>
+    <preflabel>Auver-sur-Oise</preflabel>
+    <broder xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place/Siene-et-Oise_France"/>
 </rdf:Description>
 
 <!--State-->
-<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Massachusetts">
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Virgin-Islands_Danish-West-Indies">
    <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
    <inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
-   <P2_has_type xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/placetype/Country"/>
-   <preflabel>Massachusetts</preflabel>
-   <broder xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place/United-States"/>
+   <P2_has_type xmlns="http://www.cidoc-crm.org/cidoc-crm/" rdf:resource="http://collection.americanart.si.edu/id/thesauri/placetype/State"/>
+   <preflabel>Virgin Islands</preflabel>
+   <broader xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place/Danish-West-Indies"/>
 </rdf:Description>
-
 
 
 ```
