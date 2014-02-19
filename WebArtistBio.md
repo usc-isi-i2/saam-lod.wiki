@@ -62,7 +62,7 @@ else:
     return ""
 ```
 
-#### PrimaryBio
+#### PrimaryArtistBio
 Pedro: it would be clearer to define a new column rather than replace the word `Primary` with the bio.
 
 *PyTransform* 
