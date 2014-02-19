@@ -45,7 +45,7 @@ Note:
 #### ObjRightType_URI
 *PyTransform* 
 ```
-if !getValue("ObjectImage_URI"):
+if len(getValue("ObjectImage_URI"))<=0:
     return ""
 right=getValue("ObjRightsType")
 if right.find("Unrestricted")>=0:
@@ -192,4 +192,3 @@ Source `E38_Image1` property  `crm:P2_has_type`  target `E55_Type1`
 Source `E38_Image1` property  `crm:P2_has_type`  target `E55_Type2`
 
 Source `E75_Conceptual_Object_Appellation1` property `rdfs:label`  target `column “FileName”`
-
