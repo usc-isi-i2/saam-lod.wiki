@@ -32,6 +32,8 @@ return "person-institution/"+getValue("ConstituentID")
 ```
 if getValue("DateDescription").find("Birth")>=0 and int(getValue("DateBegSearch")) > 0 :
     return "person-institution/"+getValue("ConstituentID")+"/birth"
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E67_Birth1`
 
@@ -40,6 +42,8 @@ if getValue("DateDescription").find("Birth")>=0 and int(getValue("DateBegSearch"
 ```
 if getValue("DateDescription").find("Death")>=0 and int(getValue("DateEndSearch")) > 0 :
     return "person-institution/"+getValue("ConstituentID")+"/death"
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E69_Death1`
 
@@ -48,6 +52,8 @@ if getValue("DateDescription").find("Death")>=0 and int(getValue("DateEndSearch"
 ```
 if getValue("DateDescription").find("Birth")>=0 and int(getValue("DateBegSearch")) > 0 :
     return "person-institution/"+getValue("ConstituentID")+"/birth/date"
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E52_Time-Span1`
 
@@ -56,6 +62,8 @@ if getValue("DateDescription").find("Birth")>=0 and int(getValue("DateBegSearch"
 ```
 if getValue("DateDescription").find("Death")>=0 and int(getValue("DateEndSearch")) > 0 :
     return "person-institution/"+getValue("ConstituentID")+"/death/date"
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E52_Time-Span2`
 
@@ -145,4 +153,3 @@ Birth Date
 ```
 
 * Now we only use the Death Date and Birth Date. Do we need to add other Dates?
-
