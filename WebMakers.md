@@ -18,7 +18,7 @@ Note:
 
 ### Model Screenshot
 
-A image will be added.
+[Click here to view the model screen shot.](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/WebMakers.png)
 
 ### Semantic Types
 #### PersonInstitution_URI
