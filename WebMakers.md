@@ -49,10 +49,7 @@ Note: Because artists and institutions are involved, so we use "E39_Actor" as th
 #### Object_URI
 *PyTransform* 
 ```
-if (getValue("objectnumber"):
-    return "object/"+getValue("objectnumber")
-else:
-    return ""
+return "object/"+getValue("objectnumber")
 ```
 *Mapping* `classLink` of `E22_Man-Made_Obejct1`
 
