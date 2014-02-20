@@ -50,6 +50,8 @@ Note:
 if !getValue("ObjectImage_URI"):
     return ""
 right=getValue("ObjRightsType")
+if len(right)<=0:
+    return ""
 if right.find("Unrestricted")>=0:
     return "thesauri/objrightstype/unrestricted"
 if right.find("Restricted")>=0:
@@ -59,8 +61,6 @@ if right.find("Undetermined")>=0:
 if right.find("Copyright Not Applicable")>=0:
     return ""
 if right.find("Not Assigned")>=0:
-    return ""
-if len(right)<=0:
     return ""
 ```
 *Mapping* `classLink` of `E30_Right1 `
