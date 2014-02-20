@@ -32,7 +32,7 @@ return "object/"+getValue("ObjectNumber")
 *PyTransform* 
 ```
 direct=getValue("ObjectNumber")[0:4]
-if len(getValue("FileName"))>=1:
+if getValue("FileName"):
     return "http://americanart.si.edu/images/"+direct+"/"+getValue("FileName")
 else:
     return ""
@@ -47,21 +47,22 @@ Note:
 #### ObjRightType_URI
 *PyTransform* 
 ```
-if !getValue("ObjectImage_URI"):
-    return ""
-right=getValue("ObjRightsType")
-if len(right)<=0:
-    return ""
-if right.find("Unrestricted")>=0:
-    return "thesauri/objrightstype/unrestricted"
-if right.find("Restricted")>=0:
-    return "thesauri/objrightstype/restricted"
-if right.find("Undetermined")>=0:
-    return "thesauri/objrightstype/undetermined"
-if right.find("Copyright Not Applicable")>=0:
-    return ""
-if right.find("Not Assigned")>=0:
-    return ""
+if getValue("ObjectImage_URI"):
+    right=getValue("ObjRightsType")
+    if len(right)<=0:
+        return ""
+    if right.find("Unrestricted")>=0:
+        return "thesauri/objrightstype/unrestricted"
+    if right.find("Restricted")>=0:
+        return "thesauri/objrightstype/restricted"
+    if right.find("Undetermined")>=0:
+       return "thesauri/objrightstype/undetermined"
+    if right.find("Copyright Not Applicable")>=0:
+       return ""
+    if right.find("Not Assigned")>=0:
+       return ""
+else:
+      return ""
 ```
 *Mapping* `classLink` of `E30_Right1 `
 
@@ -72,26 +73,28 @@ Note:
 #### ImageDisplay_URI
 *PyTransform* 
 ```
-if !getValue("ObjectImage_URI"):
-    return ""
-n1= getValue("Rank")
-n2= getValue("PrimaryDisplay")
-n3= getValue("ObjRightsType")
-if n1=="1" and n2=="1" and (n3.find("Unrestriected")>=0):
-    return "thesauri/imagedisplaytype/displayimage"
+if getValue("ObjectImage_URI"):
+    n1= getValue("Rank")
+    n2= getValue("PrimaryDisplay")
+    n3= getValue("ObjRightsType")
+    if n1=="1" and n2=="1" and (n3.find("Unrestriected")>=0):
+        return "thesauri/imagedisplaytype/displayimage"
+    else:
+        return "thesauri/imagedisplaytype/undisplayimage"
 else:
-    return "thesauri/imagedisplaytype/undisplayimage"
+    return ""
 ```
 *Mapping* `classLink` of `E55_Type1`
 
 #### MediaType_URI
 *PyTransform* 
 ```
-if !getValue("ObjectImage_URI"):
+if getValue("ObjectImage_URI"):
+    type=getValue("MediaType").replace(" - ","-")
+    type=type.replace(" ","-")
+    return "thesauri/mediatype/"+type
+else:
     return ""
-type=getValue("MediaType").replace(" - ","-")
-type=type.replace(" ","-")
-return "thesauri/mediatype/"+type
 ```
 *Mapping* `classLink` of `E55_Type2 `
 
