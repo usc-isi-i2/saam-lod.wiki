@@ -79,7 +79,8 @@ n2= getValue("PrimaryDisplay")
 n3= getValue("ObjRightsType")
 if n1=="1" and n2=="1" and (n3.find("Unrestriected")>=0):
     return "thesauri/imagedisplaytype/displayimage"
-return "thesauri/imagedisplaytype/undisplayimage"
+else:
+    return "thesauri/imagedisplaytype/undisplayimage"
 ```
 *Mapping* `classLink` of `E55_Type1`
 
