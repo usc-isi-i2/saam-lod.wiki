@@ -201,3 +201,19 @@ Source `E38_Image1` property  `crm:P2_has_type`  target `E55_Type1`
 Source `E38_Image1` property  `crm:P2_has_type`  target `E55_Type2`
 
 Source `E75_Conceptual_Object_Appellation1` property `rdfs:label`  target `column “FileName”`
+
+### RDF Example
+```
+<object/1879.1/images/filename> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E75_Conceptual_Object_Appellation> .
+<object/1879.1/images/filename> <http://www.w3.org/2000/01/rdf-schema#label> "1879.1_1a.jpg" .
+<http://americanart.si.edu/images/1879/1879.1_1a.jpg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E38_Image> .
+<thesauri/objrightstype/unrestricted> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E30_Right> .
+<http://americanart.si.edu/images/1879/1879.1_1a.jpg> <http://www.cidoc-crm.org/cidoc-crm/P104_is_subject_to> <thesauri/objrightstype/unrestricted> .
+<http://americanart.si.edu/images/1879/1879.1_1a.jpg> <http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by> <object/1879.1/images/filename> .
+<thesauri/imagedisplaytype/undisplayimage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
+<http://americanart.si.edu/images/1879/1879.1_1a.jpg> <http://www.cidoc-crm.org/cidoc-crm/P2_has_type> <thesauri/imagedisplaytype/undisplayimage> .
+<thesauri/mediatype/Digital-Image-from-CT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
+<http://americanart.si.edu/images/1879/1879.1_1a.jpg> <http://www.cidoc-crm.org/cidoc-crm/P2_has_type> <thesauri/mediatype/Digital-Image-from-CT> .
+<object/1879.1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E22_Man-Made_Object> .
+<object/1879.1> <http://www.cidoc-crm.org/cidoc-crm/P138i_has_representation> <http://americanart.si.edu/images/1879/1879.1_1a.jpg> .
+```
