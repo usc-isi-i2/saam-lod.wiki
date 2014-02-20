@@ -32,8 +32,10 @@ return "object/"+getValue("ObjectNumber")
 *PyTransform* 
 ```
 direct=getValue("ObjectNumber")[0:4]
-if len(getValue("FileName"))>1:
+if len(getValue("FileName"))>=1:
     return "http://americanart.si.edu/images/"+direct+"/"+getValue("FileName")
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E38_Image1`
 
