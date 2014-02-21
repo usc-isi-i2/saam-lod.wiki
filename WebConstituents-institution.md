@@ -82,3 +82,28 @@ else:
     return ""
 ```
 *Mapping* `classLink` of `E52_Time-Span2`
+
+Source `E40_Legal_Body1` property `P107i_is_current_or_former_member_of` target `E74_Group1`
+
+Source `E40_Legal_Body1` property `PE_probably_is_current_or_former_member_of` target `E74_Group2`
+
+Source `E40_Legal_Body1` property `P1_is_identified_by` target `E82_Actor_Appellation1`
+
+Source `E40_Legal_Body1` property `P48_has_preferred_identifier` target `E42_Identifier1` 
+
+Source `E82_Actor_Appellation1` property `rdfs:label` target `column "DisplayName"` 
+
+Source `E42_Identifier1` property `rdfs:label` target `column "ConstituentID"`
+
+Source `E40_Legal_Body1` property `P92i_was_brought_into_existence_by` target `E67_Birth1`
+
+Source `E40_Legal_Body1` property `P93i_was_taken_out_of_existence_by` target `E68_Death1` 
+
+Source `E67_Birth1` property `P4_has_time-span` target `E52_Time-Span1`
+
+Source `E52_Time-Span1` property `P82_at_some_time_within` target `column "BeginDate"`
+
+Source `E68_Death1` property `P4_has_time-span` target `E52_Time-Span2`  
+
+Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "EndDate"`
+
