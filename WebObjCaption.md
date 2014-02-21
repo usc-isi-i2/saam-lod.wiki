@@ -67,14 +67,20 @@ return "object/"+getValue("objectnumber")+"/id"
 #### Classification_URI
 *PyTransform* 
 ```
-return "thesauri/classification/"+getValue("Classification").replace(" ","-")
+if getValue("Classification"):
+    return "thesauri/classification/"+getValue("Classification").replace(" ","-")
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E55_Type3`
 
 #### SubClassification_URI
 *PyTransform* 
 ```
-return "thesauri/classification/"+getValue("SubClassification").replace(" ","-")
+if getValue("SubClassification"):
+    return "thesauri/classification/"+getValue("SubClassification").replace(" ","-")
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E55_Type4`
 
