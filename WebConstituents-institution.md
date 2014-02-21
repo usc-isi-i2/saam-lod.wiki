@@ -12,7 +12,9 @@ ConstituentID | AlphaSort | DisplayName | BeginDate | EndDate | DisplayDate | Co
 
 
 Note: 
-* We create a view named WebConstituents-institution_view to extract institutions data from the table WebConstituents. The columns FirstName, LastName, Suffix, and NameTitle are ignored. And only one record has values of FirstName and LastName, which is about "Edward Lambert". Is it an individual or an institution?
+* We creates a view named WebConstituents-institution_view to extract institutions data from the table WebConstituents. The columns FirstName, LastName, Suffix, and NameTitle are ignored. And only one record has values of FirstName and LastName, which is about "Edward Lambert". Is it an individual or an institution?
+
+* We ignored the column code and the column DisplayDate by this time.
 
 * The models of the people and the institution are similar. We can use the super classes to unify the two models. The differences are:
 
