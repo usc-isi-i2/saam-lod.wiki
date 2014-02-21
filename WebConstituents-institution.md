@@ -25,8 +25,60 @@ Note:
   property | P100i_died_in | P93i_was_taken_existence_by | P93i_was_taken_existence_by |
 
 #### PersonInstitution_URI
+*PyTransform* 
+```
+return "person-institution/"+getValue("ConstituentID")
+```
+*Mapping* `classLink` of `crm:E40_Legal_Body1`
+
 #### PersonInstitutionIdentifier_URI
 #### NationalityThesauri_URI
 #### ProbablyNationalityThesauri_URI
 #### Appellation_URI
 see [same as WebConstituents ](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents  )
+
+#### Birth_URI
+*PyTransform* 
+```
+if getValue("BeginDate"):
+    if int (getValue("BeginDate"))>0:
+        return "person-institution/"+getValue("ConstituentID")+"/birth"
+    else:
+        return ""
+else:
+    return ""
+```
+*Mapping* `classLink` of `crm:E63_Beginning_of_Existence1`
+
+#### Death_URI
+*PyTransform* 
+```
+if getValue("EndDate"):
+    if int (getValue("EndDate"))>0:
+        return "person-institution/"+getValue("ConstituentID")+"/death"
+    else:
+        return ""
+else:
+    return ""
+```
+*Mapping* `classLink` of `crm:E64_End_of_Existence1`
+
+#### BeginDate_URI
+*PyTransform* 
+```
+if getValue("Birth_URI"):
+    return "person-institution/"+getValue("ConstituentID")+"/birth/date"
+else:
+    return ""
+```
+*Mapping* `classLink` of `E52_Time-Span1`
+
+#### EndDate_URI
+*PyTransform* 
+```
+if  getValue("Death_URI"):
+    return "person-institution/"+getValue("ConstituentID")+"/death/date"
+else:
+    return ""
+```
+*Mapping* `classLink` of `E52_Time-Span2`
