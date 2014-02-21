@@ -54,14 +54,17 @@ We need to talk with the museum experts about how to deal with it.
 #### NationalityThesauri_URI
 *PyTransform* 
 ```
-n=getValue("Nationality")
-if n.find("Unknown")>=0:
+if getValue("Nationality"):
+    n=getValue("Nationality")
+    if n.find("Unknown")>=0:
+        return ""
+    n=n.replace("(","")
+    n=n.replace(")","")
+    n=n.replace(" ","-")
+    if n.find("?")<0:
+        return "thesauri/nationality/"+n
+else:
     return ""
-n=n.replace("(","")
-n=n.replace(")","")
-n=n.replace(" ","-")
-if n.find("?")<0:
-    return "thesauri/nationality/"+n
 ```
 *Mapping* `classLink` of `E74_Group1`
 
@@ -70,14 +73,17 @@ Note: We need to define thesauri for these different nationalities.
 #### ProbablyNationalityThesauri_URI
 *PyTransform* 
 ```
-n=getValue("Nationality")
-if n.find("Unknown")>=0:
+if getValue("Nationality")
+    n=getValue("Nationality")
+    if n.find("Unknown")>=0:
+        return ""
+    n=n.replace("(","")
+    n=n.replace(")","")
+    n=n.replace(" ","-")
+    if n.find("?")>=0:
+        return "thesauri/nationality/"+(n.replace("?",""))
+else:
     return ""
-n=n.replace("(","")
-n=n.replace(")","")
-n=n.replace(" ","-")
-if n.find("?")>=0:
-    return "thesauri/nationality/"+(n.replace("?",""))
 ```
 *Mapping* `classLink` of `E74_Group2`
 
