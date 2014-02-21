@@ -95,15 +95,14 @@ Source `E82_Actor_Appellation1` property `rdfs:label` target `column "DisplayNam
 
 Source `E42_Identifier1` property `rdfs:label` target `column "ConstituentID"`
 
-Source `E40_Legal_Body1` property `P92i_was_brought_into_existence_by` target `E67_Birth1`
+Source `E40_Legal_Body1` property `P92i_was_brought_into_existence_by` target `E63_Beginning_of_Existence1`
 
-Source `E40_Legal_Body1` property `P93i_was_taken_out_of_existence_by` target `E68_Death1` 
+Source `E40_Legal_Body1` property `P93i_was_taken_out_of_existence_by` target `E64_End_of_Existence1` 
 
-Source `E67_Birth1` property `P4_has_time-span` target `E52_Time-Span1`
+Source `E63_Beginning_of_Existence1` property `P4_has_time-span` target `E52_Time-Span1`
 
 Source `E52_Time-Span1` property `P82_at_some_time_within` target `column "BeginDate"`
 
-Source `E68_Death1` property `P4_has_time-span` target `E52_Time-Span2`  
+Source `E64_End_of_Existence1` property `P4_has_time-span` target `E52_Time-Span2`  
 
 Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "EndDate"`
-
