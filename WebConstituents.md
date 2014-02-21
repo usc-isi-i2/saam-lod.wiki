@@ -290,6 +290,22 @@ Note: Because the column "displaydate" will be ignored, it is not needed any mor
 ```
 Note: Because the column "alphasortname" will be ignored, it is not needed any more.
 
+### RDF Example
+```
+<person-institution/2/appellation/displayname> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E82_Actor_Appellation> .
+<person-institution/2/appellation/displayname> <http://collection.americanart.si.edu/id/ontologies#PE_firstname> "George" .
+<person-institution/2/appellation/displayname> <http://collection.americanart.si.edu/id/ontologies#PE_lastname> "Aarons" .
+<person-institution/2/appellation/displayname> <http://www.w3.org/2000/01/rdf-schema#label> "George Aarons" .
+<person-institution/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<thesauri/nationality/American> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E74_Group> .
+<person-institution/2> <http://www.cidoc-crm.org/cidoc-crm/P107i_is_current_or_former_member_of> <thesauri/nationality/American> .
+<person-institution/2> <http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by> <person-institution/2/appellation/displayname> .
+<person-institution/2/id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E42_Identifier> .
+<person-institution/2> <http://www.cidoc-crm.org/cidoc-crm/P48_has_preferred_identifier> <person-institution/2/id> .
+<person-institution/2/id> <http://www.w3.org/2000/01/rdf-schema#label> "2" .
+```
+
+
 ### further discussion
 #### nationality
 
