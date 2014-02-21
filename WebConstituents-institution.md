@@ -85,6 +85,8 @@ else:
 ```
 *Mapping* `classLink` of `E52_Time-Span2`
 
+### Object Properties
+
 Source `E40_Legal_Body1` property `P107i_is_current_or_former_member_of` target `E74_Group1`
 
 Source `E40_Legal_Body1` property `PE_probably_is_current_or_former_member_of` target `E74_Group2`
@@ -108,3 +110,26 @@ Source `E52_Time-Span1` property `P82_at_some_time_within` target `column "Begin
 Source `E64_End_of_Existence1` property `P4_has_time-span` target `E52_Time-Span2`  
 
 Source `E52_Time-Span2` property `P82_at_some_time_within` target `column "EndDate"`
+
+### RDF Example
+```
+<person-institution/534> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E40_Legal_Body> .
+<thesauri/nationality/American> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E74_Group> .
+<person-institution/534> <http://www.cidoc-crm.org/cidoc-crm/P107i_is_current_or_former_member_of> <thesauri/nationality/American> .
+<person-institution/534/appellation/displayname> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E82_Actor_Appellation> .
+<person-institution/534> <http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by> <person-institution/534/appellation/displayname> .
+<person-institution/534/id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E42_Identifier> .
+<person-institution/534> <http://www.cidoc-crm.org/cidoc-crm/P48_has_preferred_identifier> <person-institution/534/id> .
+<person-institution/534/birth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E63_Beginning_of_Existence> .
+<person-institution/534> <http://www.cidoc-crm.org/cidoc-crm/P92i_was_brought_into_existence_by> <person-institution/534/birth> .
+<person-institution/534/death> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E64_End_of_Existence> .
+<person-institution/534> <http://www.cidoc-crm.org/cidoc-crm/P93i_was_taken_out_of_existence_by> <person-institution/534/death> .
+<person-institution/534/death/date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span> .
+<person-institution/534/death/date> <http://www.cidoc-crm.org/cidoc-crm/P82_at_some_time_within> "2001" .
+<person-institution/534/death> <http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span> <person-institution/534/death/date> .
+<person-institution/534/id> <http://www.w3.org/2000/01/rdf-schema#label> "534" .
+<person-institution/534/appellation/displayname> <http://www.w3.org/2000/01/rdf-schema#label> "John T. Bowen and Company" .
+<person-institution/534/birth/date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span> .
+<person-institution/534/birth/date> <http://www.cidoc-crm.org/cidoc-crm/P82_at_some_time_within> "1801" .
+<person-institution/534/birth> <http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span> <person-institution/534/birth/date> .
+```
