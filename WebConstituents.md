@@ -73,7 +73,7 @@ Note: We need to define thesauri for these different nationalities.
 #### ProbablyNationalityThesauri_URI
 *PyTransform* 
 ```
-if getValue("Nationality")
+if getValue("Nationality"):
     n=getValue("Nationality")
     if n.find("Unknown")>=0:
         return ""
