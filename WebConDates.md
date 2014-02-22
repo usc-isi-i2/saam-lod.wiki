@@ -173,6 +173,7 @@ if getValue("DateDescription").find("Death")>=0:
 return x
 ```
 Jane: The document shows that MonthEndSearch and DayEndSearch are not used on the Web. We need to talk with the museum experts to make sure. So we ignore them by this time to make the data displayed correctly.
+```
 x = ""
 if getValue("DateDescription").find("Death")>=0:
     if getValue("DateBegSearch"):
