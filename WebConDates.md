@@ -12,8 +12,9 @@ ConDateID | ConstituentID|DateDescription|DateBegSearch|DateEndSearch|Remarks|Lo
 1 | 0 | Death Date | 1980 | 0 |  | sa/Todd | 44:30. | 000000010002BAB6 |  |  |  | |	
 
 Note:
-* We are been told that the website only use DateDescription(BirthDate, DeathDate),DateBegSearch, DayBegSearch(for birthday),MonthBegSearch(for birthday). Do we need to model other columns?
-* The Birth and Death dates are included in the table WebConstituents too. We prefer use the dates form the table WebCondates. We think it is more exact.
+* We are been told that the website only use DateDescription(BirthDate, DeathDate),DateBegSearch(BirthDate, DeathDate), DayBegSearch(only for birthday),MonthBegSearch(only for birthday). We need to make sure that the death date does not use other columns(DayBegSearch, DayEndSearch,MonthBegSearch,MonthEndSearch). 
+* Do we need to model other columns?
+* The Birth and Death dates are included in the table WebConstituents too. We prefer use the dates from the table WebCondates. We think it is more exact.
 
 ___
 
@@ -50,6 +51,16 @@ else:
 ```
 *Mapping* `classLink` of `E69_Death1`
 
+Note: 
+Jane: DateBegSearch is the year of death. We verified it by comparing data from the database and from the Museum website.
+```
+if getValue("DateDescription").find("Death")>=0 and int(getValue("DateBegSearch")) > 0 :
+    return "person-institution/"+getValue("ConstituentID")+"/death"
+else:
+    return ""
+```
+
+
 #### BeginDate_URI
 *PyTransform* 
 ```
@@ -70,6 +81,14 @@ else:
 ```
 *Mapping* `classLink` of `E52_Time-Span2`
 
+Note：
+Jane: DateBegSearch records the year of death.
+```
+if getValue("DateDescription").find("Death")>=0 and int(getValue("DateBegSearch")) > 0 :
+    return "person-institution/"+getValue("ConstituentID")+"/death/date"
+else:
+    return ""
+```
 
 ### Object Properties
 
@@ -112,6 +131,21 @@ if getValue("DateDescription").find("Birth")>=0:
         x = x+"/"+getValue("BirthDay2Digit")
 return x
 ```
+Jane：Because some records have null value of MonthBegSearch and DayBegSearch. But we still need to make the date display.So I made a little modification by the following.
+```
+x = ""
+if getValue("DateDescription").find("Birth")>=0 :
+    if getValue("DateBegSearch"):
+        if int(getValue("DateBegSearch")) > 0 :
+            x = getValue("DateBegSearch")
+    if getValue("MonthBegSearch"):
+        if int(getValue("MonthBegSearch")) > 0 :
+            x = x+"/"+getValue("BirthMonth2Digit")
+    if getValue("MonthBegSearch") and getValue("DayBegSearch"):
+        if int(getValue("MonthBegSearch")) >0 and  int(getValue("DayBegSearch")) > 0 :
+            x = x+"/"+getValue("BirthDay2Digit")
+return x
+```
 
 #### DeathDay2Digit
 *PyTransform* 
@@ -136,6 +170,14 @@ if getValue("DateDescription").find("Death")>=0:
         x = x+"/"+getValue("DeathMonth2Digit")
     if int(getValue("DayEndSearch")) > 0 :
         x = x+"/"+getValue("DeathDay2Digit")
+return x
+```
+Jane: The document shows that MonthEndSearch and DayEndSearch are not used on the Web. We need to talk with the museum experts to make sure. So we ignore them by this time to make the data displayed correctly.
+x = ""
+if getValue("DateDescription").find("Death")>=0:
+    if getValue("DateBegSearch"):
+        if int(getValue("DateBegSearch")) > 0 :
+            x = getValue("DateBegSearch")
 return x
 ```
 
