@@ -36,10 +36,15 @@ Note: There are three different text types, which are "artist bio","luceartist b
 #### ArtistBio
 *PyTransform* 
 ```
-n=getValue("TextType").find("Artist")
-m=getValue("PrimaryBio").find("Primary")
-if (n==0) and (m<0):
-    return getValue("BioDsp")
+n=getValue("TextType").find("Artist Biography")
+if(n>=0):
+    if getValue("PrimaryBio"):
+        if  getValue("PrimaryBio").find("Primary")>=0:
+            return ""
+        else:
+             return getValue("BioDsp")
+    else:
+        return getValue("BioDsp")
 else:
     return ""
 ```
@@ -70,9 +75,9 @@ Jane: it has been modified according to this suggestion.
 
 *PyTransform* 
 ```
-n=getValue("TextType").find("Artist")
+n=getValue("TextType").find("Artist Biography")
 m=getValue("PrimaryBio").find("Primary")
-if (n==0) and (m>=0):
+if (n>=0) and (m>=0):
     return getValue("BioDsp")
 else:
     return ""
