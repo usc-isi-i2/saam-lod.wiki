@@ -13,7 +13,7 @@ ___
 
 Note:
 * This table is used to link artists (or institutions) to their object records. Both the WebMakers table and the Webconstituents table have the artists names but the Webmakers table contains NEA artists that we do not to link to for copyright reasons and none of these artists link to any object anyway. This table is only used as a link between those artists and their works. So we ignores columns that are about the names, which are  Maker, DisplayName, DisplayDate, Prefix, Suffix, AlphaSort, LastName, FirstName, NameTitle, and all artists. 
- * The column named "DisplayOrder" is ignored because we think it is only about the display order of the artists.
+* The column named "DisplayOrder" is ignored because we think it is only about the display order of the artists.
 * The objects(amount 84954) in this table is not consistency with the objects in the table WebObjCaption (amount 41720). We ignored the objects that are not included in the table WebObjCaption.
 * A view named dbo.WebMakers_view is created to add the column "objectnumber" and the column "ConstituentType". The view only includes the records that their objectnumber are not null.
 ```
