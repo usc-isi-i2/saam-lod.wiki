@@ -77,7 +77,7 @@ if getValue("ObjectImage_URI"):
     n1= getValue("Rank")
     n2= getValue("PrimaryDisplay")
     n3= getValue("ObjRightsType")
-    if n1=="1" and n2=="1" and (n3.find("Unrestriected")>=0):
+    if int(n1)==1 and int(n2)==1 and (n3.find("Unrestricted")>=0):
         return "thesauri/imagedisplaytype/displayimage"
     else:
         return "thesauri/imagedisplaytype/undisplayimage"
