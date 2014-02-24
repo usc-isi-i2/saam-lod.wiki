@@ -73,7 +73,7 @@ Note:
 #### ImageDisplay_URI
 *PyTransform* 
 ```
-if getValue("ObjectImage_URI"):
+if getValue("ObjectImage_URI") and getValue("ObjRightsType"):
     n1= getValue("Rank")
     n2= getValue("PrimaryDisplay")
     n3= getValue("ObjRightsType")
