@@ -95,7 +95,10 @@ return "object/"+getValue("objectnumber")+"/title"
 #### CopyRight_URI
 *PyTransform* 
 ```
-return "object/"+getValue("objectnumber")+"/copyright"
+if getValue("CreditLineRepro"):
+    return "object/"+getValue("objectnumber")+"/copyright"
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E30_Right1`
 
@@ -106,7 +109,10 @@ Note:
 #### Acquisition_URI
 *PyTransform* 
 ```
-return "object/"+getValue("objectnumber")+"/acquisition"
+if getValue("Creditline"):
+    return "object/"+getValue("objectnumber")+"/acquisition"
+else:
+    return ""
 ```
 *Mapping* `classLink` of `E8_Acquisition1`
 
