@@ -106,7 +106,16 @@ Note: We add a new column named NameLabel to the table.
 *  NameLabel
 *PyTransform* 
 ```
-return getValue("NameTitle")+" "+getValue("FirstName")+" "+getValue("LastName")+" "+getValue("Suffix")
+name=""
+if getValue("NameTitle"):
+    name=name+getValue("NameTitle").strip()
+if getValue("FirstName"):
+    name=name+" "+getValue("FirstName").strip()
+if getValue("LastName"):
+    name=name+" "+getValue("LastName").strip()
+if getValue("Suffix"):
+    name=name+" "+getValue("Suffix").strip()
+return name
 ```
 
 ### SAAM Ontology
