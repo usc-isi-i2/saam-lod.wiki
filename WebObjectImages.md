@@ -67,7 +67,7 @@ else:
 *Mapping* `classLink` of `E30_Right1 `
 
 Note: 
-* Jane:"if !getValue("ObjectImage_URI"): " does not work. Do we need to replace it with "if len(getValue("ObjectImage_URI"))<=0:"
+* Jane:"if !getValue("ObjectImage_URI"): " does not work. 
 * There are many objects their objrightstype is null and filename is not null.How to deal with them? We searched them on the  museum web, and found that their images were displayed. 
 
 #### ImageDisplay_URI
