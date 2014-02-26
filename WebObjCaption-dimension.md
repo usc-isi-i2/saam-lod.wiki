@@ -216,3 +216,45 @@ Source `E54_Dimension1` property  ` P2_has_type`  target `column "DimensionType_
 	<skos:prefLabel>Height</skos:prefLabel>
   </crm:E55_Type>
 ```
+
+### Question
+* In this table, the values of the column named label are empty.  We ignored them. Are they used? Do they need to be included in the model? 
+
+* We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model? We ignored them.
+
+* The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model? We ignored them.
+
+* The column named element has several distinct values, which are:
+```
+mount
+image
+frame
+overall_1
+image_1
+plate
+overall
+base
+overall_3
+overall_2
+mount_1
+sheet_1
+frame_1
+overall_6
+overall_5
+overall_4
+base_1
+overall_8
+overall_7
+image_1_2
+plate_2
+plate_1
+overall_16
+overall_15
+overall_14
+overall_13
+overall_12
+overall_11
+overall_10
+overall_9
+```
+What are the meanings of these values? Do we need to define thesaurus for them?
