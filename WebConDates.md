@@ -207,5 +207,5 @@ NEA Award Year
 Death Date
 Birth Date
 ```
-* According to the database document, the website only use DateDescription(BirthDate, DeathDate),DateBegSearch(BirthDate, DeathDate), DayBegSearch(only for birthday),MonthBegSearch(only for birthday). We need to make sure that the death date only use the DateBegSearch as its date.
-* The Birth date and Death date are also included in the table WebConstituents. We used data from  the table WebCondates, and ignored those from the table WebConstituents. Is it correct?
+* According to the database document, the website only use `DateDescription`(BirthDate, DeathDate),`DateBegSearch`(BirthDate, DeathDate), `DayBegSearch`(only for birthday),`MonthBegSearch`(only for birthday). We need to make sure that the death date only use the `DateBegSearch` as its date.
+* The Birth date and Death date are also included in the table `WebConstituents`. We used data from  the table `WebCondates`, and ignored those from the table `WebConstituents`. Is it correct?
