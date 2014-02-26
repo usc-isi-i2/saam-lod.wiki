@@ -32,8 +32,8 @@ So: It would be better to use the WebConstituents file for artists names that we
 ### WebObjCaption-dimension
 
 ### WebObjCaption
-
+[question](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebObjCaption#wiki-question)
 ### WebObjDescription
 
 ### WebObjectImages
-[unsolved question](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebObjectImages#wiki-question)
+[question](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebObjectImages#wiki-question)
