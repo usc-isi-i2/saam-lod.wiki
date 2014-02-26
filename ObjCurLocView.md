@@ -63,4 +63,9 @@ source `E53_Place1` property `rdfs:label` target `column "CurSite"`
 ```
 
 ### Question
-* Web uses the columns "ObjectId", "Cursite", and "Description". We ignored other columns by now.  Are there other columns need to be added?
+* Web uses the columns "ObjectId", "Cursite", and "Description". We ignored other columns by now.  Are there other columns need to be added? The following is an example from British Museum.
+```
+<crm:E53_Place rdf:about="http://collection.britishmuseum.org/id/object/EOC3130/location">
+	<rdfs:label>The British Museum: Gallery G24</rdfs:label>
+</crm:E53_Place>
+```
