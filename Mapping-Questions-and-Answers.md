@@ -8,4 +8,31 @@
 Both the Webmakers table and the Webconstituents table have the artists names but when I looked further at the Webmakers table, it also contains NEA artists that we do not link to for copyright reasons and none of these artists link to any object anyway. These artists have (NEA) in their displayname – example: BRIAN CONLEY (NEA)
 So: It would be better to use the WebConstituents file for artists names that we do use. The Webmakers table is needed as a link between those artists we do display and their works.
 
-[ObjCurLocView]( https://github.com/InformationIntegrationGroup/saam-lod/wiki/ObjCurLocView#wiki-question)
+### ObjCurLocView
+[unsolved question]( https://github.com/InformationIntegrationGroup/saam-lod/wiki/ObjCurLocView#wiki-question)
+
+### TermsWithPathView
+
+### WebArtistBio
+
+### WebArtistBioImages
+
+### WebConAltNames
+
+### WebConDates
+
+### WebConGeography
+
+### WebConGeography Thesaurus
+
+### WebConstituents
+
+### WebMakers
+
+### WebObjCaption-dimension
+
+### WebObjCaption
+
+### WebObjDescription
+
+### WebObjectImages
