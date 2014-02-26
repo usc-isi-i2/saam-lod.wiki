@@ -312,14 +312,16 @@ Note: Because the column "alphasortname" will be ignored, it is not needed any m
 ```
 
 
-### further discussion
+### Question
 #### nationality
 
 * The table includes the nationality of a person. There are two values that are different from others, which are "German and French", and "Italian or Spanish". Now we deal with them just like others. We define "German-and-French",and "Italian-or-Spanish". Do we need to manually deal with them(use two sentence to deal with the situation)? 
 
+* If a nationality inludes  a question mark `?`, we regard it as the probably nationality. Is it correct?
+
 #### skos
 * Do we need to add the following sentences for the PersonInstitution_URI:
-
+```
 <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-
 <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/person-institution"/>
+```
