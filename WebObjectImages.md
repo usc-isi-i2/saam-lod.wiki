@@ -217,3 +217,27 @@ Source `E75_Conceptual_Object_Appellation1` property `rdfs:label`  target `colum
 <object/1879.1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E22_Man-Made_Object> .
 <object/1879.1> <http://www.cidoc-crm.org/cidoc-crm/P138i_has_representation> <http://americanart.si.edu/images/1879/1879.1_1a.jpg> .
 ```
+
+### Question
+* We ignore column "RenditiaonNumber".
+* The column `objrightstype` has following values:
+```
+Restricted (Nonexclusive License Digital)
+Restricted (Nonexclusive License)
+Undetermined
+Unrestricted (Confirmation of Gift)
+Restricted (Nonexclusive License, Amended)
+Copyright Not Applicable
+Restricted (See File)
+NULL
+Unrestricted (Transfer of Copyright)
+Unrestricted*
+Unrestricted (Public Domain)
+Undetermined (Use Disclaimer)
+Unrestricted
+Unrestricted (Deed of Gift)
+Undetermined*
+(not assigned)
+```
+* We defined three different right types that are "restricted","unrestricted",and "undetermined" by this time. We want to know the meanings of  "copyright not applicable","NULL" or "(not assigned)".
+* Should we only publish the image that the museum has the copyright?
