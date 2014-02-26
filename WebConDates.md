@@ -193,9 +193,8 @@ return x
 <person-institution/0/birth/date> <http://www.cidoc-crm.org/cidoc-crm/P82_at_some_time_within> "1896/04/06" .
 ```
 
-### further discussion
-#### DateDescription
-*Distinct Values*
+### Question
+* Now we only used the Death Date and Birth Date. Do we need to add other Dates? All date types include:
 ```
 Record last changed in Inquire
 NULL
@@ -208,5 +207,5 @@ NEA Award Year
 Death Date
 Birth Date
 ```
-
-* Now we only use the Death Date and Birth Date. Do we need to add other Dates?
+* According to the database document, the website only use DateDescription(BirthDate, DeathDate),DateBegSearch(BirthDate, DeathDate), DayBegSearch(only for birthday),MonthBegSearch(only for birthday). We need to make sure that the death date only use the DateBegSearch as its date.
+* The Birth date and Death date are also included in the table WebConstituents. We used data from  the table WebCondates, and ignored those from the table WebConstituents. Is it correct?
