@@ -220,9 +220,9 @@ Source `E54_Dimension1` property  ` P2_has_type`  target `column "DimensionType_
 ### Question
 * In this table, the values of the column named label are empty.  We ignored them. Are they used? Do they need to be included in the model? 
 
-* We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model? We ignored them.
+* We don't know the meanings of the following columns: ObjId, ISN. Do they need to be included in the model? We ignored them by now.
 
-* The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model? We ignored them.
+* The column named method has three distinct values, which are NULL,sight ,and approx. Do they need to be included in the model? We ignored them by now.
 
 * The column named element has several distinct values, which are:
 ```
