@@ -320,6 +320,8 @@ Note: Because the column "alphasortname" will be ignored, it is not needed any m
 
 * We ignored the column `displaydate` and the column `AlphaSort`. Are they needed?
 
+* We ignored the column `Code`. Is it needed?
+
 * Do we need to add the following sentences for the PersonInstitution_URI:
 ```
 <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
