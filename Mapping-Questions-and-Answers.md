@@ -9,22 +9,14 @@ Both the Webmakers table and the Webconstituents table have the artists names bu
 So: It would be better to use the WebConstituents file for artists names that we do use. The Webmakers table is needed as a link between those artists we do display and their works.
 
 ### ObjCurLocView
-[unsolved question]( https://github.com/InformationIntegrationGroup/saam-lod/wiki/ObjCurLocView#wiki-question)
+[question]( https://github.com/InformationIntegrationGroup/saam-lod/wiki/ObjCurLocView#wiki-question)
 
 ### TermsWithPathView
-
-### WebArtistBio
-
-### WebArtistBioImages
-
-### WebConAltNames
+[question](https://github.com/InformationIntegrationGroup/saam-lod/wiki/TermsWithPathView#wiki-question)
 
 ### WebConDates
 [question](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConDates#wiki-question)
 
-### WebConGeography
-
-### WebConGeography Thesaurus
 
 ### WebConstituents
 [question](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents#wiki-question)
@@ -38,7 +30,7 @@ So: It would be better to use the WebConstituents file for artists names that we
 
 ### WebObjCaption
 [question](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebObjCaption#wiki-question)
-### WebObjDescription
+
 
 ### WebObjectImages
 [question](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebObjectImages#wiki-question)
