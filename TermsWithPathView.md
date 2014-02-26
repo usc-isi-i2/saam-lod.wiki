@@ -59,3 +59,6 @@ Source `E22_Man-Made_Object1` property `P129_is_about` target `E55_Type1`
 <thesauri/term/Mark_Type/2027520> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
 <object/1984.124.1> <http://www.cidoc-crm.org/cidoc-crm/P129_is_about> <thesauri/term/Mark_Type/2027520> .
 ```
+
+### Question
+* This table includes many columns. We want to know which columns are needed to be published and their meanings.
