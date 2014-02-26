@@ -365,7 +365,10 @@ Note: The medium column in the table has 5821 different values. I think it is no
 </crm:E42_Identifier>
 
 <crm:E55_Type rdf:about="thesauri/identifier/objnum"/>
-
-
-
 ```
+
+### Question
+* We don't know the meaning of the column ObjectStatus. We ignored it by this time.
+* We don't know the meaning of the column Dated. We ignored it by this time. Is it about the production or aquisition？
+* The Column DateBegin and DateEnd are used only for searching. We ignored them.
+* We want to know copyright types. We built the model that regarded the museum as the keeper and the owner of all objects by this time.
