@@ -1,6 +1,12 @@
 Welcome to the saam-lod wiki! This is where we are documenting the mapping to CRM.
 Check out the different pages in the sidebar.
 
+### Sample resources
+
+* [John Singer Sargent](http://lod.isi.edu/page/person-institution/4253)
+* [Elizabeth Winthrop Chanler (Mrs. John Jay Chapman)](http://lod.isi.edu/page/object/1980.71)
+
+
 ### Examples from other datasets
 
 Yale Center for British Art
