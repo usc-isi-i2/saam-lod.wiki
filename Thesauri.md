@@ -12,4 +12,4 @@ There are two different types of thesauri:
 #### WebObjectImage/imagedisplaytype
 
 #### WebObjectImage/righttype
-Note:
+Note:This type is different from others. They are decided by the content of the records.But because now these valuea are not uniform,so we write these by manual.
