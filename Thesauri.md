@@ -17,4 +17,5 @@ There are two different types of thesauri:
 
 #### WebObjectImage/righttype
 Note:This type is different from others. They are decided by the content of the records.But because now these valuea are not uniform,so we write these by manual.
+
 [Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebObjectImages#wiki-objrightstype_uri)
