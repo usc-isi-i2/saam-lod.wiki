@@ -73,36 +73,90 @@ This column, defined using `AddColumn` holds the URI of the place concept scheme
 #### City_URI
 *PyTransform* 
 ```
-place=getValue("City").replace(" ","-")
-if len(place)>=1 and place.find("NULL")<0:
-    return "thesauri/place/"+place
+if getValue("City"):
+    city=getValue("City")
+else:
+    return ""
+
+if getValue("County"):
+    county=getValue("County")
+else:
+    county="none"
+
+if getValue("State"):
+    state=getValue("State")
+else:
+    state="none"
+
+if getValue("Country"):
+    country=getValue("Country")
+else:
+    country="none"
+
+place=city+"_"+county+"_"+state+"_"+country
+place=place.replace(" ","-").replace(".","").replace(",","")
+
+return "thesauri/place/"+place
 ```
 *Mapping* `classLink` of `E53_Place1`
 
 #### County_URI
 *PyTransform* 
 ```
-place=getValue("County").replace(" ","-")
-if len(place)>=1 and place.find("NULL")<0:
-    return "thesauri/place/"+place
+if getValue("County"):
+    county=getValue("County")
+else:
+    return ""
+
+if getValue("State"):
+    state=getValue("State")
+else:
+    state="none"
+
+if getValue("Country"):
+    country=getValue("Country")
+else:
+    country="none"
+
+place=county+"_"+state+"_"+country
+place=place.replace(" ","-").replace(".","").replace(",","")
+
+return "thesauri/place/"+place
 ```
 *Mapping* `classLink` of `E53_Place2`
 
 #### State_URI
 *PyTransform* 
 ```
-place=getValue("State").replace(" ","-")
-if len(place)>=1 and place.find("NULL")<0:
-    return "thesauri/place/"+place
+if getValue("State"):
+    state=getValue("State")
+else:
+    return ""
+
+if getValue("Country"):
+    country=getValue("Country")
+else:
+    country="none"
+
+place=state+"_"+country
+place=place.replace(" ","-").replace(".","").replace(",","")
+
+return "thesauri/place/"+place
 ```
 *Mapping* `classLink` of `E53_Place3`
 
 #### Country_URI
 *PyTransform* 
 ```
-place=getValue("State").replace(" ","-")
-if len(place)>=1 and place.find("NULL")<0:
-    return "thesauri/place/"+place
+if getValue("Country"):
+    country=getValue("Country")
+else:
+    return ""
+
+place=country.replace(" ","-").replace(".","").replace(",","")
+
+return "thesauri/place/"+place
+
 ```
 *Mapping* `classLink` of `E53_Place4`
 
