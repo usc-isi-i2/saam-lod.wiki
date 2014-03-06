@@ -219,7 +219,7 @@ Source `Concept4` property  `skos:topConceptOf`  target `ConceptShcheme1`
    <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#ConceptScheme"/>
 </rdf:Description>
 
-<!--Country-->
+<!--City-->
 <rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Auver-sur-Oise_none_Siene-et-Oise_France">
     <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
     <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
