@@ -220,7 +220,7 @@ Source `Concept4` property  `skos:topConceptOf`  target `ConceptShcheme1`
 </rdf:Description>
 
 <!--City-->
-<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Auver-sur-Oise_none_Siene-et-Oise_France">
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/Auver-sur-Oise_none_Siene-et-Oise_France">
     <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
     <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
     <inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
@@ -230,7 +230,7 @@ Source `Concept4` property  `skos:topConceptOf`  target `ConceptShcheme1`
 </rdf:Description>
 
 <!--State-->
-<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/thesauri/place/Virgin-Islands_Danish-West-Indies">
+<rdf:Description rdf:about="http://collection.americanart.si.edu/id/thesauri/place/Virgin-Islands_Danish-West-Indies">
    <rdf:type rdf:resource="http://www.w3.org/2008/05/skos#Concept"/>
    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
    <inScheme xmlns="http://www.w3.org/2008/05/skos#" rdf:resource="http://collection.americanart.si.edu/id/thesauri/place"/>
