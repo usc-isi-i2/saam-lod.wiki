@@ -24,8 +24,8 @@ Note:This type is different from others. They are decided by the content of the 
 #### Nationality
 
 #### Term
+[Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/TermsWithPathView-Thesauri#wiki-sample-data)
 
 #### Code, NameType, Role, MediaType
 
 #### Place
-
