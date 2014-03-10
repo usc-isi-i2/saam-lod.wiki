@@ -22,7 +22,7 @@ Note:This type is different from others. They are decided by the content of the 
 
 ### Variable
 #### Nationality
-[Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents#wiki-thesauri)
+[Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents#wiki-nationalitythesauri_uri-1)
 #### Term
 [Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/TermsWithPathView-Thesaurus#wiki-sample-data)
 
