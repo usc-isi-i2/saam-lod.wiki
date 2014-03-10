@@ -10,7 +10,7 @@ ThesXrefType | TermID |  PathTerm |
 Mark Type |  2027520 |  Authorities\Attributes\Objects\Mark Type\signature |
 Medium |  2027523 | Authorities\Attributes\Objects\Medium\PAINT\GOUACHE | 
 
-Note: This table is used to get term thesauri(table TermsWithPathView). A view is built to get distinct terms.
+Note: This table is used to generate term thesaurus(table TermsWithPathView). A view is built to get distinct terms.
 
 ___
 
@@ -40,11 +40,9 @@ return getValue("Term_URI")
 *PyTransform* 
 ```
 type=getValue("ThesXrefType")
-type=type.replace(" ","_")
-type=type.replace(",","_")
-type=type.replace(".","_")
+type=type.replace("-","_").replace(" ","_").replace(",","_").replace(".","_").replace("___","_")
 if type.find("not_assigned")<0 and type.find("Not_Assigned")<0:
-    return "http://collection.americanart.si.edu/id/thesauri/term/"+type
+    return "thesauri/term/"+type
 else:
     return ""
 ```
@@ -67,4 +65,4 @@ Source `skos：Concept1` property `skos#topConceptOf` target  `TermInScheme_URI`
 <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#Concept> .
 <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#topConceptOf> <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific> .
 ```
-Note:There are about 17000 different terms. The thesauri for them is not complete at this time.
+Note:There are about 17000 different terms.
