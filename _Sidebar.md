@@ -2,7 +2,7 @@
 
 [[1.1 URI Scheme]]
 
-[[ObjCurLocView]]
+[[2.1 ObjCurLocView]]
 
 [[TermsWithPathView]]
 
