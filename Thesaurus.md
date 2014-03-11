@@ -21,14 +21,24 @@ Note:This type is different from others. They are decided by the content of the 
 [Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebObjectImages#wiki-objrightstype_uri)
 
 ### Variable
-#### Nationality
+#### WebConstituents/Nationality
 [Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents#wiki-nationalitythesauri_uri-1)
 
 [Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents-Thesaurus#wiki-sample-data)
 
-#### Term
+#### TermsWithPathView/Term
 [Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/TermsWithPathView-Thesaurus#wiki-sample-data)
 
-#### Code, NameType, Role, MediaType
+#### WebConstituents/Code, WebConAltNames/NameType, WebMakers/Role, WebObjectImages/MediaType
+[Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents#wiki-code_uri-1)
+
+[Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConAltNames#wiki-nametype_uri-1)
+
+[Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebMakers#wiki-role_uri-1)
+
+[Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebObjectImages#wiki-mediatype_uri-1)
 
 #### Place
+
+#### classification
+https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebObjCaption#wiki-classificiation
