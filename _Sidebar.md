@@ -34,7 +34,7 @@
 
 [[3.1 WebConGeography Thesaurus]]
 
-[[TermsWithPathView Thesaurus]]
+[[3.2 TermsWithPathView Thesaurus]]
 
 [[WebArtistBioImages Thesaurus]]
 
