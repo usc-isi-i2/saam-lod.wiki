@@ -8,7 +8,7 @@
 
 [[2.3 WebArtistBio]]
 
-[[WebArtistBioImages]]
+[[2.4 WebArtistBioImages]]
 
 [[WebConAltNames]]
 
