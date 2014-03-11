@@ -6,7 +6,7 @@
 
 [[2.2 TermsWithPathView]]
 
-[[WebArtistBio]]
+[[2.3 WebArtistBio]]
 
 [[WebArtistBioImages]]
 
