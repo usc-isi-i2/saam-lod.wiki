@@ -17,7 +17,7 @@ ___
 
 
 ### Model ScreenShot
-https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/thesauri-term.PNG[Click here to view the model screenshot]
+[Click here to view the model screenshot](https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/dbo.Nationality_view[)
 
 ### Semantic Types
 #### NationalityThesauri_URI
