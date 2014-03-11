@@ -61,7 +61,7 @@ Source `E55_Type1` property `skos：inScheme` target  `skos:ConceptScheme1`
 
 Source `E74_Group1` property `skos：inScheme` target  `skos:ConceptScheme1`
 
-Source `skos：Concept1` property `skos#topConceptOf` target  `skis:ConceptScheme1`
+Source `skos：Concept1` property `skos#topConceptOf` target  `skos:ConceptScheme1`
 
 #### NationalityLabel
 *PyTransform* 
