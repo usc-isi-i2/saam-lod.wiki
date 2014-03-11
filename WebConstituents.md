@@ -121,6 +121,7 @@ Note: We can define ontology to realize it. Which one is better?
 
 #### NationalityThesauri_URI
 [Click here to view the model](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents-Thesaurus#wiki-sample-data)
+
 *Definition Example*
 ```
    <crm:E55_Type rdf:about="http://collection.americanart.si.edu/id/thesauri/nationality/American">
