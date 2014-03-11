@@ -14,7 +14,7 @@
 
 [[2.6 WebConDates]]
 
-[[WebConGeography]]
+[[2.7 WebConGeography]]
 
 [[WebConstituents]]
 
