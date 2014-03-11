@@ -16,7 +16,7 @@
 
 [[2.7 WebConGeography]]
 
-[[2.8 WebConstituents]]
+[[2.8 WebConstituents Person]]
 
 [[WebConstituents institution]]
 
