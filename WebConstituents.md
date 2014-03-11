@@ -127,7 +127,8 @@ Note: We can define ontology to realize it. Which one is better?
        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
        <skos:inScheme rdf:resource="http://collection.americanart.si.edu/id/thesauri/nationality"/>
        <skos:prefLabel>American</skos:prefLabel>
-    </crm:E55_Type> 
+       <skos:topConceptOf rdf:resource="http://collection.americanart.si.edu/id/thesauri/nationality"/>
+   </crm:E55_Type> 
 ```
 
 *Distinct Values*
