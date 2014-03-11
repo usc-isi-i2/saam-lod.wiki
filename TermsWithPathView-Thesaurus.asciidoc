@@ -5,9 +5,9 @@ ThesXrefType,TermID,PathTerm
 "Mark Type", 2027520, "Authorities\Attributes\Objects\Mark,Type\signature"
 "Medium",2027523,"Authorities\Attributes\Objects\Medium\PAINT\GOUACHE"																																																																																																																																																																																																																																																	
 ```
-ThesXrefType | TermID |  PathTerm 
+ThesXrefType | TermID |  PathTerm  |
 --- | --- | --- | 
-Mark Type |  2027520 |  "Authorities\Attributes\Objects\Mark Type\signature" 
+Mark Type |  2027520 |  "Authorities\Attributes\Objects\Mark Type\signature" |
 Medium |  2027523 | "Authorities\Attributes\Objects\Medium\PAINT\GOUACHE" | 
 
 Note: This table is used to generate term thesaurus(table TermsWithPathView). A view is built to get distinct terms.
