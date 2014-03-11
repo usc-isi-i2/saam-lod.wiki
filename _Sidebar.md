@@ -10,7 +10,7 @@
 
 [[2.4 WebArtistBioImages]]
 
-[[WebConAltNames]]
+[[2.5 WebConAltNames]]
 
 [[WebConDates]]
 
