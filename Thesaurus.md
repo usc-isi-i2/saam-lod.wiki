@@ -24,7 +24,7 @@ Note:This type is different from others. They are decided by the content of the 
 #### Nationality
 [Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents#wiki-nationalitythesauri_uri-1)
 
-[Click here to view the model](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents-Thesaurus#wiki-sample-data)
+[Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/WebConstituents-Thesaurus#wiki-sample-data)
 
 #### Term
 [Click here](https://github.com/InformationIntegrationGroup/saam-lod/wiki/TermsWithPathView-Thesaurus#wiki-sample-data)
