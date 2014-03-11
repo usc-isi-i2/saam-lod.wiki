@@ -12,7 +12,7 @@
 
 [[2.5 WebConAltNames]]
 
-[[WebConDates]]
+[[2.6 WebConDates]]
 
 [[WebConGeography]]
 
