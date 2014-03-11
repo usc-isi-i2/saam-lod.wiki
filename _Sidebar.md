@@ -4,7 +4,7 @@
 
 [[2.1 ObjCurLocView]]
 
-[[TermsWithPathView]]
+[[2.2 TermsWithPathView]]
 
 [[WebArtistBio]]
 
