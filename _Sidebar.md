@@ -18,7 +18,7 @@
 
 [[2.8 WebConstituents Person]]
 
-[[WebConstituents institution]]
+[[2.9 WebConstituents Institution]]
 
 [[WebMakers]]
 
