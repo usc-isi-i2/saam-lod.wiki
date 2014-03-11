@@ -22,7 +22,7 @@
 
 [[2.10 WebMakers]]
 
-[[WebObjCaption]]
+[[2.11 WebObjCaption]]
 
 [[WebObjCaption-dimension]]
 
