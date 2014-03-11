@@ -5,13 +5,13 @@ Nationality
 "American"
 "Australian"																																																																																																																																																																																																																																																	
 ```
-Nationality 
+Nationality |
 --- | 
-American
-American?
+American |
+American? |
 Australian |
 
-Note: We created a view to extract distinct nationalities from table WebConstituents. This table is used to generate nationality thesaurus(table TermsWithPathView). 
+Note: We created a view to extract distinct nationalities from table WebConstituents. This table is used to generate nationality thesaurus. 
 
 ___
 
