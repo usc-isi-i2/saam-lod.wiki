@@ -30,7 +30,7 @@
 
 [[2.14 WebObjectImages]]
 
-[[Thesaurus]]
+[[3. Thesaurus]]
 
 [[WebConGeography Thesaurus]]
 
