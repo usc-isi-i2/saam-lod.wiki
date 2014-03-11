@@ -38,9 +38,5 @@
 
 [[3.3 WebArtistBioImages Thesaurus]]
 
-[[WebConGeography Thesaurus]]
-
-[[WebArtistBioImages Thesaurus]]
-
-[[WebConstituents Thesaurus]]
+[[3.4 WebConstituents Thesaurus]]
 
