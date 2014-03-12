@@ -36,7 +36,7 @@
 
 [[3.2 Term-TermsWithPathView]]
 
-[[3.3 WebArtistBioImages Thesaurus]]
+[[3.3 WebArtistBioImages]]
 
 [[3.4 WebConstituents Thesaurus]]
 
