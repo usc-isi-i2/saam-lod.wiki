@@ -32,7 +32,7 @@
 
 [[3. Thesaurus]]
 
-[[3.1 WebConGeography-Place Thesaurus]]
+[[3.1 Place Thesaurus]]
 
 [[3.2 TermsWithPathView Thesaurus]]
 
