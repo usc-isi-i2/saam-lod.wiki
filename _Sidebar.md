@@ -36,7 +36,7 @@
 
 [[3.2 Term-TermsWithPathView]]
 
-[[3.3 WebArtistBioImages]]
-
 [[3.4 Nationality-WebConstituents]]
+
+[[3.5 Classification]]
 
