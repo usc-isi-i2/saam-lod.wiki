@@ -36,6 +36,8 @@
 
 [[3.2 Term-TermsWithPathView]]
 
+[[3.3 Code,NameType,Role,MediaType]]
+
 [[3.4 Nationality-WebConstituents]]
 
 [[3.5 Classification]]
