@@ -38,5 +38,5 @@
 
 [[3.3 WebArtistBioImages]]
 
-[[3.4 WebConstituents Thesaurus]]
+[[3.4 Nationality-WebConstituents]]
 
