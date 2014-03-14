@@ -34,7 +34,7 @@
 
 [[3.1 Place]]
 
-[[3.2 Term-TermsWithPathView]]
+[[3.2 Term]]
 
 [[3.3 Code,NameType,Role,MediaType]]
 
