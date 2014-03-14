@@ -67,4 +67,4 @@ Source `skos：Concept1` property `skos#topConceptOf` target  `TermInScheme_URI`
 <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#Concept> .
 <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#topConceptOf> <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific> .
 ```
-Note:There are about 17000 different terms.
+Note:There are about 17096 different terms.
