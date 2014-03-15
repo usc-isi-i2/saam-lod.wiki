@@ -26,7 +26,7 @@
 
 [[2.12 WebObjCaption-dimension]]
 
-[[2.13WebObjDescription]]
+[[2.13 WebObjDescription]]
 
 [[2.14 WebObjectImages]]
 
