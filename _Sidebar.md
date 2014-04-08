@@ -42,5 +42,5 @@
 
 [[3.5 Classification]]
 
-[[4. Kama]]
+[[4. Karma]]
 
