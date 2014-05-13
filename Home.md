@@ -1,8 +1,8 @@
 Welcome to the saam-lod wiki! This is where we are documenting the mapping to CRM.
 Check out the different pages in the sidebar.
 
-### n3 file
-* [download the n3 file](http://fusionrepository.isi.edu/rdf/saam-rdf-2014-05-12.zip)
+### RDF file
+* [download the RDF file](http://fusionrepository.isi.edu/rdf/saam-rdf-2014-05-12.zip)
 
 ### Sample resources
 
