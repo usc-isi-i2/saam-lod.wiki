@@ -1,13 +1,17 @@
 Welcome to the saam-lod wiki! This is where we are documenting the mapping to CRM.
 Check out the different pages in the sidebar.
 
+### Query
+* [SPQRQL endpoint](http://fusionrepository.isi.edu/sparql)
+* [Precision Search & Find](http://fusionrepository.isi.edu/fct/facet.vsp)
+
 ### RDF file
 * [download the RDF file](http://fusionrepository.isi.edu/rdf/saam-rdf-2014-05-12.zip)
 
 ### Sample resources
 
-* [John Singer Sargent](http://lod.isi.edu/page/person-institution/4253)
-* [Elizabeth Winthrop Chanler (Mrs. John Jay Chapman)](http://lod.isi.edu/page/object/1980.71)
+* [John Singer Sargent](http://fusionrepository.isi.edu/describe/?uri=http://collection.americanart.si.edu/id/person-institution/4253)
+* [Elizabeth Winthrop Chanler (Mrs. John Jay Chapman)](http://fusionrepository.isi.edu/describe/?uri=http://collection.americanart.si.edu/id/object/1980.71)
 
 
 ### Examples from other datasets
