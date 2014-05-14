@@ -6,7 +6,7 @@ Check out the different pages in the sidebar.
 * [Precision Search & Find](http://fusionrepository.isi.edu/fct/facet.vsp)
 
 ### RDF file
-* [download the RDF file](http://fusionrepository.isi.edu/rdf/saam-rdf-2014-05-12.zip)
+* [Download the RDF file](http://fusionrepository.isi.edu/rdf/saam-rdf-2014-05-12.zip)
 
 ### Sample resources
 
