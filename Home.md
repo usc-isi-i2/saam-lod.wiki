@@ -2,7 +2,7 @@ Welcome to the saam-lod wiki! This is where we are documenting the mapping to CR
 Check out the different pages in the sidebar.
 
 ### Query
-* [SPQRQL Endpoint](http://fusionrepository.isi.edu/sparql)
+* [SPQRQL Endpoint](http://edan.si.edu/saam/sparql)
 * [Precision Search & Find](http://fusionrepository.isi.edu/fct/facet.vsp)
 
 ### RDF file
