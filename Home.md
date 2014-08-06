@@ -3,15 +3,14 @@ Check out the different pages in the sidebar.
 
 ### Query
 * [SPQRQL Endpoint](http://edan.si.edu/saam/sparql)
-#* [Precision Search & Find](http://fusionrepository.isi.edu/fct/facet.vsp)
 
 ### RDF file
-* [Download the RDF file](http://fusionrepository.isi.edu/rdf/saam-rdf-2014-05-12.zip)
+* [Download the RDF file](http://sirismm.si.edu/siris/linkeddata/n3.tar)
 
 ### Sample resources
 
-* [John Singer Sargent](http://fusionrepository.isi.edu/describe/?uri=http://collection.americanart.si.edu/id/person-institution/4253)
-* [Elizabeth Winthrop Chanler (Mrs. John Jay Chapman)](http://fusionrepository.isi.edu/describe/?uri=http://collection.americanart.si.edu/id/object/1980.71)
+* [John Singer Sargent](http://edan.si.edu/saam/id/person-institution/4253)
+* [Elizabeth Winthrop Chanler (Mrs. John Jay Chapman)](http://edan.si.edu/saam/id/object/1980.71)
 
 
 ### Examples from other datasets
