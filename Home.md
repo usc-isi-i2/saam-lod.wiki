@@ -5,7 +5,7 @@ Check out the different pages in the sidebar.
 * [SPQRQL Endpoint](http://edan.si.edu/saam/sparql)
 
 ### N3 file
-* [Download the N3 file](http://sirismm.si.edu/siris/linkeddata/n3.tar)
+* [Download the n3 file](http://sirismm.si.edu/siris/linkeddata/n3.tar)
 
 ### Sample resources
 
