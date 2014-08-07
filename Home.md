@@ -4,8 +4,8 @@ Check out the different pages in the sidebar.
 ### Query
 * [SPQRQL Endpoint](http://edan.si.edu/saam/sparql)
 
-### RDF file
-* [Download the RDF file](http://sirismm.si.edu/siris/linkeddata/n3.tar)
+### N3 file
+* [Download the N3 file](http://sirismm.si.edu/siris/linkeddata/n3.tar)
 
 ### Sample resources
 
