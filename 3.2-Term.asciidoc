@@ -60,11 +60,11 @@ Source `skos：Concept1` property `skos#topConceptOf` target  `TermInScheme_URI`
 
 ### RDF Example
 ```
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#ConceptScheme> .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#inScheme> <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific> .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#prefLabel> "Portrait maleGrant, Ulysses S." .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#Concept> .
-<http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#topConceptOf> <http://collecion.americanart.si.edu/id/thesauri/term/Subject_Specific> .
+<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
+<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#ConceptScheme> .
+<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#inScheme> <http://edan.si.edu/saam/id/thesauri/term/Subject_Specific> .
+<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#prefLabel> "Portrait maleGrant, Ulysses S." .
+<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#Concept> .
+<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#topConceptOf> <http://edan.si.edu/saam/id/thesauri/term/Subject_Specific> .
 ```
 Note:There are about 17096 different terms.
