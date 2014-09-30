@@ -55,9 +55,9 @@ return getValue("TermURI")
 
 Source `E55_Type1` property `skos:prefLabel` target `column "Keyword"`
 
-Source `E55_Type1` property `skos：inScheme` target  `TermInScheme_URI`
+Source `E55_Type1` property `skos：inScheme` target  `ConceptScheme1`
 
-Source `skos：Concept1` property `skos#topConceptOf` target  `TermInScheme_URI`
+Source `skos：Concept1` property `skos#topConceptOf` target  `ConceptScheme1`
 
 ### RDF Example
 ```
