@@ -36,7 +36,7 @@
 
 [[3.2 Term]]
 
-[[3.3 Code,NameType,Role,MediaType]]
+[[3.3 Thesauri]]
 
 [[3.4 Nationality]]
 
