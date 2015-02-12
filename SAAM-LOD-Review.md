@@ -21,6 +21,10 @@ mailto:Vladimir.Alexiev@ontotext.com, 2015-02-12
 
 - You don't have proper semantic resolution (content negotiation). Check all your resources with http://validator.linkeddata.org/vapour
 
+- You got SAAM<->Wikipedia/DBepdia coreferencing, that's great.
+One of the best coreferencing platforms is Wikidata, see http://vladimiralexiev.github.io/CH-names/README.html#sec-4 and https://twitter.com/hashtag/coreferencing.
+I'll try to push SAAM person/institution into Wikidata. Does one of you have a Wikidata account so I can notify you?
+
 ## Ontology
 
 - http://edan.si.edu/saam/id/ontologies/PE_has_note_artistbio
