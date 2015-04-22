@@ -22,44 +22,63 @@ https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/s
 
 ### Semantic Types
 
-#### TermInSchemeURI
-*PyTransform* 
+#### TermLabel
+*PyTransformation*
 ```
-type=getValue("ThesXrefType")
-type=type.replace("-","_").replace(" ","_").replace(",","_").replace(".","_").replace("___","_")
-if type.find("not_assigned")<0 and type.find("Not_Assigned")<0:
-    return "thesauri/term/"+type
-else:
-    return ""
+pathTerm = getValue("PathTerm")
+pathTerm = pathTerm.split("|")
+return pathTerm[len(pathTerm)-1].replace(" ","_").replace(",","_").replace("__","_")
 ```
-*Mapping* `classLink` of `skos:ConceptScheme1`
+*Mapping* `rdfs:label` of `E55_Type1`
 
 #### TermURI
-*PyTransform* 
+*PyTransform*
 ```
-if getValue("TermInSchemeURI"):
-    return getValue("TermInSchemeURI")+"/"+getValue("TermID")
-else:
+type=getValue("PathTerm")
+if (type == "NULL"):
     return ""
+if (not type):
+    return ""
+type=type.replace("|","/").replace("-","_").replace(" ","_").replace(",","_").replace(".","_").replace("___","_")
+return "thesauri/term/"+type
 ```
 *Mapping* `classLink` of `E55_Type1`
 
-#### TermSameURI
-*PyTransform* 
+#### BroaderPathTermLabel
+*PyTransform*
 ```
-return getValue("TermURI")
+if (getValue("PathTerm")):
+    pathTerm = getValue("PathTerm")
+else:
+    return ""
+pathTerm = pathTerm.split("|")
+if (len(pathTerm) == 1):
+    return pathTerm[0]
+else:
+    return pathTerm[len(pathTerm)-2]
+``
+*Mapping* `rdfs:label` of `E55_Type2`
+
+#### BroaderPathTermURI
+*PyTransform*
 ```
-*Mapping* `classLink` of `skos：Concept1`
+pathTerm = getValue("PathTerm")
+pathTerm = pathTerm.split("|")
+new = ""
+for x in range(0,len(pathTerm)-1):
+    new = new + pathTerm[x].replace(" ","_").replace(",","_").replace("__","_")+"/"
+uri=new[0:len(new)-1]
+return "thesauri/term/"+uri
+```
+*Mapping* `classLink` of `E55_Type2`
+
 
 ### Object Properties
 
-Source `E55_Type1` property `skos:prefLabel` target `column "Keyword"`
+Source `E55_Type1` property `p127_has_broader_term` target `E55_Type2`
 
-Source `E55_Type1` property `skos：inScheme` target  `ConceptScheme1`
-
-Source `skos：Concept1` property `skos#topConceptOf` target  `ConceptScheme1`
-
-### RDF Example
+ 
+### RDF Example (old)
 ```
 <http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
 <http://edan.si.edu/saam/id/thesauri/term/Subject_Specific> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#ConceptScheme> .
