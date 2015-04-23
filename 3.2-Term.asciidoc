@@ -18,7 +18,7 @@ ___
 
 
 ### Model ScreenShot
-https://github.com/InformationIntegrationGroup/saam-lod/blob/master/crm-models/sreenshot/thesauri-term.PNG[Click here to view the model screenshot]
+[Click here to view the model screenshot](https://github.com/usc-isi-i2/saam-lod/blob/master/crm-models/graphviz_screenshot/dbo.Term_view_graphviz_screenshot.png)
 
 ### Semantic Types
 
