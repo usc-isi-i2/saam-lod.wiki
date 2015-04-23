@@ -56,7 +56,7 @@ if (len(pathTerm) == 1):
     return pathTerm[0]
 else:
     return pathTerm[len(pathTerm)-2]
-``
+```
 *Mapping* `rdfs:label` of `E55_Type2`
 
 #### BroaderPathTermURI
