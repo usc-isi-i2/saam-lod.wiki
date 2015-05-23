@@ -18,9 +18,9 @@ ___
 
 
 ### Model ScreenShot
-[Click here to view the model screenshot](https://github.com/usc-isi-i2/saam-lod/blob/master/crm-models/graphviz_screenshot/dbo.Term_view_graphviz_screenshot.png)
+[Click here to view the model screenshot](https://github.com/usc-isi-i2/saam-lod/blob/master/models-graphviz-screenshot/dbo.Term_view.csv_graphviz_screenshot.png)
 
-### Semantic Types
+### Python Transformations
 
 #### TermLabel
 *PyTransformation*
@@ -73,18 +73,6 @@ return "thesauri/term/"+uri
 *Mapping* `classLink` of `E55_Type2`
 
 
-### Object Properties
+### Other Properties
 
 Source `E55_Type1` property `p127_has_broader_term` target `E55_Type2`
-
- 
-### RDF Example (old)
-```
-<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
-<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#ConceptScheme> .
-<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#inScheme> <http://edan.si.edu/saam/id/thesauri/term/Subject_Specific> .
-<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#prefLabel> "Portrait maleGrant, Ulysses S." .
-<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2008/05/skos#Concept> .
-<http://edan.si.edu/saam/id/thesauri/term/Subject_Specific/2031290> <http://www.w3.org/2008/05/skos#topConceptOf> <http://edan.si.edu/saam/id/thesauri/term/Subject_Specific> .
-```
-Note:There are about 17096 different terms.
