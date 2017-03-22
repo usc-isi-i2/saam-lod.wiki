@@ -82,11 +82,11 @@ If you don't have the two separated, use just the latter.
 
 - http://edan.si.edu/saam/id/object/74510/production
 This resource has no info except the following (pretty useless)
--- produced the same object as http://edan.si.edu/saam/id/object/2004.33.4R-V/production (strange)
--- http://edan.si.edu/saam/id/object/74510/production/date with all fields being "n.d."
+  - produced the same object as http://edan.si.edu/saam/id/object/2004.33.4R-V/production (strange)
+  - http://edan.si.edu/saam/id/object/74510/production/date with all fields being "n.d."
 
 - http://edan.si.edu/saam/id/object/14286/production/date
--- You've put "1934, published 1936" in 4 fields, but please put it in only rdfs:label. P79,80 are supposed to carry qualifiers like "circa", and P82 is supposed to carry a date not string. 
+  - You've put "1934, published 1936" in 4 fields, but please put it in only rdfs:label. P79,80 are supposed to carry qualifiers like "circa", and P82 is supposed to carry a date not string. 
   The best is to parse the label and extract these:
 ```
   P82a_begin_of_the_begin "1934"^^xsd:gYear;
@@ -97,8 +97,8 @@ This resource has no info except the following (pretty useless)
   BM couldn't do this because they have no correlation of production facts in their database. Eg given two production activities on the same objet and two dates, they don't know which date pertains to which activity
 
 - http://edan.si.edu/saam/id/object/2004.33.4R-V/acquisition
--- If it's E8_Acquisition, it better have some "transfer acquisition" fields (P22,23,24), not only "transfer custody" fields.
--- It says transferred from "Fred D. Bentley, Sr" in free text. Don't you have that in structured form to emit as P23 & P28?
+  - If it's E8_Acquisition, it better have some "transfer acquisition" fields (P22,23,24), not only "transfer custody" fields.
+  - It says transferred from "Fred D. Bentley, Sr" in free text. Don't you have that in structured form to emit as P23 & P28?
 
 ## Other
 
