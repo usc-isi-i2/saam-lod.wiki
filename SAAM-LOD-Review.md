@@ -24,6 +24,7 @@ mailto:Vladimir.Alexiev@ontotext.com, 2015-02-12
 - You got SAAM<->Wikipedia/DBepdia coreferencing, that's great.
 One of the best coreferencing platforms is Wikidata, see http://vladimiralexiev.github.io/CH-names/README.html#sec-4 and https://twitter.com/hashtag/coreferencing.
 I'll try to push SAAM person/institution into Wikidata. Does one of you have a Wikidata account so I can notify you?
+  - Followup: such [property was created](https://www.wikidata.org/wiki/Wikidata:Property_proposal/Archive/29#P1795) on Wikidata in Mar 2015: [P1795](https://www.wikidata.org/wiki/Property:P1795). It was loaded to Mix-n-Match immediately and coreferencing began. As of Mar 2017, [4485 persons are coreferenced](https://tools.wmflabs.org/mix-n-match/#/catalog/39) (53%) and there are 3% auto-matches to be verified.
 
 ## Ontology
 
